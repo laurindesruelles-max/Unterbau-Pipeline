@@ -1,0 +1,128 @@
+   3.6s  Einblendung: Kein Tropfen
+   5.4s  Einblendung: Lauenau · Sa., 8. August 2020
+   9.7s  Einblendung: Wie kann ein Hahn trocken bleiben?
+  17.0s  Einblendung: fast 4.000 Menschen / ohne Wasser aus dem Hahn
+  23.8s  Einblendung: Wie lange?
+  27.1s  2D-Grafik flow: {"label": "HINTER DEINEM HAHN", "nodes": [{"icon": "water", "label": "Brunnen"}, {"icon": "factory", "label": "Wasserwerk"}, {"icon": "tower", "label": "Hochbehälter"}, {"icon": "pipe", "label": "Rohre"}, {"icon": "house", "label": "dein Hahn"}], "packet": "water"}
+  33.8s  Einblendung: Woher · Wer verdient · Wie nah
+  40.1s  Einblendung: Szene nachgestellt
+  46.2s  Karte: WOHER DEIN LEITUNGSWASSER WIRKLICH KOMMT UNTERBAU
+  50.8s  Karte: KAPITEL 1 Der Weg zum Hahn
+  62.7s  2D-Grafik bars: {"label": "WOHER DAS TRINKWASSER KOMMT", "title": "Deutschland 2022 · UBA", "unit": " %", "bars": [["Grundwasser", 62.5, true], ["See + Talsperre", 12.3, false], ["Quelle", 8.1, false], ["Uferfiltrat", 8.0, false]]}
+  70.0s  Einblendung: Erde · Sand · Kies
+  75.8s  Einblendung: Quellen · Talsperren · Seen · Ufer
+  81.9s  2D-Grafik map: {"label": "BODENSEE-WASSERVERSORGUNG", "view": [9.4, 48.5, 9000], "pins": [{"lonlat": [9.1, 47.76], "label": "Sipplingen"}, {"lonlat": [9.18, 48.78], "label": "Stuttgart"}, {"lonlat": [9.77, 49.49], "label": "Bad Mergentheim"}], "counter": {"value": 4, "prefix": "≈ ", "suffix": " Mio.", "label": "Menschen hängen am See"}}
+  88.4s  Einblendung: bis zu 7 Tage unterwegs
+  92.7s  2D-Grafik map: {"label": "AUS DEM HARZ NACH BREMEN", "view": [9.6, 52.6, 7000], "pins": [{"lonlat": [10.3, 51.75], "label": "Sösetalsperre"}, {"lonlat": [8.8, 53.08], "label": "Bremen"}], "counter": {"value": 199, "prefix": "≈ ", "suffix": " km", "label": "Fernleitung seit 1934"}}
+ 100.0s  Einblendung: fast 200 km
+ 102.2s  Einblendung: Wasserwerk / belüften · filtern
+ 106.0s  Einblendung: Eisen + Mangan raus
+ 108.1s  Einblendung: Berlin: normalerweise ohne Chlor
+ 111.0s  Einblendung: Der Trick: Höhe
+ 121.6s  Einblendung: je höher, desto mehr Druck
+ 125.2s  2D-Grafik map: {"label": "WIEN", "view": [15.8, 47.9, 14000], "pins": [{"lonlat": [15.97, 47.75], "label": "Quellen in den Alpen"}, {"lonlat": [16.37, 48.21], "label": "Wien"}], "counter": {"value": 1873, "label": "seit · ohne Pumpe, nur Gefälle"}}
+ 129.5s  Einblendung: nur Gefälle – keine Pumpe
+ 133.2s  Einblendung: 16 Trinkwasserkraftwerke / Wien
+ 135.6s  Einblendung: Puffer: etwa ein Tagesbedarf
+ 141.4s  Einblendung: Das Bauteil aus Lauenau
+ 146.1s  2D-Grafik counter: {"label": "TRINKWASSERLEITUNGEN", "value": 544000, "prefix": "≈ ", "suffix": " km", "caption": "in Deutschland · mehr als 13-mal um die Erde (BDEW)"}
+ 151.2s  Einblendung: > 13-mal um die Erde
+ 156.6s  2D-Grafik bars: {"label": "WASSERVERLUSTE IM NETZ", "unit": " %", "bars": [["Deutschland 2024", 6.0, true], ["England 2025/26", 18.6, false], ["Italien 2022", 42.4, false]]}
+ 163.3s  Einblendung: rund 120 Liter pro Tag / pro Kopf
+ 167.5s  2D-Grafik grid: {"label": "VON 100 LITERN IM HAUSHALT", "n": 100, "icon": "water", "value": 27, "suffix": " Liter", "caption": "gehen in die Toilettenspülung (BDEW 2023)", "count": 27}
+ 181.7s  Karte: KAPITEL 2 Hamburg 1892
+ 186.2s  Tafel: AUG. 1892 | HAMBURG
+ 189.5s  Einblendung: Elbwasser – ungefiltert
+ 195.1s  2D-Grafik counter: {"label": "HAMBURG 1892", "value": 8000, "prefix": "> ", "caption": "Tote durch Cholera"}
+ 200.5s  Tafel: HAMBURG | ALTONA
+ 203.5s  Einblendung: Altona / damals eigene Stadt
+ 207.4s  Einblendung: Abwasser von fast 800.000 Menschen
+ 215.9s  Einblendung: Altona: Sandfilter
+ 223.1s  Einblendung: Hamburg
+ 223.1s  Einblendung: Altona
+ 231.8s  Einblendung: Kaltehofe, ab 1893 / fast 100 Jahre in Betrieb
+ 239.7s  Bildschirm/Dokument: doc_trinkwv.png
+ 245.4s  Einblendung: > 99 % eingehalten / UBA 2020–2022
+ 250.2s  2D-Grafik flip: {"front": {"icon": "pipe", "title": "Bleirohre"}, "back": {"title": "raus bis 12.01.2026", "sub": "PFAS-Grenzwert seit Januar 2026"}, "at": 2.0}
+ 254.9s  Bildschirm/Dokument: doc_pfas.png
+ 259.6s  Einblendung: meist: alte Leitungen im Haus
+ 270.8s  Karte: KAPITEL 3 Wem das Wasser gehört
+ 275.3s  2D-Grafik counter: {"label": "WASSERVERSORGER", "value": 5600, "prefix": "≈ ", "caption": "in Deutschland (Destatis 2022) · meist kommunal"}
+ 279.4s  Einblendung: meist: Städte und Gemeinden
+ 282.2s  Bildschirm/Dokument: doc_whg.png
+ 288.3s  Einblendung: ≈ 0,24 Cent pro Liter / Ø inkl. Grundpreis (BDEW)
+ 295.4s  2D-Grafik bars: {"label": "PREIS PRO KUBIKMETER · HESSEN 2025", "title": "ohne Grundgebühr", "unit": " €", "bars": [["günstigste Gemeinde", 0.96, false], ["Durchschnitt", 2.59, false], ["teuerste Gemeinde", 6.69, true]]}
+ 302.3s  Einblendung: fast das 7-Fache
+ 304.1s  Einblendung: Fixkosten: Rohre · Pumpen · Werke
+ 311.8s  Einblendung: Berlin
+ 317.1s  2D-Grafik flow: {"label": "BERLIN 1999", "nodes": [{"icon": "house", "label": "Land Berlin"}, {"icon": "money", "label": "49,9 % an zwei Konzerne"}, {"icon": "lock", "label": "geheime Gewinngarantie"}], "packet": "money"}
+ 322.6s  Bildschirm/Dokument: doc_vertrag.png
+ 327.1s  Bildschirm/Dokument: doc_volksentscheid.png
+ 332.1s  2D-Grafik flip: {"front": {"icon": "doc", "title": "98,2 % Ja"}, "back": {"title": "27 % der Berechtigten", "sub": "nötig waren 25 %"}, "at": 2.2}
+ 339.2s  Einblendung: Quorum: 25 % – knapp erreicht
+ 342.4s  Bildschirm/Dokument: doc_kartellamt.png
+ 348.6s  2D-Grafik counter: {"label": "EINNAHMEN AUS TRINKWASSER", "value": 18, "prefix": "− ", "suffix": " %", "caption": "Verfügung des Bundeskartellamts für 2012"}
+ 353.5s  Einblendung: Rückkauf: rund 1,2 Mrd. € / 2012 + 2013
+ 359.4s  Einblendung: Europa streitet mit
+ 362.3s  Bildschirm/Dokument: doc_r2w.png
+ 368.2s  2D-Grafik counter: {"label": "„WASSER IST EIN MENSCHENRECHT“", "value": 1.66, "dec": 2, "suffix": " Mio.", "caption": "gültige Unterschriften · erste erfolgreiche EU-Bürgerinitiative"}
+ 372.5s  Einblendung: > 1 Mio. aus Deutschland
+ 376.2s  Bildschirm/Dokument: doc_konzession.png
+ 388.7s  Tafel: GRÜNHEIDE | 2021
+ 392.1s  2D-Grafik bars: {"label": "AUTOFABRIK GRÜNHEIDE", "title": "Wasser pro Jahr", "unit": " Mio. m³", "bars": [["2021 vertraglich gesichert", 1.8, true], ["2025 verbraucht (Bericht)", 0.3, false]]}
+ 397.9s  Einblendung: Stopp für neue Wohngebiete / 2022 bis 2025
+ 409.4s  Einblendung: Wer bekommt es zuerst?
+ 416.2s  Karte: KAPITEL 4 Der leere Speicher
+ 420.7s  Einblendung: Lauenau · Samstagmittag
+ 429.6s  2D-Grafik bars: {"label": "LAUENAU, PRO STUNDE", "unit": " m³", "bars": [["Quellen liefern", 25, false], ["Verbrauch", 30, true]]}
+ 433.9s  Einblendung: Sommer 2020: alle zu Hause
+ 439.8s  Einblendung: 30 m³ pro Stunde / Quellen: 25
+ 443.4s  Einblendung: − 5.000 Liter pro Stunde / rechnerisch
+ 450.9s  Einblendung: leer
+ 458.3s  Tafel: JUNI 2026 | WM | BERLIN
+ 461.6s  2D-Grafik bars: {"label": "BERLIN, WASSER PRO STUNDE", "title": "Spülanalyse der Wasserbetriebe", "unit": " Tsd. m³", "bars": [["während des Spiels", 25, false], ["Halbzeit", 35, true]]}
+ 469.2s  Bildschirm/Dokument: scr_wm.png
+ 469.2s  Bildschirm/Dokument: scr_spuel.png
+ 469.2s  Bildschirm/Dokument: scr_lauenau.png
+ 473.9s  Tafel: JULI 2026 | MÜNCHEN
+ 476.1s  2D-Grafik counter: {"label": "MÜNCHEN, WASSER PRO TAG", "value": 360, "prefix": "> ", "suffix": " Mio. l", "caption": "normal: rund 300 Mio. Liter · Stadtwerke München"}
+ 483.0s  Einblendung: verboten: Rasensprengen, Pools füllen / bis 50.000 € Bußgeld
+ 493.5s  Tafel: JAN. 2026 | BERLIN | STROMAUSFALL
+ 496.7s  2D-Grafik grid: {"label": "BERLINER SÜDWESTEN", "n": 100, "icon": "house", "value": 45400, "prefix": "> ", "suffix": " Haushalte", "caption": "ohne Strom · Brandanschlag Januar 2026", "count": 100}
+ 502.4s  Einblendung: Wasserwerk: Notstrom / Trinkwasser fließt
+ 506.8s  Einblendung: das Problem: Abwasser
+ 510.2s  Einblendung: mobile Generatoren
+ 519.3s  Einblendung: Ahrtal · Juli 2021
+ 522.5s  2D-Grafik grid: {"label": "AHRTAL 2021 · EIN VERSORGER", "n": 100, "icon": "house", "value": 5000, "prefix": "≈ ", "suffix": " Haushalte", "caption": "ohne Trinkwasser · fast jeder zweite", "count": 46}
+ 529.2s  Einblendung: knapp ein halbes Jahr / bis alle Abkochgebote aufgehoben sind
+ 533.3s  Einblendung: > 5.200 Notbrunnen / für den Verteidigungsfall
+ 537.9s  2D-Grafik bars: {"label": "LITER PRO PERSON UND TAG", "unit": " l", "bars": [["heute (Haushalt)", 122, false], ["Notbrunnen", 15, true]]}
+ 543.9s  Einblendung: nicht für Fluten oder Hitze
+ 546.8s  Einblendung: Berlin: 553 von 2.091 / nicht betriebsbereit (Juli 2025)
+ 557.4s  Einblendung: seit 2018: Grundwasser sinkt
+ 562.4s  2D-Grafik flow: {"label": "WER HAT VORRANG?", "nodes": [{"icon": "water", "label": "Grundwasser"}, {"icon": "house", "label": "Haushalte?"}], "packet": "water", "branch": {"after": 0, "icon": "factory", "label": "Landwirtschaft · Industrie?", "text": "?"}}
+ 569.6s  Einblendung: Verbände fordern Klarstellung
+ 577.6s  2D-Grafik flow: {"label": "WANN DER HAHN TROCKEN BLEIBT", "nodes": [{"icon": "tower", "label": "Speicher"}, {"icon": "power", "label": "Strom"}, {"icon": "pipe", "label": "Rohre"}], "packet": "water"}
+ 582.9s  Einblendung: Nicht die Menge. Der Moment.
+ 586.3s  Karte: KAPITEL 5 Drei Szenarien
+ 590.8s  Bildschirm/Dokument: doc_landtag.png
+ 596.5s  Tafel: 3 SZENARIEN
+ 598.1s  Einblendung: 1 · Hitze + Sparverbote
+ 606.2s  Einblendung: 2 · langer Stromausfall
+ 614.4s  Einblendung: 3 · Rohre zerstört
+ 620.6s  2D-Grafik counter: {"label": "VORRAT (BBK)", "value": 2, "suffix": " Liter", "caption": "pro Person und Tag · am besten für 10 Tage"}
+ 627.2s  Einblendung: 10 Tage – schon 3 helfen
+ 630.8s  Einblendung: Hast du einen Vorrat?
+ 652.2s  Karte:  UNTERBAU
+doc("doc_trinkwv.png", "Trinkwasserverordnung (2023)", ["in Kraft seit 24.06.2023", "Überwachung: Gesundheitsamt", "", "Grenzwerte eingehalten:", "über 99 % der Untersuchungen", "(UBA, 2020–2022)"], hl=[4])
+doc("doc_pfas.png", "Trinkwasserverordnung", ["seit 12.01.2026:", "Summe 20 PFAS: 0,1 µg/l", "", "ab 2028:", "PFAS-4: 0,02 µg/l", "", "Bleileitungen: raus bis 12.01.2026"], hl=[1])
+doc("doc_whg.png", "§ 50 Wasserhaushaltsgesetz", ["„Die der Allgemeinheit dienende", "Wasserversorgung (öffentliche", "Wasserversorgung) ist eine Aufgabe", "der Daseinsvorsorge.“"], hl=[3])
+doc("doc_vertrag.png", "Berlin 1999 (verkürzt)", ["Teilprivatisierung der", "Berliner Wasserbetriebe:", "49,9 % an zwei Konzerne", "", "vertraglich: Gewinngarantie", "Verträge lange geheim"], hl=[4])
+doc("doc_volksentscheid.png", "Volksentscheid 13.02.2011", ["„Unser Wasser“ –", "Offenlegung der Verträge", "", "Ja: 98,2 % der Abstimmenden", "= 27,0 % der Berechtigten", "(nötig: 25 %)"], hl=[3, 4])
+doc("doc_kartellamt.png", "Bundeskartellamt, 05.06.2012", ["Verfügung gegen die", "Berliner Wasserbetriebe:", "", "Erlöse aus Trinkwasser", "für 2012: minus 18 %", "(Vergleich: Hamburg, München, Köln)"], hl=[4])
+doc("doc_r2w.png", "Europäische Bürgerinitiative", ["„Wasser ist ein Menschenrecht“", "(Right2Water)", "", "1.659.543 gültige Unterschriften", "erste erfolgreiche EBI", "eingereicht 20.12.2013"], hl=[3])
+doc("doc_konzession.png", "EU-Konzessionsrichtlinie", ["Juni 2013: Wasser wird", "aus der Richtlinie genommen", "", "Richtlinie 2014/23/EU, Art. 12:", "Ausnahme für Trinkwasser"], hl=[0, 1])
+doc("doc_landtag.png", "Landtag Niedersachsen", ["Kleine Anfrage, 15.09.2020", "Drucksache 18/7457", "", "„zeitweise kein Wasser", "aus dem Hahn“"], hl=[3, 4])
+chart("scr_spuel.png", "BERLIN · WM-SPIEL 14.06.2026", [(0, 25000), (0.2, 25500), (0.4, 24500), (0.48, 35000), (0.56, 26000), (0.8, 25000), (1.0, 24000)], (35000,), "Wasser pro Stunde in m³ · Spülanalyse BWB (schematisch)")
+display("scr_wm.png", [("HALBZEIT", 90, OR), ("Fußball-WM, Juni 2026", 44, GR)])
+display("scr_lauenau.png", [("LAUENAU 2020", 46, GR), ("fehlten: 5 m³ / h", 76, OR), ("Berlin, Halbzeit: + 10.000 m³ / h", 40, BL)])

@@ -1,0 +1,19 @@
+# Faktencheck Bildschirmtexte 006 (Stand 30.11.2026)
+
+## Nötige Korrekturen
+1. 156.6s Balken „Deutschland 2024 · 6,0 %“ → „Deutschland 2022 · 6,5 %“. Die 6,04 % (2024) stammen aus der UBA-Zusatzumfrage mit 73 großen Versorgern (ca. 1 % aller Versorger, ca. 31 % der Einspeisung). Bundesweit ist der Wert nicht. Für Deutschland gilt der Mittelwert 6,46 % (2022). Das Jahr passt dann auch zu „Italien 2022“. Quelle: UBA-Bericht 03/2026.
+2. 496.7s Grid „> 45.400 Haushalte“ → „45.400 Haushalte“ (oder „> 45.000“, wie im Ton). Die Senatsmitteilung vom 3.1.2026 nennt genau 45.400 Haushalte und 2.200 Gewerbekunden, nicht „mehr als“.
+3. 259.6s „meist: alte Leitungen im Haus“ → „zu viel Blei: meist alte Leitungen im Haus“. Ohne „Blei“ verallgemeinert die Einblendung, was belegt ist (UBA nur für Blei) und was das Skript nach dem Faktencheck einschränkt.
+4. 433.9s „Sommer 2020: alle zu Hause“ → „Sommer 2020: viele zu Hause“. Das Skript sagt „viele“, das Hudalla-Zitat trägt kein „alle“.
+5. 557.4s „seit 2018: Grundwasser sinkt“ → „seit 2018: Grundwasser vielerorts gesunken“. Das UBA (WW-I-2) belegt das regional, nicht flächendeckend und nicht als fortlaufenden Trend. Das Skript sagt „vielerorts“.
+6. doc_volksentscheid „„Unser Wasser“ –“ → „Berliner Wassertisch:“. „Unser Wasser“ ist weder der offizielle Titel noch das Motto. Das Volksbegehren hieß „Schluss mit Geheimverträgen – Wir Berliner wollen unser Wasser zurück“. In Anführungszeichen wirkt die Kurzform wie ein Zitat. Die Zeilen 98,2 %, 27,0 % und 25 % stimmen (Amt für Statistik BB).
+7. doc_konzession „Juni 2013: Wasser wird / aus der Richtlinie genommen“ → „21.06.2013: EU sagt zu, / Wasser herauszunehmen“. Im Juni 2013 gab es nur die Ankündigung von Barnier. Die Richtlinie 2014/23/EU wurde erst 2014 beschlossen, die Ausnahme steht in Art. 12. Diese Zeile kann so bleiben.
+8. 372.5s „> 1 Mio. aus Deutschland“ → „> 1 Mio. Unterschriften aus Deutschland“. Direkt nach dem Counter „gültige Unterschriften“ klingt die Zahl sonst wie gültige Stimmen. Belegt ist nur, dass ca. 1,2 Mio. gesammelt wurden (EU, Böll). Wie viele davon gültig waren, ist nicht belegt.
+9. 392.1s Balken „2025 verbraucht (Bericht)“ → „2025 verbraucht (Tesla-Angabe)“. Der Wert 304.734 m³ stammt aus Teslas eigenem Umweltbericht (dpa, 1.9.2026). Das Skript sagt dazu „laut eigenem Bericht“.
+10. scr_lauenau „Berlin, Halbzeit: + 10.000 m³ / h“ → „Berlin, Halbzeit: + knapp 10.000 m³ / h“. Belegt sind ca. 25.000 und „knapp 35.000“ m³/h (BWB via t-online).
+
+## Geprüft und korrekt
+UBA-Anteile 2022, Bodensee (≈ 4 Mio., 7 Tage, Pins), Söse (198,8 km, 1934), Wien (1873, 16 Kraftwerke, Pin bei Stixenstein), 544.000 km, England 18,6 % (2025/26), Italien 42,4 % (2022), 27 l Toilette (BDEW 2023), Cholera (> 8.000), Kaltehofe (1893–1990), TrinkwV (24.6.2023, > 99 %), PFAS (12.1.2026 Summe 20 = 0,1 µg/l; PFAS-4 0,02 µg/l ab 2028), Blei (12.1.2026), 5.600 Versorger, § 50 Abs. 1 WHG (wörtlich korrekt, ist Satz 1), 0,24 ct/l, Hessen 2025 (0,96 / Ø 2,59 / 6,69 €, ohne Grundgebühr), Berlin 1999 (49,9 %), Kartellamt (5.6.2012, Erlöse −18 % ggü. 2011, HH/M/K), Rückkauf (618 + 590 Mio. €), Right2Water (1.659.543, 20.12.2013), Grünheide (1,8 Mio. m³ 2021; Stopp seit 2022 bis Sept. 2025), Lauenau (25/30 m³/h), WM 14.6.2026, München (300/360 Mio. l, 50.000 €), Ahrtal (5.000 von 10.800 ≈ 46 %), Notbrunnen (> 5.200, 15 l), Berlin 553 von 2.091 (Spektrum 18.7.2025, „Stand heute“), Landtag (Drs. 18/7457, 15.9.2020, Zitat wörtlich), BBK (2 l, 10 Tage, 3 Tage).
+
+## Fazit
+Die Bildschirmtexte sind weitgehend korrekt. Wirklich falsch ist nur der Balken „Deutschland 2024 6,0 %“: Er zeigt einen Stichprobenwert als Bundeswert. Die übrigen Punkte sind Zuspitzungen, die hinter den korrigierten Ton zurückfallen („alle“, „sinkt“, fehlendes „Blei“, „>“ vor einer exakten Zahl), oder ungenaue Zuschreibungen (Volksentscheid-Titel, Konzessionsrichtlinie Juni 2013, Tesla-Angabe).

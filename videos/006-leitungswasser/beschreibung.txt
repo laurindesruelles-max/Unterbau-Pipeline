@@ -1,0 +1,57 @@
+Samstag, 8. August 2020, Lauenau in Niedersachsen: Der Hahn ist aufgedreht, aber es kommt nichts. Fast 4.000 Menschen sitzen ohne Wasser da. Wie kann so etwas in Deutschland passieren? Wir folgen einem Tropfen vom Grundwasser bis zu deinem Hahn. Dabei klären wir, wer an deinem Wasser verdient und wie nah dein Hahn an Lauenau ist.
+
+Kapitel
+0:00 Der trockene Hahn
+0:50 Der Weg zum Hahn
+3:01 Hamburg 1892
+4:30 Wem das Wasser gehört
+6:56 Der leere Speicher
+9:46 Drei Szenarien
+
+Die Szene am Hahn ist nachgestellt. Bilder und Animationen sind selbst gebaut (3D-Modellwelt, eigene Grafiken), teils mit KI erstellt. Die Stimme ist KI-generiert. Echte Videoclips: Pixabay (Pixabay Content License).
+
+Quellen
+Lauenau 2020
+- ORF/dpa, 8.8.2020: https://orf.at/stories/3176721/
+- Kommunal.de, 11.8.2020: https://www.kommunal.de/wassernotstand-kommunen
+- Landtag Niedersachsen, Drs. 18/7457: https://www.landtag-niedersachsen.de/Drucksachen/Drucksachen_18_07500/07001-07500/18-07457.pdf
+
+Der Weg zum Hahn
+- UBA, öffentliche Wasserversorgung: https://www.umweltbundesamt.de/daten/wasser/wasserwirtschaft/oeffentliche-wasserversorgung
+- BDEW, Wasserfakten: https://www.bdew.de/media/documents/Wasserfakten_Langfassung_1_XFLe5ef.pdf
+- BDEW, 544.000 km Leitungen: https://www.bdew.de/presse/presseinformationen/zahl-der-woche-trinkwasser-544000-kilometer/
+- Bodensee-Wasserversorgung: https://www.copadata.com/en/success-stories/drinking-water-for-millions-with-zenon
+- Harzwasserwerke, Sösetalsperre: https://www.harzwasserwerke.de/wp-content/uploads/2023/10/die-soesetalsperre.pdf
+- Berliner Wasserbetriebe: https://languages.bwb.de/en/270.php
+- Wiener Hochquellenleitungen: https://www.wien.gv.at/english/environment/watersupply/supply/history/second-pipeline.html
+- UBA-Bericht 03/2026 (Wasserverluste): https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-09/03_2026_UuG_0.pdf
+- Environment Agency 2025/26: https://www.gov.uk/government/publications/water-resources-2025-2026-analysis-of-the-water-industrys-annual-water-resources-performance
+- ISTAT via ANSA (Italien): https://www.ansa.it/amp/english/news/general_news/2024/03/22/42.4-of-water-lost-from-distribution-networks-in-2022_4330ce33-6f09-4c97-a075-c70d5e8f4e14.html
+
+Hamburg 1892
+- Robert Koch 1893, RKI-Archiv: https://edoc.rki.de/bitstream/176904/5188/1/183-206.pdf
+- UBA, Trinkwasserverordnung 2023: https://www.umweltbundesamt.de/presse/pressemitteilungen/neue-trinkwasserverordnung-sichert-hohe-qualitaet
+- UBA, Trinkwasserqualität: https://www.umweltbundesamt.de/daten/wasser/wasserwirtschaft/qualitaet-des-trinkwassers-aus-zentral
+
+Wem das Wasser gehört
+- § 50 WHG: https://www.gesetze-im-internet.de/whg_2009/__50.html
+- Wassergebühren Hessen 2025: https://www.zfk.de/wasser-abwasser/wassergebuehren-zwischen-096-und-669-euro
+- taz, Rückkauf 2012: https://taz.de/Berlin-kauft-Wasserbetriebe-zurueck/!5088764
+- Bundeskartellamt 5.6.2012: https://bundeskartellamt.de/SharedDocs/Meldung/EN/Pressemitteilungen/2012/05_06_2012_Wasser-Berlin.html
+- Right2Water: https://citizens-initiative.europa.eu/water-and-sanitation-are-human-right-water-public-good-not-commodity_en
+- Richtlinie 2014/23/EU, Art. 12: https://legislation.gov.uk/eudr/2014/23/article/12/adopted
+- ZfK, Grünheide/WSE 29.9.2025: https://www.zfk.de/wasser-abwasser/wasser/wse-tesla-wasserversorgung-hangelsberg-wasserrecycling
+
+Der leere Speicher
+- t-online, Spülanalyse der Berliner Wasserbetriebe (WM 2026): https://www.t-online.de/heim-garten/aktuelles/id_101297158/wm-toilettenpause-berliner-wasserverbrauch-steigt-waehrend-der-halbzeit.html
+- Stadtwerke München, Juli 2026: https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/07-2026/swm-sparanordnung-wasserknappheit
+- Senat Berlin, Stromausfall Januar 2026: https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-24894.pdf
+- Heimatjahrbuch Kreis Ahrweiler: https://heimatjahrbuch.kreis-ahrweiler.de/wp-content/uploads/2023/12/Die-Flutkatastrophe-bietet-neue-Chancen-fuer-die-Trinkwasserversorgung.pdf
+- BBK, Wassersicherstellung: https://www.bbk.bund.de/DE/Themen/Kritische-Infrastrukturen/Sektoren-Branchen/Wasser/Wassersicherstellung/wassersicherstellung_node.html
+- 1. WasSV § 2: https://www.gesetze-im-internet.de/wassv_1/__2.html
+- Spektrum.de 18.7.2025 (Notbrunnen Berlin): https://www.spektrum.de/news/katstrophenschutz-steht-die-wasserversorgung-im-notfall/2262592
+
+Drei Szenarien
+- BBK-Ratgeber „Vorsorgen für Krisen und Katastrophen“ (11/2025): https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/BBK-Vorsorgen-fuer-Krisen-und-Katastrophen.pdf
+
+Keine Verbindung zu den genannten Unternehmen. Fehler korrigieren wir hier mit Zeitstempel.

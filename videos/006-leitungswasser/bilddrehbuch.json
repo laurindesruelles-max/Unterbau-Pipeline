@@ -1,0 +1,2459 @@
+[
+ {
+  "satz": "Ein Wasserhahn in Niedersachsen.",
+  "sek": 2.08,
+  "zeigt": "Makro: der Wasserhahn in einer Küche in Niedersachsen, Mittagslicht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 0,
+  "t0": 0.0
+ },
+ {
+  "satz": "Er ist aufgedreht.",
+  "sek": 1.52,
+  "zeigt": "Der Hebel ist aufgedreht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 1,
+  "t0": 2.08
+ },
+ {
+  "satz": "Aber es kommt nichts.",
+  "sek": 1.84,
+  "zeigt": "Kein Tropfen kommt aus dem Hahn",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:trocken",
+  "i": 2,
+  "t0": 3.6
+ },
+ {
+  "satz": "8. August 2020.",
+  "sek": 4.24,
+  "zeigt": "Modellkarte: Lauenau in Niedersachsen leuchtet auf, Samstag 8. August 2020",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 3,
+  "t0": 5.44
+ },
+ {
+  "satz": "Wie kann in Deutschland ein Hahn einfach trocken bleiben? Ein heißer Mittag.",
+  "sek": 2.47,
+  "zeigt": "Das Dorf am heißen Mittag von oben – Frage: Wie kann ein Hahn trocken bleiben?",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 4,
+  "t0": 9.68
+ },
+ {
+  "satz": "(Fortsetzung) Wie kann in Deutschland ein Hahn einfach",
+  "sek": 2.47,
+  "zeigt": "Das Dorf am heißen Mittag von oben – Frage: Wie kann ein Hahn trocken bleiben?",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 4,
+  "t0": 12.15
+ },
+ {
+  "satz": "Auch beim Nachbarn: nichts.",
+  "sek": 2.4,
+  "zeigt": "Die Küche: auch beim Nachbarn kommt nichts",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 6,
+  "t0": 14.62
+ },
+ {
+  "satz": "4.000 Menschen.",
+  "sek": 3.76,
+  "zeigt": "Dorfstraße, Einblendung fast 4.000 Menschen ohne Wasser",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 7,
+  "t0": 17.02
+ },
+ {
+  "satz": "Die Feuerwehr fährt Tanklöschfahrzeuge in den Ort.",
+  "sek": 1.52,
+  "zeigt": "Echter Clip: Blaulicht auf einem Feuerwehrfahrzeug",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 8,
+  "t0": 20.79
+ },
+ {
+  "satz": "Die Feuerwehr fährt Tanklöschfahrzeuge in den Ort.",
+  "sek": 1.52,
+  "zeigt": "Tanklöschfahrzeug im Ort, Menschen stehen mit Kanistern an",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 8,
+  "t0": 22.3
+ },
+ {
+  "satz": "Wie lange das dauert, weiß an diesem Samstag niemand.",
+  "sek": 3.29,
+  "zeigt": "Der Hochbehälter am Hang, die Tür zu – wie lange?",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:dauer",
+  "i": 9,
+  "t0": 23.82
+ },
+ {
+  "satz": "Eine halbe Million Kilometer.",
+  "sek": 6.72,
+  "zeigt": "Ablauf-Kette: Brunnen → Wasserwerk → Hochbehälter → Rohre → dein Hahn",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 10,
+  "t0": 27.12
+ },
+ {
+  "satz": "Am Ende weißt du, woher dein Wasser kommt, wer daran verdient und wie nah dein Hahn an Lauenau ist.",
+  "sek": 3.12,
+  "zeigt": "Die Stadt bei Nacht mit Hochbehälter und Wasserturm: woher, wer verdient, wie nah",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 11,
+  "t0": 33.84
+ },
+ {
+  "satz": "(Fortsetzung) Am Ende weißt du, woher dein Wasser komm",
+  "sek": 3.12,
+  "zeigt": "Die Stadt bei Nacht mit Hochbehälter und Wasserturm: woher, wer verdient, wie nah",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 11,
+  "t0": 36.96
+ },
+ {
+  "satz": "Die Szene am Hahn ist nachgestellt. Alles andere ist belegt. Das ist Unterbau.",
+  "sek": 3.06,
+  "zeigt": "Der trockene Hahn, Einblendung Szene nachgestellt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 12,
+  "t0": 40.08
+ },
+ {
+  "satz": "(Fortsetzung) Die Szene am Hahn ist nachgestellt. Alle",
+  "sek": 3.06,
+  "zeigt": "Der trockene Hahn, Einblendung Szene nachgestellt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 12,
+  "t0": 43.14
+ },
+ {
+  "satz": "Titelkarte",
+  "sek": 4.6,
+  "zeigt": "Titelkarte UNTERBAU über der Modellstadt",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 46.2
+ },
+ {
+  "satz": "Kapitel 1",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 1 über dem Querschnitt durch den Boden",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 50.8
+ },
+ {
+  "satz": "Folgen wir einem Tropfen auf seinem Weg zu deinem Hahn.",
+  "sek": 3.28,
+  "zeigt": "Querschnitt: ein orangener Tropfen fällt in den Boden",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 15,
+  "t0": 55.3
+ },
+ {
+  "satz": "Unterwegs passiert er ein Bauteil, an dem in Lauenau alles hängt.",
+  "sek": 4.08,
+  "zeigt": "Kurz angedeutet: ein Behälter im Hügel, halb im Dunkeln – das Bauteil aus Lauenau",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:bauteil",
+  "i": 16,
+  "t0": 58.58
+ },
+ {
+  "satz": "2022: 62,5 Prozent.",
+  "sek": 4.3,
+  "zeigt": "Häuserzeilen-Balken: Grundwasser 62,5 %, See/Talsperre 12,3 %, Quelle 8,1 %, Uferfiltrat 8,0 %",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 17,
+  "t0": 62.66
+ },
+ {
+  "satz": "2022: 62,5 Prozent.",
+  "sek": 3.0,
+  "zeigt": "Echter Clip: Regentropfen fallen in eine Pfütze",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 17,
+  "t0": 66.96
+ },
+ {
+  "satz": "2022: 62,5 Prozent.",
+  "sek": 3.0,
+  "zeigt": "Querschnitt: Erde, Sand, Kies – der Tropfen sickert nach unten",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 17,
+  "t0": 69.96
+ },
+ {
+  "satz": "Pumpen holen das Wasser aus Brunnen wieder nach oben.",
+  "sek": 2.83,
+  "zeigt": "Querschnitt: der Brunnen zieht das Grundwasser hoch, Pumpenhaus oben",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 20,
+  "t0": 72.97
+ },
+ {
+  "satz": "Der Rest kommt aus Quellen, aus Talsperren und Seen und aus Flusswasser, das durchs Ufer sickert.",
+  "sek": 3.04,
+  "zeigt": "Echter Clip: eine Talsperre mit Staumauer",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 21,
+  "t0": 75.8
+ },
+ {
+  "satz": "(Fortsetzung) Der Rest kommt aus Quellen, aus Talsperr",
+  "sek": 3.04,
+  "zeigt": "Echter Clip: eine Talsperre mit Staumauer",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 21,
+  "t0": 78.84
+ },
+ {
+  "satz": "4 Millionen Menschen.",
+  "sek": 6.56,
+  "zeigt": "Karte Baden-Württemberg: Leitung vom Bodensee bis Bad Mergentheim, Zähler 4 Mio. Menschen",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "zahl",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 22,
+  "t0": 81.88
+ },
+ {
+  "satz": "7 Tage.",
+  "sek": 4.25,
+  "zeigt": "Querschnitt: Wasser fließt durch die Leitung, Einblendung bis zu 7 Tage unterwegs",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 24,
+  "t0": 88.44
+ },
+ {
+  "satz": "1934, 200 Kilometer.",
+  "sek": 7.28,
+  "zeigt": "Karte: Leitung von der Sösetalsperre im Harz nach Bremen, fast 200 km, seit 1934",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "zahl",
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 25,
+  "t0": 92.69
+ },
+ {
+  "satz": "Fast zweihundert Kilometer weit.",
+  "sek": 2.24,
+  "zeigt": "Rohr nah: Wasser fließt fast 200 Kilometer weit",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 27,
+  "t0": 99.97
+ },
+ {
+  "satz": "Im Wasserwerk wird Grundwasser oft nur belüftet und gefiltert.",
+  "sek": 3.76,
+  "zeigt": "Wasserwerk innen: Filterkessel, Rohre, Belüftung",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 28,
+  "t0": 102.21
+ },
+ {
+  "satz": "Eisen und Mangan fliegen raus.",
+  "sek": 2.16,
+  "zeigt": "Filterkessel nah: Eisen und Mangan bleiben im Filter",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 29,
+  "t0": 105.96
+ },
+ {
+  "satz": "In Berlin kommt normalerweise kein Chlor hinein.",
+  "sek": 2.88,
+  "zeigt": "Belüftungskaskade: Wasser rieselt über Stufen – in Berlin normalerweise ohne Chlor",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 30,
+  "t0": 108.12
+ },
+ {
+  "satz": "Dann folgt der wichtigste Trick: die Höhe.",
+  "sek": 3.12,
+  "zeigt": "Die Stadt bei Nacht: Hügel mit Hochbehälter und Wasserturm über den Häusern",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 31,
+  "t0": 111.0
+ },
+ {
+  "satz": "Das Wasser wird in Hochbehälter gepumpt, auf Hügel oder in Wassertürme.",
+  "sek": 4.24,
+  "zeigt": "Wasserturm von unten, Fenster erleuchtet",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 32,
+  "t0": 114.12
+ },
+ {
+  "satz": "Von dort drückt allein sein Gewicht es durch die Rohre.",
+  "sek": 3.2,
+  "zeigt": "Querschnitt: der Hochbehälter im Hügel ist voll, das Gewicht drückt das Wasser durch die Leitung nach unten",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 33,
+  "t0": 118.36
+ },
+ {
+  "satz": "Je höher der Behälter, desto stärker der Druck an deinem Hahn.",
+  "sek": 3.69,
+  "zeigt": "Echter Clip: Wasser schießt aus einem Rohr – Druck",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 34,
+  "t0": 121.56
+ },
+ {
+  "satz": "1873.",
+  "sek": 4.3,
+  "zeigt": "Karte: Wiener Hochquellenleitung aus den Alpen nach Wien, seit 1873 ohne Pumpe",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 35,
+  "t0": 125.25
+ },
+ {
+  "satz": "1873.",
+  "sek": 3.7,
+  "zeigt": "Querschnitt: das Alpenwasser fließt nur durch Gefälle, ohne Pumpe",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 35,
+  "t0": 129.55
+ },
+ {
+  "satz": "Unterwegs treibt es sogar Kraftwerke an.",
+  "sek": 2.4,
+  "zeigt": "Nacht über der Stadt: unterwegs treibt das Wasser sogar Kraftwerke an",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 37,
+  "t0": 133.25
+ },
+ {
+  "satz": "Ein Tag.",
+  "sek": 2.88,
+  "zeigt": "Querschnitt Hochbehälter nah: der Wasserspiegel als Puffer der Stadt",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 38,
+  "t0": 135.65
+ },
+ {
+  "satz": "(Fortsetzung) Die Hochbehälter sind der Puffer der Sta",
+  "sek": 2.88,
+  "zeigt": "Querschnitt Hochbehälter nah: der Wasserspiegel als Puffer der Stadt",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 38,
+  "t0": 138.53
+ },
+ {
+  "satz": "Das ist das Bauteil aus Lauenau. Merk es dir.",
+  "sek": 3.28,
+  "zeigt": "Der Hochbehälter wird orange markiert: das Bauteil aus Lauenau",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:bauteil",
+  "i": 40,
+  "t0": 141.41
+ },
+ {
+  "satz": "Und dann die Rohre.",
+  "sek": 1.44,
+  "zeigt": "Querschnitt unter der Straße: Trinkwasserleitung und Abwasserrohr",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 42,
+  "t0": 144.69
+ },
+ {
+  "satz": "544.000 Kilometer, 13-mal.",
+  "sek": 5.07,
+  "zeigt": "Fallblatt-Zahl 544.000 km, mehr als 13-mal um die Erde",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 43,
+  "t0": 146.13
+ },
+ {
+  "satz": "Das reicht mehr als dreizehnmal um die Erde.",
+  "sek": 2.96,
+  "zeigt": "Flug über die Stadt: das Netz reicht mehr als 13-mal um die Erde",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 44,
+  "t0": 151.2
+ },
+ {
+  "satz": "Und es geht vergleichsweise wenig verloren.",
+  "sek": 2.48,
+  "zeigt": "Rohr nah: ein paar Tropfen sickern ins Erdreich",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 45,
+  "t0": 154.16
+ },
+ {
+  "satz": "6 Prozent, 18,6 Prozent, 42,4 Prozent.",
+  "sek": 6.64,
+  "zeigt": "Häuserzeilen-Balken: Deutschland 6 %, England 18,6 %, Italien 42,4 %",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 46,
+  "t0": 156.64
+ },
+ {
+  "satz": "120 Liter.",
+  "sek": 4.2,
+  "zeigt": "Echter Clip: Wasser wird in ein Glas gegossen, Einblendung rund 120 Liter pro Tag",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 49,
+  "t0": 163.28
+ },
+ {
+  "satz": "27 Liter.",
+  "sek": 4.3,
+  "zeigt": "Raster aus 100 Tropfen, 27 dunkel: Toilettenspülung",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 50,
+  "t0": 167.48
+ },
+ {
+  "satz": "27 Liter.",
+  "sek": 3.14,
+  "zeigt": "Die Stadt bei Nacht, alles läuft ruhig",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 50,
+  "t0": 171.78
+ },
+ {
+  "satz": "Denn ein Fehler in genau so einem System hat einmal Tausende Menschen getötet. Mitten in Deutschland.",
+  "sek": 3.38,
+  "zeigt": "Rückblende in Grau: Backsteinhäuser an einem Fluss – Tausende Tote",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:hamburg",
+  "i": 52,
+  "t0": 174.92
+ },
+ {
+  "satz": "(Fortsetzung) Denn ein Fehler in genau so einem System",
+  "sek": 3.38,
+  "zeigt": "Rückblende in Grau: Backsteinhäuser an einem Fluss – Tausende Tote",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 52,
+  "t0": 178.3
+ },
+ {
+  "satz": "Kapitel 2",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 2 über dem grauen Hafen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 181.68
+ },
+ {
+  "satz": "August 1892.",
+  "sek": 3.28,
+  "zeigt": "Tafel klappt auf AUGUST 1892 – HAMBURG",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 54,
+  "t0": 186.18
+ },
+ {
+  "satz": "Die Stadt holt ihr Trinkwasser aus der Elbe. Ungefiltert.",
+  "sek": 3.68,
+  "zeigt": "Echter Clip: dunkler Fluss in einer Stadt – das Wasser kommt ungefiltert aus der Elbe",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 55,
+  "t0": 189.46
+ },
+ {
+  "satz": "Mit dem Wasser kommt die Cholera.",
+  "sek": 2.0,
+  "zeigt": "Graue Straße: in den Häusern gehen Lichter aus – die Cholera",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 57,
+  "t0": 193.14
+ },
+ {
+  "satz": "8.000 Tote.",
+  "sek": 5.4,
+  "zeigt": "Fallblatt-Zahl über 8.000 Tote",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 58,
+  "t0": 195.14
+ },
+ {
+  "satz": "Und dann bemerken die Ärzte etwas Seltsames.",
+  "sek": 2.96,
+  "zeigt": "Tafel klappt auf HAMBURG – ALTONA",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 60,
+  "t0": 200.54
+ },
+ {
+  "satz": "Direkt nebenan liegt Altona, damals eine eigene Stadt.",
+  "sek": 3.92,
+  "zeigt": "Grauer Fluss: direkt nebenan liegt Altona, damals eine eigene Stadt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 61,
+  "t0": 203.5
+ },
+ {
+  "satz": "800.000 Menschen.",
+  "sek": 4.26,
+  "zeigt": "Grau: der Fluss unterhalb der Stadt – Altonas Wasser mit dem Abwasser von fast 800.000 Menschen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 62,
+  "t0": 207.42
+ },
+ {
+  "satz": "(Fortsetzung) Altona nimmt sein Wasser ebenfalls aus d",
+  "sek": 4.26,
+  "zeigt": "Grau: der Fluss unterhalb der Stadt – Altonas Wasser mit dem Abwasser von fast 800.000 Menschen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 62,
+  "t0": 211.68
+ },
+ {
+  "satz": "Und trotzdem bleibt Altona weitgehend verschont. Der Unterschied: Altona filtert sein Wasser durch Sand.",
+  "sek": 3.56,
+  "zeigt": "Sandfilterbecken von oben: Altona filtert durch Sand",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:hamburg",
+  "i": 64,
+  "t0": 215.94
+ },
+ {
+  "satz": "(Fortsetzung) Und trotzdem bleibt Altona weitgehend ve",
+  "sek": 3.56,
+  "zeigt": "Sandfilterbecken von oben: Altona filtert durch Sand",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 64,
+  "t0": 219.5
+ },
+ {
+  "satz": "In einer Straße an der Grenze erkranken die Menschen auf der Hamburger Seite. Die Altonaer Seite bleibt frei. So beschreibt es Robert Koch.",
+  "sek": 4.36,
+  "zeigt": "Grenzstraße: links (Hamburg) dunkel, rechts (Altona) hell",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 66,
+  "t0": 223.06
+ },
+ {
+  "satz": "(Fortsetzung) In einer Straße an der Grenze erkranken ",
+  "sek": 4.36,
+  "zeigt": "Grenzstraße: links (Hamburg) dunkel, rechts (Altona) hell",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 66,
+  "t0": 227.42
+ },
+ {
+  "satz": "1893.  100 Jahre.",
+  "sek": 3.96,
+  "zeigt": "Sandfilterbecken auf der Elbinsel Kaltehofe – Hamburg filtert ab 1893",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 69,
+  "t0": 231.78
+ },
+ {
+  "satz": "(Fortsetzung) Ein Jahr später filtert auch Hamburg. Du",
+  "sek": 3.96,
+  "zeigt": "Sandfilterbecken auf der Elbinsel Kaltehofe – Hamburg filtert ab 1893",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 69,
+  "t0": 235.74
+ },
+ {
+  "satz": "Heute regelt die Trinkwasserverordnung, was in deinem Wasser sein darf, und Gesundheitsämter prüfen.",
+  "sek": 2.84,
+  "zeigt": "Labortisch mit Probenflaschen, Dokument Trinkwasserverordnung",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 72,
+  "t0": 239.7
+ },
+ {
+  "satz": "(Fortsetzung) Heute regelt die Trinkwasserverordnung, ",
+  "sek": 2.84,
+  "zeigt": "Labortisch mit Probenflaschen, Dokument Trinkwasserverordnung",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 72,
+  "t0": 242.54
+ },
+ {
+  "satz": "99 Prozent.",
+  "sek": 2.4,
+  "zeigt": "Dokument: über 99 % der Untersuchungen halten die Grenzwerte ein",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 73,
+  "t0": 245.38
+ },
+ {
+  "satz": "(Fortsetzung) In über neunundneunzig Prozent der Unter",
+  "sek": 2.4,
+  "zeigt": "Dokument: über 99 % der Untersuchungen halten die Grenzwerte ein",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 73,
+  "t0": 247.78
+ },
+ {
+  "satz": "12. Januar 2026.",
+  "sek": 4.72,
+  "zeigt": "Tafel dreht sich: Bleirohre raus bis 12.01.2026, PFAS-Grenzwert seit Januar 2026",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 74,
+  "t0": 250.18
+ },
+ {
+  "satz": "12. Januar 2026.",
+  "sek": 4.72,
+  "zeigt": "Dokument: PFAS-Grenzwert 0,1 Mikrogramm pro Liter seit 12.01.2026",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 74,
+  "t0": 254.9
+ },
+ {
+  "satz": "Wird heute zu viel Blei gemessen, liegt es meist an alten Leitungen im eigenen Haus.",
+  "sek": 2.52,
+  "zeigt": "Echter Clip: alter Wasserhahn im eigenen Haus tropft – alte Leitungen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 76,
+  "t0": 259.62
+ },
+ {
+  "satz": "(Fortsetzung) Wird heute zu viel Blei gemessen, liegt ",
+  "sek": 2.52,
+  "zeigt": "Echter Clip: alter Wasserhahn im eigenen Haus tropft – alte Leitungen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 76,
+  "t0": 262.14
+ },
+ {
+  "satz": "Das Wasser ist also sauber. Aber wem gehört es eigentlich? Und wer verdient daran?",
+  "sek": 3.06,
+  "zeigt": "Sauberes Wasser fließt aus dem Hahn – aber wem gehört es?",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wem",
+  "i": 77,
+  "t0": 264.66
+ },
+ {
+  "satz": "(Fortsetzung) Das Wasser ist also sauber. Aber wem geh",
+  "sek": 3.06,
+  "zeigt": "Sauberes Wasser fließt aus dem Hahn – aber wem gehört es?",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 77,
+  "t0": 267.72
+ },
+ {
+  "satz": "Kapitel 3",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 3: Flug über die Stadt",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 270.78
+ },
+ {
+  "satz": "5.600 Unternehmen.",
+  "sek": 4.08,
+  "zeigt": "Fallblatt-Zahl rund 5.600 Wasserversorger",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 80,
+  "t0": 275.28
+ },
+ {
+  "satz": "Die allermeisten gehören Städten und Gemeinden.",
+  "sek": 2.8,
+  "zeigt": "Das Rathaus der Modellstadt: die allermeisten gehören Städten und Gemeinden",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 81,
+  "t0": 279.36
+ },
+ {
+  "satz": "Im Gesetz heißt Wasserversorgung Daseinsvorsorge. Eine Aufgabe für die Allgemeinheit.",
+  "sek": 3.08,
+  "zeigt": "Gesetz: § 50 WHG – Daseinsvorsorge",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wem",
+  "i": 82,
+  "t0": 282.16
+ },
+ {
+  "satz": "(Fortsetzung) Im Gesetz heißt Wasserversorgung Daseins",
+  "sek": 3.08,
+  "zeigt": "Gesetz: § 50 WHG – Daseinsvorsorge",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 82,
+  "t0": 285.24
+ },
+ {
+  "satz": "0,24 Cent.",
+  "sek": 3.53,
+  "zeigt": "Wasser fließt: ein Liter kostet etwa einen Viertel Cent",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 84,
+  "t0": 288.32
+ },
+ {
+  "satz": "(Fortsetzung) Im Schnitt kostet ein Liter etwa einen V",
+  "sek": 3.53,
+  "zeigt": "Wasser fließt: ein Liter kostet etwa einen Viertel Cent",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 84,
+  "t0": 291.85
+ },
+ {
+  "satz": "2025: 0,96 Euro, 6,69 Euro.",
+  "sek": 6.88,
+  "zeigt": "Häuserzeilen-Balken: 0,96 € gegen 6,69 € pro Kubikmeter",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 86,
+  "t0": 295.39
+ },
+ {
+  "satz": "Fast das Siebenfache.",
+  "sek": 1.79,
+  "zeigt": "Rohr nah: fast das Siebenfache für denselben Kubikmeter",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 88,
+  "t0": 302.27
+ },
+ {
+  "satz": "Ein Grund: Ein Großteil der Kosten fällt an, egal wie viel Wasser du verbrauchst. Rohre, Pumpen, Werke.",
+  "sek": 3.88,
+  "zeigt": "Querschnitt der Straße: Rohre, Pumpen, Werke kosten immer",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 89,
+  "t0": 304.05
+ },
+ {
+  "satz": "(Fortsetzung) Ein Grund: Ein Großteil der Kosten fällt",
+  "sek": 3.88,
+  "zeigt": "Querschnitt der Straße: Rohre, Pumpen, Werke kosten immer",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 89,
+  "t0": 307.93
+ },
+ {
+  "satz": "Und was passiert, wenn private Konzerne mitverdienen? Berlin hat es ausprobiert.",
+  "sek": 5.29,
+  "zeigt": "Modellkarte: Berlin leuchtet auf",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:privat",
+  "i": 91,
+  "t0": 311.81
+ },
+ {
+  "satz": "1999 49,9 Prozent.",
+  "sek": 5.52,
+  "zeigt": "Ablauf-Kette: Land Berlin → 49,9 % an zwei Konzerne → geheime Gewinngarantie",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 93,
+  "t0": 317.11
+ },
+ {
+  "satz": "In Verträgen, die lange geheim bleiben, bekommen sie eine Gewinngarantie.",
+  "sek": 2.24,
+  "zeigt": "Dokument: Vertrag mit Gewinngarantie, lange geheim",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 94,
+  "t0": 322.62
+ },
+ {
+  "satz": "(Fortsetzung) In Verträgen, die lange geheim bleiben, ",
+  "sek": 2.24,
+  "zeigt": "Dokument: Vertrag mit Gewinngarantie, lange geheim",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 94,
+  "t0": 324.87
+ },
+ {
+  "satz": "13. Februar 2011.",
+  "sek": 2.47,
+  "zeigt": "Stimmzettel auf dem Tisch: Volksentscheid 13. Februar 2011",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 95,
+  "t0": 327.11
+ },
+ {
+  "satz": "(Fortsetzung) Zweitausendelf stimmen die Berliner ab: ",
+  "sek": 2.47,
+  "zeigt": "Stimmzettel auf dem Tisch: Volksentscheid 13. Februar 2011",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 95,
+  "t0": 329.58
+ },
+ {
+  "satz": "98,2 Prozent, 27 Prozent, 25 Prozent.",
+  "sek": 7.12,
+  "zeigt": "Tafel dreht sich: 98,2 % Ja der Abstimmenden – aber nur 27 % der Berechtigten, nötig 25 %",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 96,
+  "t0": 332.05
+ },
+ {
+  "satz": "Nötig ist jeder vierte. Es reicht knapp.",
+  "sek": 3.26,
+  "zeigt": "Rathaus: nötig war jeder vierte – es reicht knapp",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 98,
+  "t0": 339.17
+ },
+ {
+  "satz": "Juni 2012.",
+  "sek": 3.08,
+  "zeigt": "Dokument: Bundeskartellamt, Juni 2012, Verfügung gegen die Berliner Wasserbetriebe",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 100,
+  "t0": 342.43
+ },
+ {
+  "satz": "(Fortsetzung) Im Juni zweitausendzwölf schaltet sich d",
+  "sek": 3.08,
+  "zeigt": "Dokument: Bundeskartellamt, Juni 2012, Verfügung gegen die Berliner Wasserbetriebe",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 100,
+  "t0": 345.51
+ },
+ {
+  "satz": "18 Prozent.",
+  "sek": 4.88,
+  "zeigt": "Fallblatt-Zahl minus 18 Prozent",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:privat",
+  "i": 102,
+  "t0": 348.59
+ },
+ {
+  "satz": "1,2 Milliarden Euro.",
+  "sek": 2.98,
+  "zeigt": "Flug über die Stadt: Berlin kauft zurück, rund 1,2 Mrd. Euro",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 103,
+  "t0": 353.47
+ },
+ {
+  "satz": "(Fortsetzung) Dann kauft Berlin die Anteile zurück. Fü",
+  "sek": 2.98,
+  "zeigt": "Flug über die Stadt: Berlin kauft zurück, rund 1,2 Mrd. Euro",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 103,
+  "t0": 356.45
+ },
+ {
+  "satz": "Auch in Europa wird damals über Wasser gestritten.",
+  "sek": 2.88,
+  "zeigt": "Flug über die Stadt: auch in Europa Streit ums Wasser",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 105,
+  "t0": 359.42
+ },
+ {
+  "satz": "1,66 Millionen.",
+  "sek": 2.92,
+  "zeigt": "Dokument: Europäische Bürgerinitiative „Wasser ist ein Menschenrecht“",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 106,
+  "t0": 362.3
+ },
+ {
+  "satz": "(Fortsetzung) Die erste erfolgreiche Europäische Bürge",
+  "sek": 2.92,
+  "zeigt": "Dokument: Europäische Bürgerinitiative „Wasser ist ein Menschenrecht“",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 106,
+  "t0": 365.22
+ },
+ {
+  "satz": "Über eins Komma sechs Millionen gültige Unterschriften kommen zusammen. Weit mehr als eine Million Menschen unterschreiben allein in Deutschland.",
+  "sek": 4.3,
+  "zeigt": "Fallblatt-Zahl 1,66 Mio. gültige Unterschriften",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 107,
+  "t0": 368.14
+ },
+ {
+  "satz": "Über eins Komma sechs Millionen gültige Unterschriften kommen zusammen. Weit mehr als eine Million Menschen unterschreiben allein in Deutschland.",
+  "sek": 3.7,
+  "zeigt": "Flug über die Stadt: weit mehr als eine Million aus Deutschland",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 107,
+  "t0": 372.44
+ },
+ {
+  "satz": "2013.",
+  "sek": 3.78,
+  "zeigt": "Dokument: Wasser aus der Konzessionsrichtlinie ausgenommen (2013/2014)",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit",
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 109,
+  "t0": 376.14
+ },
+ {
+  "satz": "(Fortsetzung) Noch während gesammelt wird, nimmt die E",
+  "sek": 3.78,
+  "zeigt": "Dokument: Wasser aus der Konzessionsrichtlinie ausgenommen (2013/2014)",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit",
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 109,
+  "t0": 379.93
+ },
+ {
+  "satz": "Doch es gibt einen Streit, in dem es nicht ums Geld geht, sondern ums Wasser selbst.",
+  "sek": 2.48,
+  "zeigt": "Eine riesige Fabrikhalle im Kiefernwald bei Nacht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:vorrang",
+  "i": 111,
+  "t0": 383.71
+ },
+ {
+  "satz": "(Fortsetzung) Doch es gibt einen Streit, in dem es nic",
+  "sek": 2.48,
+  "zeigt": "Eine riesige Fabrikhalle im Kiefernwald bei Nacht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 111,
+  "t0": 386.19
+ },
+ {
+  "satz": "2021.",
+  "sek": 3.44,
+  "zeigt": "Tafel klappt auf GRÜNHEIDE 2021",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 112,
+  "t0": 388.67
+ },
+ {
+  "satz": "1,8 Millionen Kubikmeter, 2025.",
+  "sek": 5.75,
+  "zeigt": "Häuserzeilen-Balken: 1,8 Mio. m³ gesichert, 2025 rund 0,3 Mio. m³ verbraucht",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 113,
+  "t0": 392.11
+ },
+ {
+  "satz": "2022 bis 2025.",
+  "sek": 3.84,
+  "zeigt": "Fabrik und Wald: der Wasserverband stoppt Zusagen für Wohngebiete – jahrelang",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 114,
+  "t0": 397.86
+ },
+ {
+  "satz": "(Fortsetzung) Der Wasserverband stoppt danach Zusagen ",
+  "sek": 3.84,
+  "zeigt": "Fabrik und Wald: der Wasserverband stoppt Zusagen für Wohngebiete – jahrelang",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 114,
+  "t0": 401.7
+ },
+ {
+  "satz": "(Fortsetzung) Der Wasserverband stoppt danach Zusagen ",
+  "sek": 3.84,
+  "zeigt": "Fabrik und Wald: der Wasserverband stoppt Zusagen für Wohngebiete – jahrelang",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 114,
+  "t0": 405.54
+ },
+ {
+  "satz": "Wer bekommt das Wasser zuerst, wenn es knapp wird?",
+  "sek": 3.04,
+  "zeigt": "Querschnitt: das Grundwasser unter Wald und Fabrik – wer bekommt es zuerst?",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 117,
+  "t0": 409.38
+ },
+ {
+  "satz": "Genau diese Frage wird für deinen Hahn gefährlich.",
+  "sek": 3.8,
+  "zeigt": "Rückkehr zum Hahn: er tropft nicht mehr",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 118,
+  "t0": 412.42
+ },
+ {
+  "satz": "Kapitel 4",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 4 über dem Dorf am Mittag",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 416.22
+ },
+ {
+  "satz": "Zurück nach Lauenau. Samstagmittag.",
+  "sek": 2.96,
+  "zeigt": "Zurück in Lauenau: Samstagmittag, die Straße in der Hitze",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 119,
+  "t0": 420.72
+ },
+ {
+  "satz": "Der Hahn bleibt trocken.",
+  "sek": 1.6,
+  "zeigt": "Der Hahn bleibt trocken",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 121,
+  "t0": 423.68
+ },
+ {
+  "satz": "Hat es zu wenig geregnet? Sind die Quellen versiegt? Nein.",
+  "sek": 4.31,
+  "zeigt": "Querschnitt: Regen? Quellen? Das Grundwasser ist noch da",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 122,
+  "t0": 425.28
+ },
+ {
+  "satz": "25 Kubikmeter, 30 Kubikmeter.",
+  "sek": 4.32,
+  "zeigt": "Häuserzeilen-Balken: Quellen 25 m³ pro Stunde, Verbrauch 30 m³",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:dauer",
+  "i": 125,
+  "t0": 429.59
+ },
+ {
+  "satz": "Aber es ist der Sommer der Pandemie. Sonst sind viele verreist. Jetzt sind sie zu Hause.",
+  "sek": 2.96,
+  "zeigt": "Das Dorf im Corona-Sommer: alle sind zu Hause",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 127,
+  "t0": 433.91
+ },
+ {
+  "satz": "(Fortsetzung) Aber es ist der Sommer der Pandemie. Son",
+  "sek": 2.96,
+  "zeigt": "Das Dorf im Corona-Sommer: alle sind zu Hause",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 127,
+  "t0": 436.87
+ },
+ {
+  "satz": "30 Kubikmeter.",
+  "sek": 3.52,
+  "zeigt": "Straße: der Verbrauch steigt",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 130,
+  "t0": 439.83
+ },
+ {
+  "satz": "5.000 Liter.",
+  "sek": 2.96,
+  "zeigt": "Querschnitt Hochbehälter: jede Stunde fehlen 5.000 Liter, der Wasserspiegel sinkt",
+  "animation": "Lagerbestand-Turm",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 131,
+  "t0": 443.35
+ },
+ {
+  "satz": "Über Nacht füllt sich der Speicher nicht mehr ganz. Der Puffer aus dem Hochbehälter.",
+  "sek": 2.28,
+  "zeigt": "Über Nacht füllt sich der Speicher nicht mehr ganz",
+  "animation": "Lagerbestand-Turm",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 132,
+  "t0": 446.31
+ },
+ {
+  "satz": "(Fortsetzung) Über Nacht füllt sich der Speicher nicht",
+  "sek": 2.28,
+  "zeigt": "Über Nacht füllt sich der Speicher nicht mehr ganz",
+  "animation": "Lagerbestand-Turm",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 132,
+  "t0": 448.59
+ },
+ {
+  "satz": "Am Samstagmittag ist er leer.",
+  "sek": 2.32,
+  "zeigt": "Am Samstagmittag ist der Hochbehälter leer",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 134,
+  "t0": 450.87
+ },
+ {
+  "satz": "Das Wasser war da. Nur nicht schnell genug.",
+  "sek": 2.72,
+  "zeigt": "Der leere Behälter im Querschnitt – das Wasser war da, nur nicht schnell genug",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 135,
+  "t0": 453.19
+ },
+ {
+  "satz": "Und das trifft nicht nur Dörfer.",
+  "sek": 2.36,
+  "zeigt": "Flug über die Großstadt: nicht nur Dörfer",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 137,
+  "t0": 455.91
+ },
+ {
+  "satz": "Juni 2026.",
+  "sek": 3.36,
+  "zeigt": "Tafel klappt auf JUNI 2026 – WM – BERLIN",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 138,
+  "t0": 458.27
+ },
+ {
+  "satz": "25.000, 35.000, 40 Prozent.",
+  "sek": 4.3,
+  "zeigt": "Häuserzeilen-Balken: 25.000 m³ pro Stunde, zur Halbzeit 35.000",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 139,
+  "t0": 461.63
+ },
+ {
+  "satz": "25.000, 35.000, 40 Prozent.",
+  "sek": 3.22,
+  "zeigt": "Echter Clip: eine Toilette wird gespült – die Spülanalyse",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 139,
+  "t0": 465.93
+ },
+ {
+  "satz": "10.000 Kubikmeter, 5.",
+  "sek": 2.36,
+  "zeigt": "Leitstand der Wasserbetriebe: Kurve springt in der Halbzeit, 10.000 m³ mehr, in Lauenau fehlten 5",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 141,
+  "t0": 469.15
+ },
+ {
+  "satz": "(Fortsetzung) Zehntausend Kubikmeter mehr pro Stunde. ",
+  "sek": 2.36,
+  "zeigt": "Leitstand der Wasserbetriebe: Kurve springt in der Halbzeit, 10.000 m³ mehr, in Lauenau fehlten 5",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 141,
+  "t0": 471.51
+ },
+ {
+  "satz": "Juli 2026.",
+  "sek": 2.2,
+  "zeigt": "Tafel klappt auf JULI 2026 – MÜNCHEN",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 143,
+  "t0": 473.87
+ },
+ {
+  "satz": "360 Millionen Liter, 300.",
+  "sek": 6.88,
+  "zeigt": "Fallblatt-Zahl über 360 Mio. Liter am Tag",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 144,
+  "t0": 476.07
+ },
+ {
+  "satz": "50.000 Euro.",
+  "sek": 3.28,
+  "zeigt": "Echter Clip: ein Rasensprenger – in München verboten",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 146,
+  "t0": 482.95
+ },
+ {
+  "satz": "(Fortsetzung) Die Stadt verbietet Rasensprengen und da",
+  "sek": 3.28,
+  "zeigt": "Echter Clip: ein Rasensprenger – in München verboten",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 146,
+  "t0": 486.23
+ },
+ {
+  "satz": "Und was, wenn der Strom ausfällt? Denn Pumpen brauchen Strom.",
+  "sek": 4.04,
+  "zeigt": "Die Stadt: Lichter gehen Straße für Straße aus – Pumpen brauchen Strom",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 148,
+  "t0": 489.51
+ },
+ {
+  "satz": "Januar 2026.",
+  "sek": 3.12,
+  "zeigt": "Tafel klappt auf JAN. 2026 – BERLIN – STROMAUSFALL",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 150,
+  "t0": 493.54
+ },
+ {
+  "satz": "45.000 Haushalte.",
+  "sek": 5.76,
+  "zeigt": "Lichter-aus-Raster: über 45.000 Haushalte ohne Strom",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 151,
+  "t0": 496.66
+ },
+ {
+  "satz": "Das Wasserwerk schaltet auf Notstrom. Das Trinkwasser fließt weiter.",
+  "sek": 2.2,
+  "zeigt": "Wasserwerk auf Notstrom: das Trinkwasser fließt weiter",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 153,
+  "t0": 502.42
+ },
+ {
+  "satz": "(Fortsetzung) Das Wasserwerk schaltet auf Notstrom. Da",
+  "sek": 2.2,
+  "zeigt": "Wasserwerk auf Notstrom: das Trinkwasser fließt weiter",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 153,
+  "t0": 504.62
+ },
+ {
+  "satz": "Das Problem ist das andere Ende: das Abwasser.",
+  "sek": 3.36,
+  "zeigt": "Echter Clip: Klärbecken von oben – das andere Ende: Abwasser",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 155,
+  "t0": 506.83
+ },
+ {
+  "satz": "Pumpwerke brauchen mobile Generatoren, und in manchen Häusern laufen die Hebeanlagen über.",
+  "sek": 2.76,
+  "zeigt": "Abwasserpumpwerk im dunklen Viertel, mobiles Notstromaggregat mit oranger Lampe",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 156,
+  "t0": 510.19
+ },
+ {
+  "satz": "(Fortsetzung) Pumpwerke brauchen mobile Generatoren, u",
+  "sek": 2.76,
+  "zeigt": "Abwasserpumpwerk im dunklen Viertel, mobiles Notstromaggregat mit oranger Lampe",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 156,
+  "t0": 512.95
+ },
+ {
+  "satz": "Am schlimmsten wird es, wenn die Rohre selbst zerstört sind.",
+  "sek": 3.6,
+  "zeigt": "Querschnitt: das Rohr unter der Straße ist zerstört, Schlamm",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 157,
+  "t0": 515.71
+ },
+ {
+  "satz": "Juli 2021.",
+  "sek": 3.16,
+  "zeigt": "Echter Clip: Hochwasser reißt durch einen Ort",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 158,
+  "t0": 519.31
+ },
+ {
+  "satz": "5.000 Haushalte.",
+  "sek": 6.72,
+  "zeigt": "Raster: fast jeder zweite Haushalt ohne Trinkwasser",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 159,
+  "t0": 522.47
+ },
+ {
+  "satz": "6 Monate.",
+  "sek": 4.08,
+  "zeigt": "Rathausuhr dreht Monate weiter: knapp ein halbes Jahr",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 161,
+  "t0": 529.19
+ },
+ {
+  "satz": "5.200 Notbrunnen.",
+  "sek": 2.32,
+  "zeigt": "Grüne Schwengelpumpe am Gehweg: ein Notbrunnen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 162,
+  "t0": 533.27
+ },
+ {
+  "satz": "(Fortsetzung) Für den Verteidigungsfall hat der Bund ü",
+  "sek": 2.32,
+  "zeigt": "Grüne Schwengelpumpe am Gehweg: ein Notbrunnen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 162,
+  "t0": 535.59
+ },
+ {
+  "satz": "15 Liter, 122 Liter.",
+  "sek": 6.0,
+  "zeigt": "Häuserzeilen-Balken: heute 122 Liter, Notbrunnen 15 Liter",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 163,
+  "t0": 537.91
+ },
+ {
+  "satz": "Für Fluten oder Hitzewellen sind sie nicht gedacht.",
+  "sek": 2.84,
+  "zeigt": "Notbrunnen-Pumpe: für Fluten oder Hitzewellen nicht gedacht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 165,
+  "t0": 543.91
+ },
+ {
+  "satz": "2025: 553 von 2.091.",
+  "sek": 4.0,
+  "zeigt": "Die Pumpe: in Berlin über 500 nicht betriebsbereit",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 166,
+  "t0": 546.75
+ },
+ {
+  "satz": "(Fortsetzung) In Berlin waren im Sommer zweitausendfün",
+  "sek": 4.0,
+  "zeigt": "Die Pumpe: in Berlin über 500 nicht betriebsbereit",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 166,
+  "t0": 550.75
+ },
+ {
+  "satz": "Und eine Gefahr kommt ganz langsam.",
+  "sek": 2.64,
+  "zeigt": "Querschnitt Boden: ganz langsam",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 168,
+  "t0": 554.75
+ },
+ {
+  "satz": "2018.",
+  "sek": 2.48,
+  "zeigt": "Querschnitt: der Grundwasserspiegel sinkt seit den Dürrejahren",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 169,
+  "t0": 557.39
+ },
+ {
+  "satz": "(Fortsetzung) Seit den Dürrejahren ab zweitausendachtz",
+  "sek": 2.48,
+  "zeigt": "Querschnitt: der Grundwasserspiegel sinkt seit den Dürrejahren",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 169,
+  "t0": 559.87
+ },
+ {
+  "satz": "Wer bei Knappheit Vorrang hat, Haushalte, Landwirtschaft oder Industrie, steht im Bundesgesetz nicht eindeutig.",
+  "sek": 7.28,
+  "zeigt": "Ablauf-Kette: Grundwasser → Haushalte oder Landwirtschaft/Industrie? Fragezeichen",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:vorrang",
+  "i": 170,
+  "t0": 562.35
+ },
+ {
+  "satz": "Verbände fordern eine Klarstellung.",
+  "sek": 2.48,
+  "zeigt": "Rathaus: Verbände fordern eine Klarstellung im Gesetz",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 171,
+  "t0": 569.63
+ },
+ {
+  "satz": "Das ist die Antwort auf unsere Frage.",
+  "sek": 2.12,
+  "zeigt": "Querschnitt Hochbehälter: Speicher – die Antwort",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:nah",
+  "i": 172,
+  "t0": 572.11
+ },
+ {
+  "satz": "Dein Hahn bleibt selten trocken, weil das Wasser fehlt.",
+  "sek": 3.36,
+  "zeigt": "Der trockene Hahn in der Küche, kein Tropfen kommt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 173,
+  "t0": 574.23
+ },
+ {
+  "satz": "Er bleibt trocken, wenn Speicher, Strom oder Rohre im falschen Moment nicht mitkommen.",
+  "sek": 5.28,
+  "zeigt": "Ablauf-Kette: Speicher → Strom → Rohre, im falschen Moment",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:trocken",
+  "i": 174,
+  "t0": 577.59
+ },
+ {
+  "satz": "Es geht nicht um die Menge. Es geht um den Moment.",
+  "sek": 3.4,
+  "zeigt": "Der Hochbehälter am Hang: nicht die Menge, sondern der Moment",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 175,
+  "t0": 582.87
+ },
+ {
+  "satz": "Kapitel 5",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 5 über dem Dorf",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 586.27
+ },
+ {
+  "satz": "September 2020.",
+  "sek": 2.88,
+  "zeigt": "Kleine Anfrage im Landtag Niedersachsen, September 2020",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 177,
+  "t0": 590.77
+ },
+ {
+  "satz": "(Fortsetzung) Lauenau wurde zum Weckruf. Sogar im Land",
+  "sek": 2.88,
+  "zeigt": "Kleine Anfrage im Landtag Niedersachsen, September 2020",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 177,
+  "t0": 593.65
+ },
+ {
+  "satz": "Drei Szenarien.",
+  "sek": 1.52,
+  "zeigt": "Tafel klappt: 3 SZENARIEN",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 179,
+  "t0": 596.53
+ },
+ {
+  "satz": "2026.",
+  "sek": 4.07,
+  "zeigt": "1 · Das Dorf in der Mittagshitze – Sparverbote",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 180,
+  "t0": 598.05
+ },
+ {
+  "satz": "(Fortsetzung) Erstens: heiße Sommer mit Sparverboten. ",
+  "sek": 4.07,
+  "zeigt": "1 · Das Dorf in der Mittagshitze – Sparverbote",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 180,
+  "t0": 602.12
+ },
+ {
+  "satz": "Zweitens: ein langer Stromausfall. Das Trinkwasser fließt dank Notstrom meist weiter, aber das Abwasser wird zum Problem.",
+  "sek": 4.08,
+  "zeigt": "2 · Stromausfall: das Pumpwerk am Generator",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 182,
+  "t0": 606.19
+ },
+ {
+  "satz": "(Fortsetzung) Zweitens: ein langer Stromausfall. Das T",
+  "sek": 4.08,
+  "zeigt": "2 · Stromausfall: das Pumpwerk am Generator",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 182,
+  "t0": 610.27
+ },
+ {
+  "satz": "Drittens: Rohre und Werke werden zerstört, wie im Ahrtal. Dann dauert es Monate.",
+  "sek": 3.12,
+  "zeigt": "3 · Rohre zerstört wie im Ahrtal",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 184,
+  "t0": 614.35
+ },
+ {
+  "satz": "(Fortsetzung) Drittens: Rohre und Werke werden zerstör",
+  "sek": 3.12,
+  "zeigt": "3 · Rohre zerstört wie im Ahrtal",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 184,
+  "t0": 617.47
+ },
+ {
+  "satz": "2 Liter, 10 Tage.",
+  "sek": 6.64,
+  "zeigt": "Fallblatt-Zahl 2 Liter pro Person und Tag, 10 Tage",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:nah",
+  "i": 186,
+  "t0": 620.59
+ },
+ {
+  "satz": "Am besten für zehn Tage. Schon drei Tage helfen.",
+  "sek": 3.53,
+  "zeigt": "Küche mit Wasserflasche: schon drei Tage helfen",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 187,
+  "t0": 627.23
+ },
+ {
+  "satz": "Und du? Hast du so einen Vorrat zu Hause? Schreib es in die Kommentare.",
+  "sek": 4.4,
+  "zeigt": "Die Küche: hast du einen Vorrat?",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 189,
+  "t0": 630.77
+ },
+ {
+  "satz": "Und wenn du wissen willst, welches System wir als Nächstes aufschrauben: Abonnier Unterbau und aktivier die Glocke.",
+  "sek": 3.14,
+  "zeigt": "Flug über die Stadt mit Wasserturm",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 192,
+  "t0": 635.17
+ },
+ {
+  "satz": "(Fortsetzung) Und wenn du wissen willst, welches Syste",
+  "sek": 3.14,
+  "zeigt": "Flug über die Stadt mit Wasserturm",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 192,
+  "t0": 638.31
+ },
+ {
+  "satz": "Wenn du das nächste Mal den Hahn aufdrehst, laufen dahinter Brunnen, Pumpen und eine halbe Million Kilometer Rohre.",
+  "sek": 3.44,
+  "zeigt": "Querschnitt am Schluss: Brunnen, Pumpe, Leitung – der Tropfen auf dem Weg",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 193,
+  "t0": 641.45
+ },
+ {
+  "satz": "Wenn du das nächste Mal den Hahn aufdrehst, laufen dahinter Brunnen, Pumpen und eine halbe Million Kilometer Rohre.",
+  "sek": 3.44,
+  "zeigt": "Rahmen: der Hahn vom Anfang, das Wasser fließt",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 193,
+  "t0": 644.89
+ },
+ {
+  "satz": "Und manchmal reicht ein heißer Samstag, damit nichts mehr kommt.",
+  "sek": 3.84,
+  "zeigt": "Der Strahl stoppt: manchmal reicht ein heißer Samstag",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 194,
+  "t0": 648.33
+ },
+ {
+  "satz": "Das war Unterbau.",
+  "sek": 4.04,
+  "zeigt": "Schlusskarte: Schriftzug UNTERBAU und Claim",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 195,
+  "t0": 652.17
+ }
+]

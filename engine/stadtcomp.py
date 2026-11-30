@@ -77,11 +77,14 @@ def tex_clock(minutes, size=512):
 
 def label(img, text, x, y, alpha=1.0, size=44, sub=None):
     im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert("RGBA"); ov = Image.new("RGBA", im.size, (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    f = font(size); w = d.textlength(text, font=f); x = int(min(max(x - w / 2 - 30, 20), im.width - w - 90)); y = int(min(max(y, 20), im.height - 120))
-    d.rounded_rectangle([x, y, x + w + 60, y + size + 34], 8, fill=(8, 14, 28, int(205 * alpha)))
-    d.rectangle([x, y, x + 7, y + size + 34], fill=(255, 110, 20, int(255 * alpha)))
+    # 006: Kasten bleibt in den inneren 88 % (Kamerafahrt schneidet sonst ab), Unterzeile liegt IM Kasten (auf hellem Bild lesbar)
+    f = font(size); fs = font(int(size * 0.62), False); w = d.textlength(text, font=f); ws = d.textlength(sub, font=fs) if sub else 0; bw = max(w, ws)
+    m = im.width * 0.06; x = int(min(max(x - bw / 2 - 30, m), im.width - m - bw - 60)); y = int(min(max(y, im.height * 0.07), im.height - 140))
+    hh = size + 34 + (int(size * 0.62) + 14 if sub else 0)
+    d.rounded_rectangle([x, y, x + bw + 60, y + hh], 8, fill=(8, 14, 28, int(205 * alpha)))
+    d.rectangle([x, y, x + 7, y + hh], fill=(255, 110, 20, int(255 * alpha)))
     d.text((x + 30, y + 14), text, font=f, fill=(238, 240, 246, int(255 * alpha)))
-    if sub: d.text((x + 30, y + size + 40), sub, font=font(int(size * 0.62), False), fill=(175, 185, 205, int(255 * alpha)))
+    if sub: d.text((x + 30, y + size + 30), sub, font=fs, fill=(190, 198, 215, int(255 * alpha)))
     im.alpha_composite(ov); return np.array(im.convert("RGB")).astype(np.float32)
 
 def glow_dots(img, pts, rad=5, col=WARM, gain=1.0):
