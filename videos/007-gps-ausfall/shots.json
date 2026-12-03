@@ -1,0 +1,3582 @@
+[
+{
+"id": "s000",
+"set": "flug_total",
+"cam": {
+"loc": [
+3059.88,
+2959.875,
+71.9675
+],
+"tgt": [
+3100.0,
+3010.0,
+58.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s001",
+"set": "cockpit_disp",
+"cam": {
+"loc": [
+3199.7,
+1500.2,
+1.25
+],
+"tgt": [
+3199.7,
+1501.0,
+0.86
+],
+"lens": 34
+},
+"A": {
+"cp_warn": 1
+},
+"B": null,
+"anchors": [
+"cp_disp_l",
+"cp_disp_c"
+]
+},
+{
+"id": "s002",
+"set": "karte_ost",
+"cam": {
+"loc": [
+14.162,
+196.216,
+22.18
+],
+"tgt": [
+16,
+212,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s003",
+"set": "flug_hinten",
+"cam": {
+"loc": [
+3107.875,
+2945.0,
+65.8825
+],
+"tgt": [
+3100.0,
+3060.0,
+40.0
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s004",
+"set": "all_total",
+"cam": {
+"loc": [
+3014.1025,
+-33.955,
+16.025
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s005",
+"set": "all_total",
+"cam": {
+"loc": [
+3014.1025,
+-33.955,
+16.025
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s007",
+"set": "sat_innen",
+"cam": {
+"loc": [
+3001.4,
+-4.2,
+13.0
+],
+"tgt": [
+3000,
+0,
+12.1
+],
+"lens": 40
+},
+"A": {
+"sats": 0,
+"sat_cut": 0
+},
+"B": {
+"sats": 0,
+"sat_cut": 1
+},
+"anchors": [
+"sat_uhren"
+]
+},
+{
+"id": "s008",
+"set": "strasse_total",
+"cam": {
+"loc": [
+3314.0125,
+-33.9925,
+23.8975
+],
+"tgt": [
+3300,
+4,
+5
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine",
+"gps_ant",
+"rtw"
+]
+},
+{
+"id": "s009",
+"set": "rz_gang",
+"cam": {
+"loc": [
+3400.0075,
+-10.9625,
+1.7175
+],
+"tgt": [
+3400,
+10,
+1.5
+],
+"lens": 22
+},
+"A": {},
+"B": null,
+"anchors": [
+"srv_uhr"
+]
+},
+{
+"id": "s010",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s011",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s012",
+"set": "rtw_strasse",
+"cam": {
+"loc": [
+3282.8975,
+-11.905,
+2.29
+],
+"tgt": [
+3294,
+-5.5,
+1.3
+],
+"lens": 28
+},
+"A": {
+"blau": 1
+},
+"B": null,
+"anchors": [
+"rtw"
+]
+},
+{
+"id": "s013",
+"set": "flug_seite",
+"cam": {
+"loc": [
+3150.0825,
+3014.9325,
+62.095
+],
+"tgt": [
+3100.0,
+3005.0,
+58.0
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane"
+]
+},
+{
+"id": "s014",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.946,
+-29.904,
+16.024
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s015",
+"set": "doc_total",
+"cam": {
+"loc": [
+3901.4,
+-1.6,
+1.55
+],
+"tgt": [
+3900.0,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s016",
+"set": "erde_bogen",
+"cam": {
+"loc": [
+2999.9075,
+-40.0625,
+26.08
+],
+"tgt": [
+3000,
+30,
+-2
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s017",
+"set": "sat_nah",
+"cam": {
+"loc": [
+3006.3825,
+-8.4375,
+15.0575
+],
+"tgt": [
+3000,
+0,
+11.6
+],
+"lens": 34
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s018",
+"set": "cockpit",
+"cam": {
+"loc": [
+3200.0,
+1498.4,
+1.55
+],
+"tgt": [
+3200.0,
+1501.5,
+1.1
+],
+"lens": 24
+},
+"A": {
+"cp_warn": 1
+},
+"B": null,
+"anchors": [
+"cp_disp_l",
+"cp_disp_c",
+"cp_disp_c2",
+"cp_disp_r"
+]
+},
+{
+"id": "s021",
+"set": "sat_innen",
+"cam": {
+"loc": [
+3001.4,
+-4.2,
+13.0
+],
+"tgt": [
+3000,
+0,
+12.1
+],
+"lens": 40
+},
+"A": {
+"sats": 0,
+"sat_cut": 1
+},
+"B": null,
+"anchors": [
+"sat_uhren"
+]
+},
+{
+"id": "s022",
+"set": "sat_unten",
+"cam": {
+"loc": [
+3003.5475,
+-6.1,
+4.375
+],
+"tgt": [
+3000,
+0,
+11.5
+],
+"lens": 28
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s023",
+"set": "sat_unten",
+"cam": {
+"loc": [
+3003.5475,
+-6.1,
+4.375
+],
+"tgt": [
+3000,
+0,
+11.5
+],
+"lens": 28
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s025",
+"set": "all_total",
+"cam": {
+"loc": [
+3014.1,
+-34.0175,
+15.9425
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s027",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s029",
+"set": "fh_total",
+"cam": {
+"loc": [
+3920.0275,
+-6199.9925,
+40.0225
+],
+"tgt": [
+4000.0,
+-6000.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fh_bahn"
+]
+},
+{
+"id": "s030",
+"set": "sat_nah",
+"cam": {
+"loc": [
+3006.38,
+-8.5,
+15.07
+],
+"tgt": [
+3000,
+0,
+11.6
+],
+"lens": 34
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s031",
+"set": "erde_bogen",
+"cam": {
+"loc": [
+2999.975,
+-40.0875,
+26.095
+],
+"tgt": [
+3000,
+30,
+-2
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s032",
+"set": "erde_bogen",
+"cam": {
+"loc": [
+2999.975,
+-40.0875,
+26.095
+],
+"tgt": [
+3000,
+30,
+-2
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s033",
+"set": "sat_unten",
+"cam": {
+"loc": [
+3003.5475,
+-6.0525,
+4.4575
+],
+"tgt": [
+3000,
+0,
+11.5
+],
+"lens": 28
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s035",
+"set": "rz_uhr",
+"cam": {
+"loc": [
+3400,
+6.5,
+2.1
+],
+"tgt": [
+3400,
+10.9,
+2.3
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"srv_uhr"
+]
+},
+{
+"id": "s036",
+"set": "sat_unten",
+"cam": {
+"loc": [
+3003.4525,
+-6.0425,
+4.505
+],
+"tgt": [
+3000,
+0,
+11.5
+],
+"lens": 28
+},
+"A": {
+"sats": 0,
+"sig": 0.35
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s038",
+"set": "dein_haus",
+"cam": {
+"loc": [
+3283.5625,
+-7.5825,
+1.955
+],
+"tgt": [
+3288,
+3,
+3.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine"
+]
+},
+{
+"id": "s039",
+"set": "sat_unten",
+"cam": {
+"loc": [
+3003.495,
+-6.01,
+4.49
+],
+"tgt": [
+3000,
+0,
+11.5
+],
+"lens": 28
+},
+"A": {
+"sats": 0,
+"sig": 0.35
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s040",
+"set": "masten_fern",
+"cam": {
+"loc": [
+3299.9275,
+-39.9975,
+5.8825
+],
+"tgt": [
+3300,
+40,
+16
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"masten_fern"
+]
+},
+{
+"id": "s042",
+"set": "mast_unten",
+"cam": {
+"loc": [
+3299.07,
+0.6725,
+0.99
+],
+"tgt": [
+3302,
+6,
+14
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s043",
+"set": "gps_antenne",
+"cam": {
+"loc": [
+3301.5,
+2.9,
+2.75
+],
+"tgt": [
+3300.9,
+4.4,
+2.42
+],
+"lens": 45
+},
+"A": {},
+"B": null,
+"anchors": [
+"gps_ant"
+]
+},
+{
+"id": "s047",
+"set": "rz_gang",
+"cam": {
+"loc": [
+3400.03,
+-10.8975,
+1.6900000000000002
+],
+"tgt": [
+3400,
+10,
+1.5
+],
+"lens": 22
+},
+"A": {},
+"B": null,
+"anchors": [
+"srv_uhr"
+]
+},
+{
+"id": "s049",
+"set": "doc_nah",
+"cam": {
+"loc": [
+3900.0,
+-0.42,
+1.32
+],
+"tgt": [
+3900.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s050",
+"set": "doc_nah",
+"cam": {
+"loc": [
+3900.0,
+-0.42,
+1.32
+],
+"tgt": [
+3900.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s053",
+"set": "uw_total",
+"cam": {
+"loc": [
+3725.1,
+-30.0975,
+11.9375
+],
+"tgt": [
+3700,
+4,
+3
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s054",
+"set": "rz_uhr",
+"cam": {
+"loc": [
+3400,
+6.5,
+2.1
+],
+"tgt": [
+3400,
+10.9,
+2.3
+],
+"lens": 30
+},
+"A": {
+"srv_alarm": 0
+},
+"B": null,
+"anchors": [
+"srv_uhr"
+]
+},
+{
+"id": "s055",
+"set": "sat_nah",
+"cam": {
+"loc": [
+3006.4475,
+-8.605,
+15.015
+],
+"tgt": [
+3000,
+0,
+11.6
+],
+"lens": 34
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s056",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s057",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s058",
+"set": "sat_nah",
+"cam": {
+"loc": [
+3006.5975,
+-8.565,
+15.0175
+],
+"tgt": [
+3000,
+0,
+11.6
+],
+"lens": 34
+},
+"A": {
+"sats": 0,
+"sig": 1
+},
+"B": {
+"sats": 0,
+"sig": 0
+},
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s059",
+"set": "all_total",
+"cam": {
+"loc": [
+3013.9225,
+-34.045,
+15.88
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {
+"sig": 0
+},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s061",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s062",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s065",
+"set": "strasse_total",
+"cam": {
+"loc": [
+3313.92,
+-33.9975,
+24.0375
+],
+"tgt": [
+3300,
+4,
+5
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine",
+"gps_ant",
+"rtw"
+]
+},
+{
+"id": "s066",
+"set": "masten_fern",
+"cam": {
+"loc": [
+3299.985,
+-39.9775,
+6.085
+],
+"tgt": [
+3300,
+40,
+16
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"masten_fern"
+]
+},
+{
+"id": "s067",
+"set": "karte_eu",
+"cam": {
+"loc": [
+-2.898,
+167.796,
+37.964
+],
+"tgt": [
+-3,
+197,
+0
+],
+"lens": 35
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s068",
+"set": "schrank_innen",
+"cam": {
+"loc": [
+3300.4,
+2.3,
+1.75
+],
+"tgt": [
+3300.4,
+4.4,
+1.45
+],
+"lens": 30
+},
+"A": {
+"schrank_cut": 1,
+"drift": 1
+},
+"B": null,
+"anchors": [
+"schrank_uhr"
+]
+},
+{
+"id": "s069",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s070",
+"set": "doc_total",
+"cam": {
+"loc": [
+3901.4,
+-1.6,
+1.55
+],
+"tgt": [
+3900.0,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s071",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s072",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s073",
+"set": "rz_atom",
+"cam": {
+"loc": [
+3399.2,
+-11.3,
+1.4
+],
+"tgt": [
+3401.3,
+-9.6,
+1.2
+],
+"lens": 30
+},
+"A": {
+"uhr": 1
+},
+"B": null,
+"anchors": [
+"atomuhr"
+]
+},
+{
+"id": "s074",
+"set": "rz_atom",
+"cam": {
+"loc": [
+3399.2,
+-11.3,
+1.4
+],
+"tgt": [
+3401.3,
+-9.6,
+1.2
+],
+"lens": 30
+},
+"A": {
+"uhr": 1
+},
+"B": null,
+"anchors": [
+"atomuhr"
+]
+},
+{
+"id": "s075",
+"set": "lw_total",
+"cam": {
+"loc": [
+3790.03,
+5850.1025,
+25.06
+],
+"tgt": [
+3805.0,
+6010.0,
+60.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"lw_mast"
+]
+},
+{
+"id": "s076",
+"set": "lw_total",
+"cam": {
+"loc": [
+3790.03,
+5850.1025,
+25.06
+],
+"tgt": [
+3805.0,
+6010.0,
+60.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"lw_mast"
+]
+},
+{
+"id": "s077",
+"set": "mast_schrank",
+"cam": {
+"loc": [
+3299.2,
+0.6,
+1.9
+],
+"tgt": [
+3300.4,
+4.4,
+1.6
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"gps_ant",
+"schrank_uhr"
+]
+},
+{
+"id": "s079",
+"set": "karte_ost",
+"cam": {
+"loc": [
+14.102,
+196.21,
+22.066
+],
+"tgt": [
+16,
+212,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s080",
+"set": "flug_total",
+"cam": {
+"loc": [
+3059.9925,
+2960.085,
+71.95
+],
+"tgt": [
+3100.0,
+3010.0,
+58.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s082",
+"set": "fh_bahn",
+"cam": {
+"loc": [
+4000.0175,
+-6189.9925,
+3.945
+],
+"tgt": [
+4000.0,
+-5900.0,
+0.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"fh_bahn"
+]
+},
+{
+"id": "s083",
+"set": "flug_seite",
+"cam": {
+"loc": [
+3149.8875,
+3015.0475,
+61.9775
+],
+"tgt": [
+3100.0,
+3005.0,
+58.0
+],
+"lens": 26
+},
+"A": {
+"turn": 0
+},
+"B": {
+"turn": 1
+},
+"anchors": [
+"plane"
+]
+},
+{
+"id": "s085",
+"set": "sat_unten",
+"cam": {
+"loc": [
+3003.41,
+-6.0775,
+4.44
+],
+"tgt": [
+3000,
+0,
+11.5
+],
+"lens": 28
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s090",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s092",
+"set": "route_total",
+"cam": {
+"loc": [
+-13.778,
+-17.856,
+10.874
+],
+"tgt": [
+-3,
+0,
+0
+],
+"lens": 34
+},
+"A": {
+"lights": 0.75
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s093",
+"set": "schiff_total",
+"cam": {
+"loc": [
+3560.0825,
+-3109.9575,
+30.025
+],
+"tgt": [
+3600.0,
+-3000.0,
+6.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"schiff"
+]
+},
+{
+"id": "s094",
+"set": "bruecke_disp",
+"cam": {
+"loc": [
+3659.2,
+-1500.7,
+1.45
+],
+"tgt": [
+3659.2,
+-1499.1,
+1.25
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"br_disp"
+]
+},
+{
+"id": "s096",
+"set": "karte_ost",
+"cam": {
+"loc": [
+14.144,
+195.874,
+21.82
+],
+"tgt": [
+16,
+212,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s098",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s100",
+"set": "karte_ost",
+"cam": {
+"loc": [
+13.832,
+195.97,
+22.162
+],
+"tgt": [
+16,
+212,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s101",
+"set": "doc_nah",
+"cam": {
+"loc": [
+3900.0,
+-0.42,
+1.32
+],
+"tgt": [
+3900.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s102",
+"set": "sat_nah",
+"cam": {
+"loc": [
+3006.6,
+-8.5175,
+15.02
+],
+"tgt": [
+3000,
+0,
+11.6
+],
+"lens": 34
+},
+"A": {
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s103",
+"set": "all_total",
+"cam": {
+"loc": [
+3014.03,
+-33.9925,
+15.96
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s106",
+"set": "sat_unten",
+"cam": {
+"loc": [
+3003.4575,
+-6.0275,
+4.4575
+],
+"tgt": [
+3000,
+0,
+11.5
+],
+"lens": 28
+},
+"A": {
+"sats": 0,
+"sig": 1
+},
+"B": {
+"sig": 0.35
+},
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s107",
+"set": "strasse_total",
+"cam": {
+"loc": [
+3313.985,
+-34.12,
+24.0
+],
+"tgt": [
+3300,
+4,
+5
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine",
+"gps_ant",
+"rtw"
+]
+},
+{
+"id": "s108",
+"set": "strasse_total",
+"cam": {
+"loc": [
+3313.985,
+-34.12,
+24.0
+],
+"tgt": [
+3300,
+4,
+5
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine",
+"gps_ant",
+"rtw"
+]
+},
+{
+"id": "s109",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s110",
+"set": "flug_total",
+"cam": {
+"loc": [
+3059.915,
+2959.8925,
+72.03
+],
+"tgt": [
+3100.0,
+3010.0,
+58.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s111",
+"set": "flug_total",
+"cam": {
+"loc": [
+3059.915,
+2959.8925,
+72.03
+],
+"tgt": [
+3100.0,
+3010.0,
+58.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s112",
+"set": "flug_seite",
+"cam": {
+"loc": [
+3150.04,
+3015.01,
+61.975
+],
+"tgt": [
+3100.0,
+3005.0,
+58.0
+],
+"lens": 26
+},
+"A": {
+"turn": 0
+},
+"B": {
+"turn": 0.5
+},
+"anchors": [
+"plane"
+]
+},
+{
+"id": "s113",
+"set": "flug_seite",
+"cam": {
+"loc": [
+3150.04,
+3015.01,
+61.975
+],
+"tgt": [
+3100.0,
+3005.0,
+58.0
+],
+"lens": 26
+},
+"A": {
+"turn": 0.5
+},
+"B": null,
+"anchors": [
+"plane"
+]
+},
+{
+"id": "s115",
+"set": "flug_hinten",
+"cam": {
+"loc": [
+3107.9275,
+2945.0325,
+65.9625
+],
+"tgt": [
+3100.0,
+3060.0,
+40.0
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s116",
+"set": "flug_hinten",
+"cam": {
+"loc": [
+3107.9275,
+2945.0325,
+65.9625
+],
+"tgt": [
+3100.0,
+3060.0,
+40.0
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s117",
+"set": "karte_eu",
+"cam": {
+"loc": [
+-2.928,
+167.91,
+38.234
+],
+"tgt": [
+-3,
+197,
+0
+],
+"lens": 35
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s119",
+"set": "sat_nah",
+"cam": {
+"loc": [
+3006.4125,
+-8.5775,
+15.0175
+],
+"tgt": [
+3000,
+0,
+11.6
+],
+"lens": 34
+},
+"A": {
+"sats": 0,
+"sig": 1
+},
+"B": {
+"sats": 0,
+"sig": 0
+},
+"anchors": [
+"sat_body"
+]
+},
+{
+"id": "s120",
+"set": "karte_ost",
+"cam": {
+"loc": [
+13.808,
+196.156,
+21.916
+],
+"tgt": [
+16,
+212,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s121",
+"set": "all_total",
+"cam": {
+"loc": [
+3014.07,
+-33.88,
+15.92
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {
+"sig": 1,
+"sats": 1
+},
+"B": {
+"sig": 0,
+"sats": 0
+},
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s122",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.246,
+-30.072,
+16.162
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s123",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s124",
+"set": "all_total",
+"cam": {
+"loc": [
+3013.9425,
+-33.95,
+15.9775
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {
+"sig": 1,
+"sats": 1
+},
+"B": {
+"sig": 0,
+"sats": 0
+},
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s125",
+"set": "doc_nah",
+"cam": {
+"loc": [
+3900.0,
+-0.42,
+1.32
+],
+"tgt": [
+3900.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s126",
+"set": "doc_nah",
+"cam": {
+"loc": [
+3900.0,
+-0.42,
+1.32
+],
+"tgt": [
+3900.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s127",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s129",
+"set": "flug_seite",
+"cam": {
+"loc": [
+3150.0075,
+3014.9925,
+61.9425
+],
+"tgt": [
+3100.0,
+3005.0,
+58.0
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane"
+]
+},
+{
+"id": "s130",
+"set": "fh_total",
+"cam": {
+"loc": [
+3919.9725,
+-6199.9475,
+40.1025
+],
+"tgt": [
+4000.0,
+-6000.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fh_bahn"
+]
+},
+{
+"id": "s131",
+"set": "rtw_strasse",
+"cam": {
+"loc": [
+3283.07,
+-12.0975,
+2.185
+],
+"tgt": [
+3294,
+-5.5,
+1.3
+],
+"lens": 28
+},
+"A": {
+"blau": 1
+},
+"B": null,
+"anchors": [
+"rtw"
+]
+},
+{
+"id": "s132",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s134",
+"set": "dein_haus",
+"cam": {
+"loc": [
+3283.3875,
+-7.485,
+2.0225
+],
+"tgt": [
+3288,
+3,
+3.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine"
+]
+},
+{
+"id": "s135",
+"set": "schrank_innen",
+"cam": {
+"loc": [
+3300.4,
+2.3,
+1.75
+],
+"tgt": [
+3300.4,
+4.4,
+1.45
+],
+"lens": 30
+},
+"A": {
+"schrank_cut": 0
+},
+"B": {
+"schrank_cut": 1
+},
+"anchors": [
+"schrank_uhr"
+]
+},
+{
+"id": "s136",
+"set": "schrank_innen",
+"cam": {
+"loc": [
+3300.4,
+2.3,
+1.75
+],
+"tgt": [
+3300.4,
+4.4,
+1.45
+],
+"lens": 30
+},
+"A": {
+"schrank_cut": 1
+},
+"B": null,
+"anchors": [
+"schrank_uhr"
+]
+},
+{
+"id": "s137",
+"set": "mast_schrank",
+"cam": {
+"loc": [
+3299.2,
+0.6,
+1.9
+],
+"tgt": [
+3300.4,
+4.4,
+1.6
+],
+"lens": 30
+},
+"A": {
+"drift": 1
+},
+"B": null,
+"anchors": [
+"gps_ant",
+"schrank_uhr"
+]
+},
+{
+"id": "s138",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s139",
+"set": "dein_haus",
+"cam": {
+"loc": [
+3283.425,
+-7.405,
+1.9025
+],
+"tgt": [
+3288,
+3,
+3.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine"
+]
+},
+{
+"id": "s140",
+"set": "masten_fern",
+"cam": {
+"loc": [
+3299.9675,
+-39.965,
+6.04
+],
+"tgt": [
+3300,
+40,
+16
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"masten_fern"
+]
+},
+{
+"id": "s141",
+"set": "strasse_total",
+"cam": {
+"loc": [
+3314.055,
+-34.02,
+23.975
+],
+"tgt": [
+3300,
+4,
+5
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine",
+"gps_ant",
+"rtw"
+]
+},
+{
+"id": "s143",
+"set": "rz_gang",
+"cam": {
+"loc": [
+3399.8975,
+-11.03,
+1.59
+],
+"tgt": [
+3400,
+10,
+1.5
+],
+"lens": 22
+},
+"A": {},
+"B": null,
+"anchors": [
+"srv_uhr"
+]
+},
+{
+"id": "s144",
+"set": "rz_atom",
+"cam": {
+"loc": [
+3399.2,
+-11.3,
+1.4
+],
+"tgt": [
+3401.3,
+-9.6,
+1.2
+],
+"lens": 30
+},
+"A": {
+"uhr": 1
+},
+"B": null,
+"anchors": [
+"atomuhr"
+]
+},
+{
+"id": "s145",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s147",
+"set": "uw_total",
+"cam": {
+"loc": [
+3724.8975,
+-29.89,
+11.935
+],
+"tgt": [
+3700,
+4,
+3
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s148",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.748,
+-29.97,
+15.94
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.9
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s149",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.748,
+-29.97,
+15.94
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.9
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s150",
+"set": "rz_gang",
+"cam": {
+"loc": [
+3399.915,
+-10.905,
+1.7075
+],
+"tgt": [
+3400,
+10,
+1.5
+],
+"lens": 22
+},
+"A": {},
+"B": null,
+"anchors": [
+"srv_uhr"
+]
+},
+{
+"id": "s151",
+"set": "uw_total",
+"cam": {
+"loc": [
+3724.89,
+-29.9225,
+12.075
+],
+"tgt": [
+3700,
+4,
+3
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s152",
+"set": "rtw_strasse",
+"cam": {
+"loc": [
+3282.94,
+-12.0125,
+2.205
+],
+"tgt": [
+3294,
+-5.5,
+1.3
+],
+"lens": 28
+},
+"A": {
+"blau": 1
+},
+"B": null,
+"anchors": [
+"rtw"
+]
+},
+{
+"id": "s153",
+"set": "doc_nah",
+"cam": {
+"loc": [
+3900.0,
+-0.42,
+1.32
+],
+"tgt": [
+3900.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s155",
+"set": "rz_gang",
+"cam": {
+"loc": [
+3399.9125,
+-11.0625,
+1.6975
+],
+"tgt": [
+3400,
+10,
+1.5
+],
+"lens": 22
+},
+"A": {},
+"B": null,
+"anchors": [
+"srv_uhr"
+]
+},
+{
+"id": "s156",
+"set": "route_total",
+"cam": {
+"loc": [
+-14.096,
+-17.916,
+10.796
+],
+"tgt": [
+-3,
+0,
+0
+],
+"lens": 34
+},
+"A": {
+"lights": 0.75
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s157",
+"set": "route_total",
+"cam": {
+"loc": [
+-14.096,
+-17.916,
+10.796
+],
+"tgt": [
+-3,
+0,
+0
+],
+"lens": 34
+},
+"A": {
+"lights": 0.75
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s158",
+"set": "rtw_strasse",
+"cam": {
+"loc": [
+3282.885,
+-11.985,
+2.1775
+],
+"tgt": [
+3294,
+-5.5,
+1.3
+],
+"lens": 28
+},
+"A": {
+"blau": 1
+},
+"B": null,
+"anchors": [
+"rtw"
+]
+},
+{
+"id": "s159",
+"set": "masten_fern",
+"cam": {
+"loc": [
+3300.0125,
+-39.9,
+5.935
+],
+"tgt": [
+3300,
+40,
+16
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"masten_fern"
+]
+},
+{
+"id": "s160",
+"set": "flug_total",
+"cam": {
+"loc": [
+3060.0075,
+2959.945,
+71.9875
+],
+"tgt": [
+3100.0,
+3010.0,
+58.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s161",
+"set": "karte_ost",
+"cam": {
+"loc": [
+13.73,
+196.114,
+21.796
+],
+"tgt": [
+16,
+212,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s162",
+"set": "flug_hinten",
+"cam": {
+"loc": [
+3108.0125,
+2944.975,
+65.99
+],
+"tgt": [
+3100.0,
+3060.0,
+40.0
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s163",
+"set": "fh_total",
+"cam": {
+"loc": [
+3919.885,
+-6200.0775,
+40.0025
+],
+"tgt": [
+4000.0,
+-6000.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fh_bahn"
+]
+},
+{
+"id": "s164",
+"set": "fh_total",
+"cam": {
+"loc": [
+3919.885,
+-6200.0775,
+40.0025
+],
+"tgt": [
+4000.0,
+-6000.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fh_bahn"
+]
+},
+{
+"id": "s165",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s166",
+"set": "fh_bahn",
+"cam": {
+"loc": [
+4000.05,
+-6190.005,
+3.9275
+],
+"tgt": [
+4000.0,
+-5900.0,
+0.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"fh_bahn"
+]
+},
+{
+"id": "s167",
+"set": "fh_bahn",
+"cam": {
+"loc": [
+4000.05,
+-6190.005,
+3.9275
+],
+"tgt": [
+4000.0,
+-5900.0,
+0.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"fh_bahn"
+]
+},
+{
+"id": "s168",
+"set": "lw_total",
+"cam": {
+"loc": [
+3790.06,
+5849.9175,
+25.0325
+],
+"tgt": [
+3805.0,
+6010.0,
+60.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"lw_mast"
+]
+},
+{
+"id": "s173",
+"set": "mast_schrank",
+"cam": {
+"loc": [
+3299.2,
+0.6,
+1.9
+],
+"tgt": [
+3300.4,
+4.4,
+1.6
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"gps_ant",
+"schrank_uhr"
+]
+},
+{
+"id": "s174",
+"set": "schrank_innen",
+"cam": {
+"loc": [
+3300.4,
+2.3,
+1.75
+],
+"tgt": [
+3300.4,
+4.4,
+1.45
+],
+"lens": 30
+},
+"A": {
+"schrank_cut": 0
+},
+"B": {
+"schrank_cut": 1
+},
+"anchors": [
+"schrank_uhr"
+]
+},
+{
+"id": "s175",
+"set": "schrank_innen",
+"cam": {
+"loc": [
+3300.4,
+2.3,
+1.75
+],
+"tgt": [
+3300.4,
+4.4,
+1.45
+],
+"lens": 30
+},
+"A": {
+"schrank_cut": 1
+},
+"B": null,
+"anchors": [
+"schrank_uhr"
+]
+},
+{
+"id": "s176",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s177",
+"set": "karte_ost",
+"cam": {
+"loc": [
+13.838,
+196.156,
+21.988
+],
+"tgt": [
+16,
+212,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_tartu",
+"pin_helsinki",
+"pin_kaliningrad",
+"pin_berlin",
+"pin_moskau",
+"pin_frankfurt",
+"pin_mainflingen",
+"pin_warschau",
+"pin_stockholm",
+"pin_riga",
+"pin_vilnius",
+"pin_london"
+]
+},
+{
+"id": "s178",
+"set": "schiff_total",
+"cam": {
+"loc": [
+3560.11,
+-3109.9075,
+30.06
+],
+"tgt": [
+3600.0,
+-3000.0,
+6.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"schiff"
+]
+},
+{
+"id": "s179",
+"set": "schiff_total",
+"cam": {
+"loc": [
+3560.11,
+-3109.9075,
+30.06
+],
+"tgt": [
+3600.0,
+-3000.0,
+6.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"schiff"
+]
+},
+{
+"id": "s180",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s181",
+"set": "doc_total",
+"cam": {
+"loc": [
+3901.4,
+-1.6,
+1.55
+],
+"tgt": [
+3900.0,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"g_doc"
+]
+},
+{
+"id": "s182",
+"set": "all_total",
+"cam": {
+"loc": [
+3014.1025,
+-33.91,
+16.0125
+],
+"tgt": [
+3000,
+4,
+4
+],
+"lens": 30
+},
+"A": {
+"sig": 0,
+"sats": 0
+},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+},
+{
+"id": "s183",
+"set": "rz_atom",
+"cam": {
+"loc": [
+3399.2,
+-11.3,
+1.4
+],
+"tgt": [
+3401.3,
+-9.6,
+1.2
+],
+"lens": 30
+},
+"A": {
+"uhr": 1
+},
+"B": null,
+"anchors": [
+"atomuhr"
+]
+},
+{
+"id": "s184",
+"set": "dein_haus",
+"cam": {
+"loc": [
+3283.45,
+-7.45,
+1.9775
+],
+"tgt": [
+3288,
+3,
+3.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine"
+]
+},
+{
+"id": "s185",
+"set": "dein_haus",
+"cam": {
+"loc": [
+3283.45,
+-7.45,
+1.9775
+],
+"tgt": [
+3288,
+3,
+3.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_mine"
+]
+},
+{
+"id": "s186",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.706,
+-29.742,
+15.808
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s187",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.706,
+-29.742,
+15.808
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s189",
+"set": "sat_innen",
+"cam": {
+"loc": [
+3001.4,
+-4.2,
+13.0
+],
+"tgt": [
+3000,
+0,
+12.1
+],
+"lens": 40
+},
+"A": {
+"sats": 0,
+"sat_cut": 1
+},
+"B": null,
+"anchors": [
+"sat_uhren"
+]
+},
+{
+"id": "s190",
+"set": "flug_total",
+"cam": {
+"loc": [
+3059.9775,
+2959.895,
+71.9075
+],
+"tgt": [
+3100.0,
+3010.0,
+58.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"plane",
+"rwy"
+]
+},
+{
+"id": "s191",
+"set": "erde_bogen",
+"cam": {
+"loc": [
+3000.0275,
+-39.96,
+25.9475
+],
+"tgt": [
+3000,
+30,
+-2
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"sat_body",
+"orbit"
+]
+}
+]

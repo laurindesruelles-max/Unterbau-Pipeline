@@ -1,0 +1,67 @@
+UPLOAD-PAKET – Unterbau 007 „Was passiert, wenn GPS ausfällt?“
+
+Titel (vidIQ 80): Was passiert, wenn GPS ausfällt?
+Alternativtitel (Test & Compare): 1) Ohne GPS: Was zuerst ausfällt  2) Die Uhr im All, an der alles hängt
+Format: Was wäre, wenn …
+Kategorie: Bildung (27)
+Playlist: „Was wäre, wenn …“ (neu, falls noch nicht vorhanden) – Alternative: „Internet & Daten – was unter der Oberfläche läuft“
+Termin: Samstag, 5.12.2026, 19:00 Uhr (Europe/Berlin), öffentlich
+KI-Kennzeichnung: YouTube „Veränderte oder synthetische Inhalte“ = ja (KI-Stimme, KI-Thumbnail-Motiv)
+Tags: GPS, GPS Ausfall, was passiert wenn GPS ausfällt, GPS Störung, Jamming, Spoofing, GPS Jamming Ostsee, Satellitennavigation, Galileo, Atomuhr, GPS Zeit, Mobilfunk, Handynetz, Blackout, Kritische Infrastruktur, eLoran, Tartu, Erklärvideo, Doku, Unterbau
+Thumbnails: thumb_A.jpg (Wenn GPS / ausfällt – Empfehlung), thumb_B.jpg (Die Uhr im / All), thumb_C.jpg (Ohne GPS? / Was dann)
+Shorts: siehe Shorts_Texte.txt (7 Stück, Laurin postet)
+
+BESCHREIBUNG
+25. April 2024, Anflug auf Tartu in Estland: Das GPS eines Linienflugzeugs empfängt nur noch Störungen, die Maschine muss umdrehen. Was passiert, wenn GPS nicht nur dort ausfällt, sondern überall? GPS ist vor allem eine Uhr im All. An ihr hängen der Mobilfunkmast in deiner Straße, die Börse und vieles mehr. Wir zeigen, was in den ersten Minuten, Stunden und Tagen passiert, wer den Schalter hat und wer am meisten verliert.
+
+Kapitel
+0:00 Anflug auf Tartu
+0:47 Die Uhr im All
+2:55 Dreizehn Millionstel
+4:23 Wer den Schalter hat
+6:57 Wenn alle schweigen
+9:00 Drei Szenarien
+
+Die Flugszene ist nachgestellt, der weltweite Ausfall ist ein Gedankenexperiment (nach einer US-Studie). Bilder und Animationen sind selbst gebaut (3D-Modellwelt, eigene Grafiken); die Thumbnail-Motive sind mit KI erstellt. Die Stimme ist KI-generiert. Echte Videoclips: Pixabay (Pixabay Content License). Geräusch „noiseburst.wav“ von theplax (CC BY): https://freesound.org/people/theplax/sounds/620517
+
+Quellen
+Tartu 2024
+- ERR: https://news.err.ee/1609326783/expert-finnair-will-have-to-discontinue-tartu-flights-if-solution-not-found
+- Finnair: https://www.finnair.com/en/flight-information/archived-travel-information/finnair-suspends-flights-between-helsinki-and-tartu-for-a-month-3383244
+- ERR, Wiederaufnahme: https://www.err.ee/1609343595/finnair-jatkab-2-juunist-tartu-lende
+
+Die Uhr im All
+- gps.gov, Satelliten: https://www.gps.gov/systems/gps/space
+- GPS SPS Performance Standard 2020: https://www.gps.gov/technical/ps/2020-SPS-performance-standard.pdf
+- GPS World, Relativität: https://www.gpsworld.com/inside-the-box-gps-and-relativity/
+- Ericsson, 5G-Synchronisation: https://www.ericsson.com/en/reports-and-papers/ericsson-technology-review/articles/5g-synchronization-requirements-and-solutions
+- Delegierte VO (EU) 2017/574: https://eur-lex.europa.eu/eli/reg_del/2017/574/oj/eng
+
+Dreizehn Millionstel (2016)
+- RNTF, Ereignis 26.01.2016: https://rntfnd.org/wp-content/uploads/26-January-2016-GPS-Event.pdf
+- Curry, CGSIC 2016: https://www.gps.gov/cgsic/meetings/2016/curry.pdf
+- US Air Force, SVN 23: https://www.310sw.afrc.af.mil/News/Article-Display/Article/944951/2-sops-bids-farewell-to-miracle-satellite
+- Inside GNSS (BBC/Chronos): https://insidegnss.com/bbc-chronos-report-on-lengthy-disruptions-caused-by-gps-timing-problem/
+
+Wer den Schalter hat
+- CBS, Kreml 2016: https://www.cbsnews.com/news/kremlin-device-blocking-gps-russia-vladimir-putin-residence-programmer-says
+- MARAD, Schwarzes Meer 2017: https://www.maritime.dot.gov/msci/2017-005a-black-sea-gps-interference
+- Traficom (Finnland): https://tieto.traficom.fi/en/statistics/satellite-navigation-service-interferences-finland
+- aerotelegraph, März 2024: https://www.aerotelegraph.com/grosse-gps-stoeraktion-trifft-auch-nordosten-deutschlands
+- ICAO-Rat, 13.06.2025: https://www.icao.int/sites/default/files/about-icao/Council/Council%20Documentation/235/C-DECs/C.235.DEC_.07.EN_.pdf
+- gps.gov, Finanzierung: https://www.gps.gov/policy/funding
+- gps.gov, Selective Availability: https://gps.gov/selective-availability
+- Nextgov, 1983: https://nextgov.com/digital-government/2014/11/how-1983-plane-crash-helped-speed-civilian-use-gps/98000
+- EUSPA, Galileo 2019: https://www.euspa.europa.eu/newsroom-events/news-archive/galileo-initial-services-have-now-been-restored
+
+Wenn alle schweigen
+- NIST/RTI 2019: https://www.nist.gov/system/files/documents/2020/02/06/gps_finalreport618.pdf
+- PNNL (Stromnetz), CGSIC 2023: https://www.gps.gov/cgsic/meetings/2023/dagle.pdf
+- London Economics für die UK-Regierung: https://gov.uk/government/publications/report-the-economic-impact-on-the-uk-of-a-disruption-to-gnss/the-economic-impact-on-the-uk-of-a-disruption-to-gnss-executive-summary
+
+Drei Szenarien
+- gov.uk, eLoran: https://www.gov.uk/government/news/landmark-government-investment-to-safeguard-the-essential-signals-we-all-rely-on
+- US Navy, Sextant: https://www.navy.mil/Press-Office/News-Stories/Article/2264003/charting-a-new-course-celestial-navigation-returns-to-usna/
+- PTB, DCF77: https://www.ptb.de/cms/ptb/fachabteilungen/abt4/fb-44/ag-442/verbreitung-der-gesetzlichen-zeit/dcf77/reichweite.html
+
+Keine Verbindung zu den genannten Unternehmen und Behörden. Fehler korrigieren wir hier mit Zeitstempel.

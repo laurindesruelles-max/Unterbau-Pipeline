@@ -1,4 +1,4 @@
-# Skript 006 – Was passiert, wenn GPS ausfällt? (Fassung 3 nach Kritiker + Faktencheck, 30.11.2026)
+# Skript 007 – Was passiert, wenn GPS ausfällt? (Fassung 3 nach Kritiker + Faktencheck, 30.11.2026)
 
 Format: Was wäre, wenn … Roter Faden: der Mobilfunkmast in deiner Straße mit kleiner GPS-Antenne (die Uhr) + der Flug nach Tartu (Rahmen).
 Hauptfrage: Was passiert, wenn GPS nicht nur hier ausfällt, sondern überall? (Antwort in Teil 5, ca. 8:20)
@@ -120,7 +120,7 @@ Die andere ist unbequemer.
 GPS gehört gar nicht der Welt.
 Es gehört der US-Regierung.
 Betrieben wird es von der US Space Force.
-Die USA zahlen rund zwei Milliarden Dollar im Jahr. Für dich ist es gratis.
+Bezahlt wird es von den US-Steuerzahlern. Für dich ist es gratis.
 Und die USA haben ihr Signal schon einmal absichtlich schlechter gemacht.
 Bis zum Jahr zweitausend machten sie jedes zivile Navi bewusst ungenauer.
 Erst in der Nacht zum zweiten Mai zweitausend schalten sie diese Bremse ab.

@@ -1,0 +1,185 @@
+   2.2s Bildschirm/Dokument: scr_gps_lost.png
+   2.2s Bildschirm/Dokument: scr_gps_noise.png
+   2.2s Einblendung: GPS: nur noch Störungen
+   4.4s Einblendung: Tartu, Estland · 25. April 2024
+   8.9s Einblendung: Anflugverfahren: GPS
+  11.9s Einblendung: Was, wenn es überall ausfällt?
+  18.7s Einblendung: eine Uhr
+  21.0s Einblendung: der Mast in deiner Straße
+  23.5s Einblendung: Handynetz · Börse
+  26.0s Einblendung: Minuten · Stunden · Tage
+  30.6s Einblendung: Wer hat den Schalter? Wer verliert?
+  34.0s Einblendung: Szene nachgestellt
+  36.8s Einblendung: Gedankenexperiment
+  39.7s Bildschirm/Dokument: doc_quellen.png
+  42.5s Karte: WAS PASSIERT, WENN GPS AUSFÄLLT? UNTERBAU
+  47.1s Karte: KAPITEL 1 Die Uhr im All
+  51.6s Bildschirm/Dokument: scr_gps_lost.png
+  51.6s Bildschirm/Dokument: scr_gps_noise.png
+  55.0s Grafik counter: {"label": "GPS-SATELLITEN", "value": 30, "prefix": "> ", "caption": "in gut 20.000 km Höhe · 2 Umläufe pro Tag"}
+  60.3s Einblendung: 2 Umläufe pro Tag
+  62.9s Einblendung: Atomuhren an Bord
+  65.2s Einblendung: wer · wo · wie spät
+  72.1s Grafik flow: {"label": "LAUFZEIT ≈ 0,07 SEKUNDEN", "nodes": [{"icon": "clock", "label": "Satellit"}, {"icon": "phone", "label": "dein Handy"}], "packet": "doc"}
+  77.2s Einblendung: Laufzeit → Entfernung
+  80.4s Grafik stack: {"label": "POSITION AUS VIER SATELLITEN", "cards": [["Satellit 1", "Entfernung"], ["Satellit 2", "Entfernung"], ["Satellit 3", "Entfernung → Position"], ["Satellit 4", "korrigiert die Handy-Uhr"]], "symbol": "4", "question": "3 für den Ort · 1 für die Uhr"}
+  86.1s Einblendung: Das Entscheidende: die Zeit
+  88.5s Grafik counter: {"label": "1 MILLIONSTELSEKUNDE FEHLER", "value": 300, "suffix": " m", "caption": "liegt deine Position daneben"}
+  92.8s Einblendung: ≈ 3 Fußballfelder
+  95.4s Einblendung: unfassbar genau
+  98.7s Einblendung: Einstein: Tempo bremst
+ 103.2s Einblendung: schwächere Schwerkraft: treibt an
+ 106.1s Grafik counter: {"label": "UHREN IM ALL", "value": 38, "prefix": "+ ", "suffix": " µs", "caption": "gehen pro Tag vor (Millionstelsekunden)"}
+ 110.5s Bildschirm/Dokument: scr_drift.png
+ 110.5s Einblendung: ohne Korrektur: nach 1 Tag unbrauchbar
+ 117.6s Grafik flip: {"front": {"icon": "power", "title": "Signal am Boden"}, "back": {"title": "< 1 Billiardstel Watt", "sub": "leiser als das Rauschen"}, "at": 2.0}
+ 125.4s Einblendung: leicht zu stören
+ 131.1s Einblendung: nicht nur Navis
+ 136.2s Einblendung: GPS-Antenne
+ 141.8s Grafik flow: {"label": "GLEICHTAKT · MAX. 3 µs", "nodes": [{"icon": "clock", "label": "Uhr im All"}, {"icon": "tower", "label": "Mast A"}, {"icon": "tower", "label": "Mast B"}], "packet": "doc"}
+ 146.1s Einblendung: Takt vom Himmel
+ 148.9s Einblendung: Börse
+ 152.0s Grafik counter: {"label": "HOCHFREQUENZHANDEL (EU)", "value": 100, "suffix": " µs", "caption": "höchstens Abweichung · Millionstelsekunden"}
+ 156.3s Bildschirm/Dokument: doc_eu.png
+ 158.7s Bildschirm/Dokument: doc_eu.png
+ 161.2s Einblendung: Digitalradio
+ 163.7s Einblendung: Rechenzentren
+ 166.2s Einblendung: Stromnetz
+ 168.7s Bildschirm/Dokument: scr_zeit_ok.png
+ 168.7s Einblendung: Was, wenn die Uhr falsch geht?
+ 175.3s Karte: KAPITEL 2 Dreizehn Millionstel
+ 179.8s Tafel: 26. JAN. 2016 | COLORADO
+ 183.5s Einblendung: in den Ruhestand
+ 187.7s Einblendung: SVN 23 · der älteste im Netz
+ 191.8s Grafik bars: {"label": "SVN 23 · LEBENSDAUER", "unit": " Jahre", "bars": [["gebaut für", 7.5, false], ["durchgehalten (über)", 25, true]]}
+ 196.9s Bildschirm/Dokument: scr_upload.png
+ 196.9s Bildschirm/Dokument: scr_tabelle.png
+ 196.9s Bildschirm/Dokument: scr_sats.png
+ 199.4s Bildschirm/Dokument: scr_upload.png
+ 199.4s Bildschirm/Dokument: scr_tabelle.png
+ 199.4s Bildschirm/Dokument: scr_sats.png
+ 202.0s Grafik grid: {"label": "JANUAR 2016", "n": 30, "icon": "clock", "value": 15, "suffix": " Satelliten", "caption": "bekommen fehlerhafte Daten hochgeladen", "count": 15}
+ 207.9s Grafik counter: {"label": "FALSCHE WELTZEIT", "value": 13, "suffix": " µs", "caption": "daneben · Millionstelsekunden"}
+ 212.5s Einblendung: Position: stimmt
+ 215.5s Einblendung: Uhr: ein Erdbeben
+ 218.5s Einblendung: Großbritannien
+ 218.5s Einblendung: Schweden
+ 222.8s Einblendung: eigene Uhr übernimmt
+ 225.5s Bildschirm/Dokument: scr_alarm.png
+ 225.5s Bildschirm/Dokument: scr_alarm2.png
+ 225.5s Bildschirm/Dokument: scr_alarm2.png
+ 225.5s Einblendung: ≈ 2.500 Alarme / bei einem Netzbetreiber
+ 229.2s Einblendung: BBC: Digitalradio fällt aus
+ 231.9s Einblendung: gut 5 Stunden
+ 235.4s Tafel: TAG 1 | TAG 2
+ 238.9s Einblendung: eigene Atomuhr als Reserve
+ 243.9s Einblendung: Zeit per Funk vom Boden / Angabe des Anbieters
+ 250.3s Einblendung: Wer nur am Himmel hängt, braucht eine eigene Uhr.
+ 254.5s Grafik flip: {"front": {"icon": "clock", "title": "13 Millionstelsekunden"}, "back": {"title": "Wimpernschlag", "sub": "dauert tausende Male länger"}, "at": 2.0}
+ 259.0s Einblendung: Ostsee: Absicht
+ 263.4s Karte: KAPITEL 3 Wer den Schalter hat
+ 267.9s Einblendung: Anflug Tartu
+ 271.4s Einblendung: kein Landesystem am Boden
+ 274.3s Einblendung: zurück nach Helsinki
+ 277.5s Grafik map: {"label": "HELSINKI – TARTU", "view": [25.8, 59.3, 9000], "pins": [{"lonlat": [24.94, 60.17], "label": "Helsinki"}, {"lonlat": [26.73, 58.38], "label": "Tartu"}], "counter": {"value": 1, "suffix": " Monat", "label": "Strecke eingestellt"}}
+ 283.5s Einblendung: nicht aus dem All – vom Boden
+ 286.9s Einblendung: Jamming: Rauschen übertönt das Signal
+ 292.2s Grafik flow: {"label": "SPOOFING", "nodes": [{"icon": "tower", "label": "Sender am Boden"}, {"icon": "clock", "label": "falsche Satelliten"}, {"icon": "phone", "label": "dein Gerät"}], "packet": "doc"}
+ 297.0s Einblendung: Position: falsch
+ 299.5s Tafel: MOSKAU | 2016
+ 304.0s Grafik flip: {"front": {"icon": "phone", "title": "Handy am Kreml"}, "back": {"title": "zeigt: Flughafen", "sub": "rund 30 km entfernt"}, "at": 2.0}
+ 308.4s Einblendung: Taxis · Pokémon-Spieler / „landen“ am Flughafen
+ 311.6s Einblendung: Schwarzes Meer · 2017
+ 315.2s Bildschirm/Dokument: scr_ship_land.png
+ 318.8s Einblendung: über 20 Schiffe / laut Bericht
+ 321.7s Einblendung: Ostsee
+ 326.2s Grafik counter: {"label": "FINNLAND · LUFTFAHRT", "value": 2400, "prefix": "> ", "caption": "Störungsmeldungen bis Ende Oktober 2026"}
+ 330.8s Einblendung: ≈ 8 pro Tag
+ 333.0s Grafik map: {"label": "MÄRZ 2024", "view": [17.0, 54.8, 2600], "pins": [{"lonlat": [18.5, 55.6], "label": "Ostsee"}, {"lonlat": [13.4, 53.4], "label": "nördlich von Berlin"}]}
+ 338.0s Einblendung: Wer steckt dahinter?
+ 343.3s Bildschirm/Dokument: doc_icao.png
+ 352.4s Einblendung: GPS gehört der US-Regierung
+ 355.8s Einblendung: Betreiber: US Space Force
+ 359.1s Grafik counter: {"label": "GPS KOSTET DIE USA", "value": 2, "prefix": "≈ ", "suffix": " Mrd. $", "caption": "pro Jahr · für dich gratis"}
+ 364.0s Einblendung: absichtlich ungenauer
+ 368.0s Einblendung: bis 2000: zivile Navis ungenauer
+ 372.7s Tafel: 2. MAI 2000 | BREMSE AUS
+ 382.3s Einblendung: 1983 · vom Kurs ab
+ 387.1s Grafik counter: {"label": "1983", "value": 269, "caption": "Menschen sterben · Abschuss über sowjetischem Gebiet"}
+ 392.2s Einblendung: 2 Wochen später: GPS für zivile Flugzeuge
+ 397.3s Einblendung: Europa: Galileo
+ 401.6s Grafik flip: {"front": {"icon": "clock", "title": "Galileo"}, "back": {"title": "Juli 2019: alles aus", "sub": "6 Tage · Fehler am Boden"}, "at": 2.0}
+ 409.4s Einblendung: bisher: ein Ort · ein System
+ 417.4s Karte: KAPITEL 4 Wenn alle schweigen
+ 421.9s Tafel: MONTAG | 00:00
+ 421.9s Einblendung: Gedankenexperiment
+ 425.5s Einblendung: alle Satellitensysteme aus
+ 429.9s Bildschirm/Dokument: doc_nist.png
+ 429.9s Einblendung: sehr unwahrscheinlich
+ 432.6s Bildschirm/Dokument: doc_nist.png
+ 435.4s Einblendung: Minute 1
+ 438.8s Einblendung: Lieferwagen · Taxis · Schiffe
+ 445.8s Einblendung: Landesystem am Boden / Tartu: damals nicht
+ 449.1s Einblendung: Rettungsdienste: langsamer
+ 452.2s Einblendung: Minute 3
+ 455.1s Einblendung: billiger Quarz: gibt auf
+ 458.0s Einblendung: Warum?
+ 463.3s Einblendung: Holdover / die Uhr läuft allein weiter
+ 467.4s Einblendung: Stunde 3: Uhr läuft weg
+ 471.5s Tafel: TAG 1 | TAG 2
+ 474.2s Einblendung: Handynetz: noch weitgehend normal
+ 476.9s Einblendung: Gespräche brechen ab
+ 479.3s Einblendung: Mastwechsel scheitert öfter
+ 481.8s Grafik stack: {"label": "NACH WOCHEN?", "cards": [["Ein Experte", "Totalausfall nach ~2 Wochen"], ["Andere", "Restbetrieb noch an Tag 30"]], "symbol": "?", "question": "Die Fachleute sind uneinig"}
+ 486.3s Einblendung: Und die Börse?
+ 489.3s Einblendung: eigene Atomuhren: ≈ 1 Monat
+ 492.3s Tafel: TAG 30
+ 495.7s Grafik counter: {"label": "TAG 30 · BÖRSEN-UHREN", "value": 100, "prefix": "bis ", "suffix": " µs", "caption": "daneben · genau an der gesetzlichen Grenze"}
+ 500.0s Einblendung: Blackout?
+ 503.8s Einblendung: Das Licht bleibt an.
+ 509.1s Einblendung: Wer verliert am meisten? / nicht die Börse
+ 511.2s Einblendung: nicht das Stromnetz
+ 513.3s Einblendung: der Rettungswagen
+ 516.3s Bildschirm/Dokument: doc_uk.png
+ 521.0s Grafik bars: {"label": "EINE WOCHE OHNE SATELLITENNAVIGATION", "title": "Großbritannien · Schätzung (London Economics)", "unit": " Mrd. £", "bars": [["gesamt", 7.6, false], ["Rettungsdienste", 3.5, true], ["Finanzsektor", 0, false]]}
+ 525.6s Einblendung: Finanzsektor: 0 £
+ 530.3s Einblendung: Nicht zuerst das Licht.
+ 535.1s Einblendung: zuerst: der Weg
+ 538.0s Einblendung: dann: der Takt
+ 540.8s Karte: KAPITEL 5 Drei Szenarien
+ 545.3s Einblendung: Ostsee: längst Alltag
+ 551.9s Einblendung: Tartu: Anflug ohne GPS
+ 557.2s Tafel: JUNI 2024 | TARTU
+ 559.8s Einblendung: Plan am Boden
+ 564.9s Einblendung: E-Loran: Funk vom Boden / Großbritannien
+ 567.6s Grafik counter: {"label": "E-LORAN · GROSSBRITANNIEN", "value": 71, "suffix": " Mio. £", "caption": "für den Start (Nov. 2025)"}
+ 571.9s Einblendung: US-Marineakademie: Sextant seit 2015
+ 576.9s Grafik map: {"label": "LANGWELLENSENDER DCF77", "view": [9.0, 50.2, 30000], "pins": [{"lonlat": [9.01, 50.02], "label": "Mainflingen"}, {"lonlat": [8.68, 50.11], "label": "Frankfurt"}], "threads": "none", "title": "Zeit für Funkuhren"}
+ 582.2s Einblendung: zu ungenau fürs Handynetz
+ 585.0s Einblendung: Stunden, vielleicht Tage
+ 590.2s Tafel: 3 SZENARIEN
+ 591.9s Einblendung: 1 · regional, wie heute
+ 596.2s Einblendung: ausweichen · vorsichtiger fahren
+ 601.2s Bildschirm/Dokument: scr_alarm.png
+ 601.2s Bildschirm/Dokument: scr_alarm2.png
+ 601.2s Einblendung: 2 · ein Fehler wie 2016
+ 605.2s Einblendung: Alarme · stumme Radios
+ 609.1s Einblendung: 3 · alles aus, für Wochen
+ 613.2s Einblendung: unwahrscheinlich – Reserven entstehen
+ 617.2s Einblendung: Würdest du ohne Navi nach Hause finden?
+ 638.2s Karte:  UNTERBAU
+display("scr_gps_lost.png", [("GPS", 120, OR), ("SIGNAL VERLOREN", 56, BL)], bg=(20, 14, 10))
+noise("scr_gps_noise.png", "NAV ?")
+display("scr_drift.png", [("GPS-ZEIT", 50, GR), ("+ 38 µs pro Tag", 88, OR), ("ohne Korrektur: unbrauchbar", 40, BL)])
+display("scr_zeit_ok.png", [("UTC", 50, GR), ("12:00:00,000000", 96, BL), ("Quelle: GPS", 40, GR)])
+display("scr_upload.png", [("UPLOAD NAVIGATIONSDATEN", 46, GR), ("26.01.2016", 70, BL), ("UTC-KORREKTUR: FEHLERHAFT", 46, OR)])
+display("scr_tabelle.png", [("SVN 23", 80, BL), ("außer Dienst", 50, GR)])
+display("scr_sats.png", [("15 Satelliten", 80, OR), ("senden falsche Zeit", 46, BL)])
+display("scr_alarm.png", [("ALARM", 120, OR), ("Zeitsynchronisation", 46, BL), ("≈ 2.500 Meldungen", 46, GR)], bg=(40, 12, 8))
+display("scr_alarm2.png", [("SYNC", 100, OR), ("Notbetrieb · eigene Uhr", 44, BL)], bg=(36, 14, 10))
+ship("scr_ship_land.png")
+doc("doc_quellen.png", "Quellen (Auswahl)", ["NIST / RTI-Studie 2019", "London Economics (UK) 2023", "ICAO-Rat, Juni 2025", "Traficom (Finnland) 2026", "GPS SPS Standard 2020", "EU-VO 2017/574"])
+doc("doc_eu.png", "Delegierte VO (EU) 2017/574", ["Uhren-Synchronisation", "Hochfrequenzhandel:", "max. Abweichung von UTC", "100 Mikrosekunden", "= 0,0001 Sekunden"], hl=[3])
+doc("doc_icao.png", "ICAO-Rat, 13. Juni 2025", ["GNSS-Störungen über der Ostsee", "(Warschau, Vilnius, Riga,", "Tallinn, Helsinki, Schweden)", "", "Ursprung:", "Russische Föderation"], hl=[5])
+doc("doc_nist.png", "US-Studie NIST / RTI, 2019", ["Szenario: 30 Tage ohne GPS", "auch alle anderen", "Satellitensysteme aus", "", "Gedankenexperiment:", "sehr unwahrscheinlich"], hl=[0])
+doc("doc_uk.png", "London Economics (2023)", ["für die britische Regierung", "7 Tage ohne Satelliten-", "navigation (Schätzung):", "gesamt ≈ 7,6 Mrd. £", "Rettungsdienste ≈ 3,5 Mrd. £", "Finanzsektor: 0 £"], hl=[3, 4])

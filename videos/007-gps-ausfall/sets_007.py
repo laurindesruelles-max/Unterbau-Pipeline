@@ -3,11 +3,11 @@ TOWN = ["uhr", "tafel", "markt", "haus"]
 PINS = ["pin_" + p for p in "tartu helsinki kaliningrad berlin moskau frankfurt mainflingen warschau stockholm riga vilnius london".split()]
 SETS = {
  # Weltall x=3000
- "all_total":   ((3014, -34, 16), (3000, 4, 4), 30, {}, ["sat_body"]),
+ "all_total":   ((3014, -34, 16), (3000, 4, 4), 30, {}, ["sat_body", "orbit"]),
  "sat_nah":     ((3006.5, -8.5, 15), (3000, 0, 11.6), 34, {"sats": 0}, ["sat_body"]),
  "sat_unten":   ((3003.5, -6, 4.5), (3000, 0, 11.5), 28, {"sats": 0}, ["sat_body"]),
  "sat_innen":   ((3001.4, -4.2, 13.0), (3000, 0, 12.1), 40, {"sats": 0, "sat_cut": 1}, ["sat_uhren"]),
- "erde_bogen":  ((3000, -40, 26), (3000, 30, -2), 26, {}, ["sat_body"]),
+ "erde_bogen":  ((3000, -40, 26), (3000, 30, -2), 26, {}, ["sat_body", "orbit"]),
  # Anflug x=3100
  "flug_total": ((3060.0, 2960.0, 72.0), (3100.0, 3010.0, 58.0), 30, {}, ["plane", "rwy"]),
  "flug_hinten": ((3108.0, 2945.0, 66.0), (3100.0, 3060.0, 40.0), 32, {}, ["plane", "rwy"]),
@@ -18,11 +18,11 @@ SETS = {
  "cockpit_disp": ((3199.7, 1500.2, 1.25), (3199.7, 1501.0, 0.86), 34, {}, ["cp_disp_l", "cp_disp_c"]),
  # Straße x=3300
  "strasse_total": ((3314, -34, 24), (3300, 4, 5), 28, {}, ["haus_mine", "gps_ant", "rtw"]),
- "mast_unten":  ((3297.5, -2.5, 1.4), (3302, 6, 20), 22, {}, []),
+ "mast_unten":  ((3299.0, 0.6, 0.9), (3302, 6, 14), 26, {}, []),
  "mast_schrank": ((3299.2, 0.6, 1.9), (3300.4, 4.4, 1.6), 30, {}, ["gps_ant", "schrank_uhr"]),
  "gps_antenne": ((3301.5, 2.9, 2.75), (3300.9, 4.4, 2.42), 45, {}, ["gps_ant"]),
  "schrank_innen": ((3300.4, 2.3, 1.75), (3300.4, 4.4, 1.45), 30, {"schrank_cut": 1}, ["schrank_uhr"]),
- "dein_haus":   ((3297, -4.5, 1.7), (3290, 5, 3.8), 26, {}, ["haus_mine"]),
+ "dein_haus":   ((3283.5, -7.5, 2.0), (3288, 3, 3.0), 30, {}, ["haus_mine"]),
  "rtw_strasse": ((3283, -12, 2.2), (3294, -5.5, 1.3), 28, {"blau": 1}, ["rtw"]),
  "masten_fern": ((3300, -40, 6), (3300, 40, 16), 30, {}, ["masten_fern"]),
  # Rechenzentrum x=3400

@@ -1,0 +1,6045 @@
+[
+{
+"id": "s000",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 0,
+"keys": [
+0,
+1
+],
+"set": "flug_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s001",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "cp_disp_l",
+"img": "/home/claude/unterbau-work/scr/scr_gps_lost.png"
+},
+{
+"type": "screen",
+"anchor": "cp_disp_c",
+"img": "/home/claude/unterbau-work/scr/scr_gps_noise.png"
+},
+{
+"type": "label",
+"text": "GPS: nur noch Störungen",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Steuerzentrale",
+"i": 0,
+"keys": [
+0,
+1
+],
+"set": "cockpit_disp",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s002",
+"tilt": false,
+"dur": 4.489,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Tartu, Estland · 25. April 2024",
+"t0": 0.15,
+"anchor": "pin_tartu"
+}
+],
+"anim": "Modell-Karte",
+"i": 2,
+"keys": [
+2
+],
+"set": "karte_ost",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s003",
+"tilt": false,
+"dur": 3.04,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Anflugverfahren: GPS",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 3,
+"keys": [
+3
+],
+"set": "flug_hinten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s004",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Was, wenn es überall ausfällt?",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": 4,
+"keys": [
+4
+],
+"set": "all_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s005",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tilt-Shift-Flug",
+"i": 4,
+"keys": [
+4
+],
+"set": "all_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s006",
+"video": "/home/claude/unterbau-work/vid/px1110.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.28,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 5,
+"keys": [
+5,
+6
+],
+"set": "cl:px1110.mp4"
+},
+{
+"id": "s007",
+"tilt": false,
+"dur": 2.28,
+"move": "push",
+"trans": "wipe_down",
+"t_trans": [
+0.1,
+0.6
+],
+"fx": [
+{
+"type": "label",
+"text": "eine Uhr",
+"t0": 0.5,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Querschnitt",
+"i": 5,
+"keys": [
+5,
+6
+],
+"set": "sat_innen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s008",
+"tilt": false,
+"dur": 2.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "der Mast in deiner Straße",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 7,
+"keys": [
+7,
+8,
+9
+],
+"set": "strasse_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s009",
+"tilt": false,
+"dur": 2.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Handynetz · Börse",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 7,
+"keys": [
+7,
+8,
+9
+],
+"set": "rz_gang",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s010",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 0,
+"to": 2880,
+"t0": 0.1,
+"tl": 0.85
+},
+{
+"type": "label",
+"text": "Minuten · Stunden · Tage",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 10,
+"keys": [
+10
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s011",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 0,
+"to": 2880,
+"t0": 0.1,
+"tl": 0.85
+}
+],
+"anim": "Countdown in der Welt",
+"i": 10,
+"keys": [
+10
+],
+"set": "rathaus_uhr",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s012",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Wer hat den Schalter? Wer verliert?",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 11,
+"keys": [
+11,
+12
+],
+"set": "rtw_strasse",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s013",
+"tilt": false,
+"dur": 2.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Szene nachgestellt",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 13,
+"keys": [
+13,
+14,
+15
+],
+"set": "flug_seite",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s014",
+"tilt": true,
+"dur": 2.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Gedankenexperiment",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": 13,
+"keys": [
+13,
+14,
+15
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s015",
+"tilt": false,
+"dur": 2.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "g_doc",
+"img": "/home/claude/unterbau-work/scr/doc_quellen.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 13,
+"keys": [
+13,
+14,
+15
+],
+"set": "doc_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s016",
+"tilt": false,
+"dur": 4.6,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "WAS PASSIERT, WENN GPS AUSFÄLLT?",
+"title": "UNTERBAU",
+"sub": "Verstehen, wie die Welt funktioniert"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"T"
+],
+"set": "erde_bogen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s017",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 1",
+"title": "Die Uhr im All"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K1"
+],
+"set": "sat_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s018",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "cp_disp_l",
+"img": "/home/claude/unterbau-work/scr/scr_gps_lost.png"
+},
+{
+"type": "screen",
+"anchor": "cp_disp_c",
+"img": "/home/claude/unterbau-work/scr/scr_gps_noise.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 16,
+"keys": [
+16
+],
+"set": "cockpit",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s019",
+"video": "/home/claude/unterbau-work/motion/f64c38b32d63.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.288,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 17,
+"keys": [
+17
+],
+"set": "mo:f64c38b32d63.mp4"
+},
+{
+"id": "s020",
+"video": "/home/claude/unterbau-work/vid/px5377.mp4",
+"ss": 0.5,
+"kind": "clip",
+"dur": 2.64,
+"fx": [
+{
+"type": "label",
+"text": "2 Umläufe pro Tag",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 18,
+"keys": [
+18
+],
+"set": "cl:px5377.mp4"
+},
+{
+"id": "s021",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Atomuhren an Bord",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Querschnitt",
+"i": 19,
+"keys": [
+19
+],
+"set": "sat_innen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s022",
+"tilt": false,
+"dur": 3.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "wer · wo · wie spät",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Netz-Puls",
+"i": 20,
+"keys": [
+20
+],
+"set": "sat_unten",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s023",
+"tilt": false,
+"dur": 3.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Netz-Puls",
+"i": 20,
+"keys": [
+20
+],
+"set": "sat_unten",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s024",
+"video": "/home/claude/unterbau-work/motion/b2994e9e46bf.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.04,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 21,
+"keys": [
+21,
+22
+],
+"set": "mo:b2994e9e46bf.mp4"
+},
+{
+"id": "s025",
+"tilt": false,
+"dur": 3.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "dots",
+"path": "orbit",
+"n": 10,
+"speed": 0.02,
+"r": 5
+},
+{
+"type": "label",
+"text": "Laufzeit → Entfernung",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Netz-Puls",
+"i": 23,
+"keys": [
+23
+],
+"set": "all_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s026",
+"video": "/home/claude/unterbau-work/motion/84ce7ad27f72.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.78,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 24,
+"keys": [
+24,
+25
+],
+"set": "mo:84ce7ad27f72.mp4"
+},
+{
+"id": "s027",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 600,
+"to": 601,
+"t0": 0.1,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "Das Entscheidende: die Zeit",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 26,
+"keys": [
+26
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s028",
+"video": "/home/claude/unterbau-work/motion/d2b9ff2d4295.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 27,
+"keys": [
+27,
+28
+],
+"set": "mo:d2b9ff2d4295.mp4"
+},
+{
+"id": "s029",
+"tilt": false,
+"dur": 2.66,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "≈ 3 Fußballfelder",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 27,
+"keys": [
+27,
+28
+],
+"set": "fh_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s030",
+"tilt": false,
+"dur": 3.28,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "unfassbar genau",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 29,
+"keys": [
+29
+],
+"set": "sat_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s031",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "dots",
+"path": "orbit",
+"n": 8,
+"speed": 0.04,
+"r": 5
+},
+{
+"type": "label",
+"text": "Einstein: Tempo bremst",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Netz-Puls",
+"i": 30,
+"keys": [
+30,
+31
+],
+"set": "erde_bogen",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s032",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "dots",
+"path": "orbit",
+"n": 8,
+"speed": 0.04,
+"r": 5
+}
+],
+"anim": "Netz-Puls",
+"i": 30,
+"keys": [
+30,
+31
+],
+"set": "erde_bogen",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s033",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "schwächere Schwerkraft: treibt an",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Netz-Puls",
+"i": 32,
+"keys": [
+32
+],
+"set": "sat_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s034",
+"video": "/home/claude/unterbau-work/motion/b47a14a23e67.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.32,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 33,
+"keys": [
+33
+],
+"set": "mo:b47a14a23e67.mp4"
+},
+{
+"id": "s035",
+"tilt": false,
+"dur": 4.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "srv_uhr",
+"img": "/home/claude/unterbau-work/scr/scr_drift.png"
+},
+{
+"type": "label",
+"text": "ohne Korrektur: nach 1 Tag unbrauchbar",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 34,
+"keys": [
+34
+],
+"set": "rz_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s036",
+"tilt": false,
+"dur": 2.939,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 35,
+"keys": [
+35
+],
+"set": "sat_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s037",
+"video": "/home/claude/unterbau-work/motion/5c0351f40703.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.52,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 36,
+"keys": [
+36,
+37
+],
+"set": "mo:5c0351f40703.mp4"
+},
+{
+"id": "s038",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 38,
+"keys": [
+38
+],
+"set": "dein_haus",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s039",
+"tilt": false,
+"dur": 3.12,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "flicker"
+},
+{
+"type": "label",
+"text": "leicht zu stören",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 39,
+"keys": [
+39
+],
+"set": "sat_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s040",
+"tilt": false,
+"dur": 2.561,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 40,
+"keys": [
+40
+],
+"set": "masten_fern",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s041",
+"video": "/home/claude/unterbau-work/vid/px2165.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.56,
+"fx": [
+{
+"type": "label",
+"text": "nicht nur Navis",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 41,
+"keys": [
+41
+],
+"set": "cl:px2165.mp4"
+},
+{
+"id": "s042",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 42,
+"keys": [
+42
+],
+"set": "mast_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s043",
+"tilt": false,
+"dur": 2.8,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "GPS-Antenne",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 43,
+"keys": [
+43
+],
+"set": "gps_antenne",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s044",
+"video": "/home/claude/unterbau-work/vid/px129409.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.809,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 44,
+"keys": [
+44,
+45,
+46
+],
+"set": "cl:px129409.mp4"
+},
+{
+"id": "s045",
+"video": "/home/claude/unterbau-work/motion/018450461fe4.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 44,
+"keys": [
+44,
+45,
+46
+],
+"set": "mo:018450461fe4.mp4"
+},
+{
+"id": "s046",
+"video": "/home/claude/unterbau-work/vid/px10339.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.809,
+"fx": [
+{
+"type": "label",
+"text": "Takt vom Himmel",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 44,
+"keys": [
+44,
+45,
+46
+],
+"set": "cl:px10339.mp4"
+},
+{
+"id": "s047",
+"tilt": false,
+"dur": 3.062,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Börse",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 47,
+"keys": [
+47,
+48
+],
+"set": "rz_gang",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s048",
+"video": "/home/claude/unterbau-work/motion/e4a118ab26e7.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 47,
+"keys": [
+47,
+48
+],
+"set": "mo:e4a118ab26e7.mp4"
+},
+{
+"id": "s049",
+"tilt": false,
+"dur": 2.47,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "g_doc",
+"img": "/home/claude/unterbau-work/scr/doc_eu.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 49,
+"keys": [
+49,
+50
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s050",
+"tilt": false,
+"dur": 2.47,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "g_doc",
+"img": "/home/claude/unterbau-work/scr/doc_eu.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 49,
+"keys": [
+49,
+50
+],
+"set": "doc_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s051",
+"video": "/home/claude/unterbau-work/vid/px250774.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.48,
+"fx": [
+{
+"type": "label",
+"text": "Digitalradio",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 51,
+"keys": [
+51
+],
+"set": "cl:px250774.mp4"
+},
+{
+"id": "s052",
+"video": "/home/claude/unterbau-work/vid/px14900.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.48,
+"fx": [
+{
+"type": "label",
+"text": "Rechenzentren",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 51,
+"keys": [
+51
+],
+"set": "cl:px14900.mp4"
+},
+{
+"id": "s053",
+"tilt": false,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Stromnetz",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 51,
+"keys": [
+51
+],
+"set": "uw_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s054",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "srv_uhr",
+"img": "/home/claude/unterbau-work/scr/scr_zeit_ok.png"
+},
+{
+"type": "label",
+"text": "Was, wenn die Uhr falsch geht?",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 52,
+"keys": [
+52
+],
+"set": "rz_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s055",
+"tilt": false,
+"dur": 3.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "flicker"
+}
+],
+"anim": "Leben in der Welt",
+"i": 53,
+"keys": [
+53,
+54
+],
+"set": "sat_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s056",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 2",
+"title": "Dreizehn Millionstel"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K2"
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s057",
+"tilt": false,
+"dur": 3.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"26. JAN. 2016",
+"COLORADO"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 55,
+"keys": [
+55
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s058",
+"tilt": false,
+"dur": 4.16,
+"move": "push",
+"trans": "lights",
+"t_trans": [
+0.3,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "in den Ruhestand",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 56,
+"keys": [
+56
+],
+"set": "sat_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s059",
+"tilt": false,
+"dur": 4.169,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "SVN 23 · der älteste im Netz",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 57,
+"keys": [
+57
+],
+"set": "all_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s060",
+"video": "/home/claude/unterbau-work/motion/7900adf775fd.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.04,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 58,
+"keys": [
+58,
+59
+],
+"set": "mo:7900adf775fd.mp4"
+},
+{
+"id": "s061",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_upload.png"
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_tabelle.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_sats.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 60,
+"keys": [
+60,
+61
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s062",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_upload.png"
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_tabelle.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_sats.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 60,
+"keys": [
+60,
+61
+],
+"set": "leitstand",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s063",
+"video": "/home/claude/unterbau-work/motion/26ccb5e72ac4.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.899,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 62,
+"keys": [
+62,
+63
+],
+"set": "mo:26ccb5e72ac4.mp4"
+},
+{
+"id": "s064",
+"video": "/home/claude/unterbau-work/motion/827db24bf6e5.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.56,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 64,
+"keys": [
+64,
+65
+],
+"set": "mo:827db24bf6e5.mp4"
+},
+{
+"id": "s065",
+"tilt": false,
+"dur": 3.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Position: stimmt",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 66,
+"keys": [
+66,
+67
+],
+"set": "strasse_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s066",
+"tilt": false,
+"dur": 3.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Uhr: ein Erdbeben",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 66,
+"keys": [
+66,
+67
+],
+"set": "masten_fern",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s067",
+"tilt": false,
+"dur": 4.3,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Großbritannien",
+"t0": 0.15,
+"anchor": "pin_london"
+},
+{
+"type": "label",
+"text": "Schweden",
+"t0": 0.15,
+"anchor": "pin_stockholm"
+}
+],
+"anim": "Modell-Karte",
+"i": 68,
+"keys": [
+68,
+69
+],
+"set": "karte_eu",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s068",
+"tilt": false,
+"dur": 2.74,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "eigene Uhr übernimmt",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Querschnitt",
+"i": 68,
+"keys": [
+68,
+69
+],
+"set": "schrank_innen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s069",
+"tilt": false,
+"dur": 3.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_alarm.png"
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_alarm2.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_alarm2.png"
+},
+{
+"type": "label",
+"text": "≈ 2.500 Alarme",
+"t0": 0.15,
+"pos": [
+800,
+90
+],
+"sub": "bei einem Netzbetreiber"
+}
+],
+"anim": "Steuerzentrale",
+"i": 70,
+"keys": [
+70
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s070",
+"tilt": false,
+"dur": 2.72,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "BBC: Digitalradio fällt aus",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 71,
+"keys": [
+71
+],
+"set": "doc_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s071",
+"tilt": false,
+"dur": 3.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 0,
+"to": 310,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "behoben: gut 5 Std. nach Entdeckung",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 72,
+"keys": [
+72
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s072",
+"tilt": false,
+"dur": 3.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"TAG 1",
+"TAG 2"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 73,
+"keys": [
+73
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s073",
+"tilt": false,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "eigene Atomuhr als Reserve",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Steuerzentrale",
+"i": 74,
+"keys": [
+74,
+75
+],
+"set": "rz_atom",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s074",
+"tilt": false,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Steuerzentrale",
+"i": 74,
+"keys": [
+74,
+75
+],
+"set": "rz_atom",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s075",
+"tilt": false,
+"dur": 3.22,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Zeit per Funk vom Boden",
+"t0": 0.1,
+"pos": [
+800,
+90
+],
+"sub": "Angabe des Anbieters"
+}
+],
+"anim": "Leben in der Welt",
+"i": 76,
+"keys": [
+76,
+77,
+78
+],
+"set": "lw_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s076",
+"tilt": false,
+"dur": 3.22,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 76,
+"keys": [
+76,
+77,
+78
+],
+"set": "lw_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s077",
+"tilt": false,
+"dur": 4.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Wer nur am Himmel hängt, braucht eine eigene Uhr.",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 79,
+"keys": [
+79
+],
+"set": "mast_schrank",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s078",
+"video": "/home/claude/unterbau-work/motion/04470fd9acf6.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.46,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 80,
+"keys": [
+80,
+81,
+82,
+83
+],
+"set": "mo:04470fd9acf6.mp4"
+},
+{
+"id": "s079",
+"tilt": false,
+"dur": 4.46,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ostsee: Absicht",
+"t0": 0.2,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modell-Karte",
+"i": 80,
+"keys": [
+80,
+81,
+82,
+83
+],
+"set": "karte_ost",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s080",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 3",
+"title": "Wer den Schalter hat"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K3"
+],
+"set": "flug_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s081",
+"video": "/home/claude/unterbau-work/vid/px242.mp4",
+"ss": 5.0,
+"kind": "clip",
+"dur": 3.52,
+"fx": [
+{
+"type": "label",
+"text": "Anflug Tartu",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 84,
+"keys": [
+84,
+85
+],
+"set": "cl:px242.mp4"
+},
+{
+"id": "s082",
+"tilt": false,
+"dur": 2.88,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "kein Landesystem am Boden",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 86,
+"keys": [
+86
+],
+"set": "fh_bahn",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s083",
+"tilt": false,
+"dur": 3.128,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.1,
+0.9
+],
+"fx": [
+{
+"type": "label",
+"text": "zurück nach Helsinki",
+"t0": 0.2,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 87,
+"keys": [
+87
+],
+"set": "flug_seite",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s084",
+"video": "/home/claude/unterbau-work/motion/697bf14783fd.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.08,
+"fx": [],
+"anim": "Warenstrom-Karte (`motion` map)",
+"i": 88,
+"keys": [
+88,
+89,
+90
+],
+"set": "mo:697bf14783fd.mp4"
+},
+{
+"id": "s085",
+"tilt": false,
+"dur": 3.38,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "nicht aus dem All – vom Boden",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Netz-Puls",
+"i": 91,
+"keys": [
+91
+],
+"set": "sat_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s086",
+"video": "/home/claude/unterbau-work/vid/px58013.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.64,
+"fx": [
+{
+"type": "label",
+"text": "Jamming: Rauschen übertönt das Signal",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 92,
+"keys": [
+92,
+93
+],
+"set": "cl:px58013.mp4"
+},
+{
+"id": "s087",
+"video": "/home/claude/unterbau-work/vid/px58013.mp4",
+"ss": 3.64,
+"kind": "clip",
+"dur": 2.64,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 92,
+"keys": [
+92,
+93
+],
+"set": "cl:px58013.mp4"
+},
+{
+"id": "s088",
+"video": "/home/claude/unterbau-work/motion/7fc395e1bb1a.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.8,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 94,
+"keys": [
+94,
+95
+],
+"set": "mo:7fc395e1bb1a.mp4"
+},
+{
+"id": "s089",
+"video": "/home/claude/unterbau-work/vid/px4511.mp4",
+"ss": 0.5,
+"kind": "clip",
+"dur": 2.52,
+"fx": [
+{
+"type": "label",
+"text": "Position: falsch",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 96,
+"keys": [
+96
+],
+"set": "cl:px4511.mp4"
+},
+{
+"id": "s090",
+"tilt": false,
+"dur": 4.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"MOSKAU",
+"2016"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 97,
+"keys": [
+97,
+98,
+99
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s091",
+"video": "/home/claude/unterbau-work/motion/7260eb5ab622.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.44,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 97,
+"keys": [
+97,
+98,
+99
+],
+"set": "mo:7260eb5ab622.mp4"
+},
+{
+"id": "s092",
+"tilt": true,
+"dur": 3.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Taxis · Pokémon-Spieler",
+"t0": 0.1,
+"pos": [
+800,
+90
+],
+"sub": "„landen“ am Flughafen"
+}
+],
+"anim": "Menschen reagieren",
+"i": 100,
+"keys": [
+100
+],
+"set": "route_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s093",
+"tilt": false,
+"dur": 3.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Schwarzes Meer · 2017",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 101,
+"keys": [
+101
+],
+"set": "schiff_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s094",
+"tilt": false,
+"dur": 3.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "br_disp",
+"img": "/home/claude/unterbau-work/scr/scr_ship_land.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 101,
+"keys": [
+101
+],
+"set": "bruecke_disp",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s095",
+"video": "/home/claude/unterbau-work/vid/px23759.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.88,
+"fx": [
+{
+"type": "label",
+"text": "über 20 Schiffe",
+"t0": 0.1,
+"pos": [
+800,
+90
+],
+"sub": "laut Bericht"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 102,
+"keys": [
+102
+],
+"set": "cl:px23759.mp4"
+},
+{
+"id": "s096",
+"tilt": false,
+"dur": 4.53,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ostsee",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modell-Karte",
+"i": 103,
+"keys": [
+103,
+104
+],
+"set": "karte_ost",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s097",
+"video": "/home/claude/unterbau-work/motion/c8cda701eedd.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.53,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 103,
+"keys": [
+103,
+104
+],
+"set": "mo:c8cda701eedd.mp4"
+},
+{
+"id": "s098",
+"tilt": false,
+"dur": 2.201,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 0,
+"to": 1440,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "≈ 8 pro Tag",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 105,
+"keys": [
+105
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s099",
+"video": "/home/claude/unterbau-work/motion/1cea78e75565.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.04,
+"fx": [],
+"anim": "Warenstrom-Karte (`motion` map)",
+"i": 106,
+"keys": [
+106
+],
+"set": "mo:1cea78e75565.mp4"
+},
+{
+"id": "s100",
+"tilt": false,
+"dur": 5.33,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Wer steckt dahinter?",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modell-Karte",
+"i": 107,
+"keys": [
+107,
+108
+],
+"set": "karte_ost",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s101",
+"tilt": false,
+"dur": 5.33,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "g_doc",
+"img": "/home/claude/unterbau-work/scr/doc_icao.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 107,
+"keys": [
+107,
+108
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s102",
+"tilt": false,
+"dur": 3.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 109,
+"keys": [
+109,
+110
+],
+"set": "sat_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s103",
+"tilt": false,
+"dur": 3.35,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "GPS gehört der US-Regierung",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 111,
+"keys": [
+111,
+112,
+113
+],
+"set": "all_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s104",
+"video": "/home/claude/unterbau-work/vid/px37713.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 3.35,
+"fx": [
+{
+"type": "label",
+"text": "Betreiber: US Space Force",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 111,
+"keys": [
+111,
+112,
+113
+],
+"set": "cl:px37713.mp4"
+},
+{
+"id": "s105",
+"video": "/home/claude/unterbau-work/motion/dc249c58be6b.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.88,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 114,
+"keys": [
+114,
+115
+],
+"set": "mo:dc249c58be6b.mp4"
+},
+{
+"id": "s106",
+"tilt": false,
+"dur": 4.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "absichtlich ungenauer",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 116,
+"keys": [
+116
+],
+"set": "sat_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s107",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "bis 2000: zivile Navis ungenauer",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 117,
+"keys": [
+117
+],
+"set": "strasse_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s108",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 117,
+"keys": [
+117
+],
+"set": "strasse_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s109",
+"tilt": false,
+"dur": 4.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"2. MAI 2000",
+"BREMSE AUS"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 118,
+"keys": [
+118
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s110",
+"tilt": false,
+"dur": 2.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "grey",
+"amount": 0.85,
+"t0": 0
+}
+],
+"anim": "Leben in der Welt",
+"i": 119,
+"keys": [
+119
+],
+"set": "flug_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s111",
+"tilt": false,
+"dur": 2.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "grey",
+"amount": 0.85,
+"t0": 0
+}
+],
+"anim": "Leben in der Welt",
+"i": 119,
+"keys": [
+119
+],
+"set": "flug_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s112",
+"tilt": false,
+"dur": 2.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.1,
+0.9
+],
+"fx": [
+{
+"type": "grey",
+"amount": 0.85,
+"t0": 0
+},
+{
+"type": "label",
+"text": "1983 · vom Kurs ab",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 120,
+"keys": [
+120
+],
+"set": "flug_seite",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s113",
+"tilt": false,
+"dur": 2.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.1,
+0.9
+],
+"fx": [
+{
+"type": "grey",
+"amount": 0.85,
+"t0": 0
+}
+],
+"anim": "Leben in der Welt",
+"i": 120,
+"keys": [
+120
+],
+"set": "flug_seite",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s114",
+"video": "/home/claude/unterbau-work/motion/373d59ce122a.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.187,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 121,
+"keys": [
+121,
+122
+],
+"set": "mo:373d59ce122a.mp4"
+},
+{
+"id": "s115",
+"tilt": false,
+"dur": 2.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "2 Wochen später: USA versprechen GPS für Zivilflüge",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 123,
+"keys": [
+123
+],
+"set": "flug_hinten",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s116",
+"tilt": false,
+"dur": 2.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 123,
+"keys": [
+123
+],
+"set": "flug_hinten",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s117",
+"tilt": false,
+"dur": 4.3,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Europa: Galileo",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modell-Karte",
+"i": 124,
+"keys": [
+124,
+125,
+126,
+127,
+128
+],
+"set": "karte_eu",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s118",
+"video": "/home/claude/unterbau-work/motion/0e7c1faa3f32.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 124,
+"keys": [
+124,
+125,
+126,
+127,
+128
+],
+"set": "mo:0e7c1faa3f32.mp4"
+},
+{
+"id": "s119",
+"tilt": false,
+"dur": 3.513,
+"move": "push",
+"trans": "lights",
+"t_trans": [
+0.2,
+0.7
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 124,
+"keys": [
+124,
+125,
+126,
+127,
+128
+],
+"set": "sat_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s120",
+"tilt": false,
+"dur": 4.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "bisher: ein Ort · ein System",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modell-Karte",
+"i": 129,
+"keys": [
+129
+],
+"set": "karte_ost",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s121",
+"tilt": false,
+"dur": 3.8,
+"move": "push",
+"trans": "lights",
+"t_trans": [
+0.3,
+0.9
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 130,
+"keys": [
+130
+],
+"set": "all_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s122",
+"tilt": true,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 4",
+"title": "Wenn alle schweigen"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K4"
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s123",
+"tilt": false,
+"dur": 3.6,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"MONTAG",
+"00:00"
+]
+},
+{
+"type": "label",
+"text": "Gedankenexperiment",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 131,
+"keys": [
+131,
+132
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s124",
+"tilt": false,
+"dur": 4.4,
+"move": "push",
+"trans": "lights",
+"t_trans": [
+0.15,
+0.6
+],
+"fx": [
+{
+"type": "label",
+"text": "alle Satellitensysteme aus",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 133,
+"keys": [
+133,
+134
+],
+"set": "all_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s125",
+"tilt": false,
+"dur": 2.764,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "g_doc",
+"img": "/home/claude/unterbau-work/scr/doc_nist.png"
+},
+{
+"type": "label",
+"text": "sehr unwahrscheinlich",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 135,
+"keys": [
+135,
+136
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s126",
+"tilt": false,
+"dur": 2.764,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "g_doc",
+"img": "/home/claude/unterbau-work/scr/doc_nist.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 135,
+"keys": [
+135,
+136
+],
+"set": "doc_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s127",
+"tilt": false,
+"dur": 3.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 0,
+"to": 1,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "Minute 1",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 137,
+"keys": [
+137,
+138
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s128",
+"video": "/home/claude/unterbau-work/vid/px204169.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 3.6,
+"fx": [
+{
+"type": "label",
+"text": "Lieferwagen · Taxis · Schiffe",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 139,
+"keys": [
+139
+],
+"set": "cl:px204169.mp4"
+},
+{
+"id": "s129",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Flugzeuge fliegen weiter",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 140,
+"keys": [
+140,
+141,
+142
+],
+"set": "flug_seite",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s130",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Landesystem am Boden",
+"t0": 0.1,
+"pos": [
+800,
+90
+],
+"sub": "Tartu: damals nicht"
+}
+],
+"anim": "Leben in der Welt",
+"i": 140,
+"keys": [
+140,
+141,
+142
+],
+"set": "fh_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s131",
+"tilt": false,
+"dur": 3.04,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Rettungsdienste: langsamer",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 143,
+"keys": [
+143
+],
+"set": "rtw_strasse",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s132",
+"tilt": false,
+"dur": 2.9,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 1,
+"to": 3,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "Minute 3",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 144,
+"keys": [
+144,
+145
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s133",
+"video": "/home/claude/unterbau-work/vid/px6056.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.9,
+"fx": [
+{
+"type": "label",
+"text": "billiger Quarz: gibt auf",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 144,
+"keys": [
+144,
+145
+],
+"set": "cl:px6056.mp4"
+},
+{
+"id": "s134",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Warum?",
+"t0": 0.4,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 146,
+"keys": [
+146,
+147
+],
+"set": "dein_haus",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s135",
+"tilt": false,
+"dur": 2.72,
+"move": "push",
+"trans": "wipe_down",
+"t_trans": [
+0.1,
+0.6
+],
+"fx": [],
+"anim": "Querschnitt",
+"i": 148,
+"keys": [
+148
+],
+"set": "schrank_innen",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.3953488372093023
+]
+},
+{
+"id": "s136",
+"tilt": false,
+"dur": 4.16,
+"move": "pan",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Holdover",
+"t0": 0.15,
+"pos": [
+800,
+90
+],
+"sub": "die Uhr läuft allein weiter"
+}
+],
+"anim": "Querschnitt",
+"i": 149,
+"keys": [
+149,
+150
+],
+"set": "schrank_innen",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.3953488372093023,
+1.0
+]
+},
+{
+"id": "s137",
+"tilt": false,
+"dur": 4.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Stunde 3: Uhr läuft weg",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 151,
+"keys": [
+151,
+152
+],
+"set": "mast_schrank",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s138",
+"tilt": false,
+"dur": 2.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"TAG 1",
+"TAG 2"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 153,
+"keys": [
+153,
+154
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s139",
+"tilt": false,
+"dur": 2.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Handynetz: noch weitgehend normal",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 153,
+"keys": [
+153,
+154
+],
+"set": "dein_haus",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s140",
+"tilt": false,
+"dur": 2.483,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Gespräche brechen ab",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 155,
+"keys": [
+155,
+156
+],
+"set": "masten_fern",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s141",
+"tilt": false,
+"dur": 2.483,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Mastwechsel scheitert öfter",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 155,
+"keys": [
+155,
+156
+],
+"set": "strasse_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s142",
+"video": "/home/claude/unterbau-work/motion/3ced11610df5.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.48,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 157,
+"keys": [
+157,
+158
+],
+"set": "mo:3ced11610df5.mp4"
+},
+{
+"id": "s143",
+"tilt": false,
+"dur": 3.017,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Und die Börse?",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 159,
+"keys": [
+159,
+160,
+161
+],
+"set": "rz_gang",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s144",
+"tilt": false,
+"dur": 3.017,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "eigene Atomuhren: ≈ 1 Monat",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Steuerzentrale",
+"i": 159,
+"keys": [
+159,
+160,
+161
+],
+"set": "rz_atom",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s145",
+"tilt": false,
+"dur": 3.38,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"TAG 30"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 162,
+"keys": [
+162,
+163,
+164
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s146",
+"video": "/home/claude/unterbau-work/motion/74c0d7aa637c.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 162,
+"keys": [
+162,
+163,
+164
+],
+"set": "mo:74c0d7aa637c.mp4"
+},
+{
+"id": "s147",
+"tilt": false,
+"dur": 3.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Blackout?",
+"t0": 0.2,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 165,
+"keys": [
+165,
+166
+],
+"set": "uw_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s148",
+"tilt": true,
+"dur": 2.66,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Das Licht bleibt an.",
+"t0": 0.6,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 167,
+"keys": [
+167,
+168
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s149",
+"tilt": true,
+"dur": 2.66,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 167,
+"keys": [
+167,
+168
+],
+"set": "stadt_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s150",
+"tilt": false,
+"dur": 2.12,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Wer verliert am meisten?",
+"t0": 0.05,
+"pos": [
+800,
+90
+],
+"sub": "nicht die Börse"
+}
+],
+"anim": "Leben in der Welt",
+"i": 169,
+"keys": [
+169,
+170,
+171
+],
+"set": "rz_gang",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s151",
+"tilt": false,
+"dur": 2.12,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "nicht das Stromnetz",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 169,
+"keys": [
+169,
+170,
+171
+],
+"set": "uw_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s152",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "der Rettungswagen",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 172,
+"keys": [
+172
+],
+"set": "rtw_strasse",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s153",
+"tilt": false,
+"dur": 4.653,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "g_doc",
+"img": "/home/claude/unterbau-work/scr/doc_uk.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 173,
+"keys": [
+173,
+174,
+175
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s154",
+"video": "/home/claude/unterbau-work/motion/6241ff49e70c.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.653,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 173,
+"keys": [
+173,
+174,
+175
+],
+"set": "mo:6241ff49e70c.mp4"
+},
+{
+"id": "s155",
+"tilt": false,
+"dur": 4.653,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Finanzsektor: 0 £",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 173,
+"keys": [
+173,
+174,
+175
+],
+"set": "rz_gang",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s156",
+"tilt": true,
+"dur": 2.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Nicht zuerst das Licht.",
+"t0": 0.3,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": 176,
+"keys": [
+176,
+177
+],
+"set": "route_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s157",
+"tilt": true,
+"dur": 2.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tilt-Shift-Flug",
+"i": 176,
+"keys": [
+176,
+177
+],
+"set": "route_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s158",
+"tilt": false,
+"dur": 2.82,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "zuerst: der Weg",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 178,
+"keys": [
+178,
+179
+],
+"set": "rtw_strasse",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s159",
+"tilt": false,
+"dur": 2.82,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "dann: der Takt",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 178,
+"keys": [
+178,
+179
+],
+"set": "masten_fern",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s160",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 5",
+"title": "Drei Szenarien"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K5"
+],
+"set": "flug_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s161",
+"tilt": false,
+"dur": 4.3,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ostsee: längst Alltag",
+"t0": 0.2,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modell-Karte",
+"i": 180,
+"keys": [
+180,
+181
+],
+"set": "karte_ost",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s162",
+"tilt": false,
+"dur": 2.34,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 180,
+"keys": [
+180,
+181
+],
+"set": "flug_hinten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s163",
+"tilt": false,
+"dur": 2.664,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Tartu: Anflug ohne GPS",
+"t0": 0.2,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Rückflug zum Anfang",
+"i": 182,
+"keys": [
+182,
+183
+],
+"set": "fh_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s164",
+"tilt": false,
+"dur": 2.664,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 182,
+"keys": [
+182,
+183
+],
+"set": "fh_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s165",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"JUNI 2024",
+"TARTU"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 184,
+"keys": [
+184
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s166",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Plan am Boden",
+"t0": 0.15,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 185,
+"keys": [
+185
+],
+"set": "fh_bahn",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s167",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 185,
+"keys": [
+185
+],
+"set": "fh_bahn",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s168",
+"tilt": false,
+"dur": 2.72,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "eLoran: Funk vom Boden",
+"t0": 0.1,
+"pos": [
+800,
+90
+],
+"sub": "Großbritannien"
+}
+],
+"anim": "Netz-Puls",
+"i": 186,
+"keys": [
+186,
+187
+],
+"set": "lw_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s169",
+"video": "/home/claude/unterbau-work/motion/8dad309d5f92.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 186,
+"keys": [
+186,
+187
+],
+"set": "mo:8dad309d5f92.mp4"
+},
+{
+"id": "s170",
+"video": "/home/claude/unterbau-work/vid/px40154.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.48,
+"fx": [
+{
+"type": "label",
+"text": "US-Marineakademie: Sextant seit 2015",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 188,
+"keys": [
+188
+],
+"set": "cl:px40154.mp4"
+},
+{
+"id": "s171",
+"video": "/home/claude/unterbau-work/vid/px40154.mp4",
+"ss": 3.48,
+"kind": "clip",
+"dur": 2.48,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 188,
+"keys": [
+188
+],
+"set": "cl:px40154.mp4"
+},
+{
+"id": "s172",
+"video": "/home/claude/unterbau-work/motion/3269633f86f5.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.28,
+"fx": [],
+"anim": "Warenstrom-Karte (`motion` map)",
+"i": 189,
+"keys": [
+189
+],
+"set": "mo:3269633f86f5.mp4"
+},
+{
+"id": "s173",
+"tilt": false,
+"dur": 2.86,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "zu ungenau fürs Handynetz",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 190,
+"keys": [
+190
+],
+"set": "mast_schrank",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s174",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "wipe_down",
+"t_trans": [
+0.1,
+0.5
+],
+"fx": [
+{
+"type": "label",
+"text": "Stunden, vielleicht Tage",
+"t0": 0.45,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Querschnitt",
+"i": 191,
+"keys": [
+191,
+192
+],
+"set": "schrank_innen",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s175",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "wipe_down",
+"t_trans": [
+0.1,
+0.5
+],
+"fx": [],
+"anim": "Querschnitt",
+"i": 191,
+"keys": [
+191,
+192
+],
+"set": "schrank_innen",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s176",
+"tilt": false,
+"dur": 1.7,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"3 SZENARIEN"
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 193,
+"keys": [
+193,
+194
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s177",
+"tilt": false,
+"dur": 4.3,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "1 · regional, wie heute",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modell-Karte",
+"i": 193,
+"keys": [
+193,
+194
+],
+"set": "karte_ost",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s178",
+"tilt": false,
+"dur": 2.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "ausweichen · vorsichtiger fahren",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 195,
+"keys": [
+195,
+196
+],
+"set": "schiff_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s179",
+"tilt": false,
+"dur": 2.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 195,
+"keys": [
+195,
+196
+],
+"set": "schiff_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s180",
+"tilt": false,
+"dur": 3.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_alarm.png"
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_alarm2.png"
+},
+{
+"type": "label",
+"text": "2 · ein Fehler wie 2016",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Steuerzentrale",
+"i": 197,
+"keys": [
+197,
+198
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s181",
+"tilt": false,
+"dur": 3.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Alarme · stumme Radios",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 197,
+"keys": [
+197,
+198
+],
+"set": "doc_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s182",
+"tilt": false,
+"dur": 4.05,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "3 · alles aus, für Wochen",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 199,
+"keys": [
+199,
+200,
+201
+],
+"set": "all_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s183",
+"tilt": false,
+"dur": 4.05,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "unwahrscheinlich – Reserven entstehen",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Steuerzentrale",
+"i": 199,
+"keys": [
+199,
+200,
+201
+],
+"set": "rz_atom",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s184",
+"tilt": false,
+"dur": 2.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Würdest du ohne Navi nach Hause finden?",
+"t0": 0.1,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 202,
+"keys": [
+202,
+203,
+204
+],
+"set": "dein_haus",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s185",
+"tilt": false,
+"dur": 2.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 202,
+"keys": [
+202,
+203,
+204
+],
+"set": "dein_haus",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s186",
+"tilt": true,
+"dur": 3.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tilt-Shift-Flug",
+"i": 205,
+"keys": [
+205
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s187",
+"tilt": true,
+"dur": 3.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tilt-Shift-Flug",
+"i": 205,
+"keys": [
+205
+],
+"set": "stadt_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s188",
+"video": "/home/claude/unterbau-work/vid/px255761.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 3.2,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 206,
+"keys": [
+206
+],
+"set": "cl:px255761.mp4"
+},
+{
+"id": "s189",
+"tilt": false,
+"dur": 3.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Querschnitt",
+"i": 207,
+"keys": [
+207
+],
+"set": "sat_innen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s190",
+"tilt": false,
+"dur": 2.72,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 208,
+"keys": [
+208
+],
+"set": "flug_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s191",
+"tilt": false,
+"dur": 4.12,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"title": "UNTERBAU",
+"sub": "Verstehen, wie die Welt funktioniert",
+"fade": false
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": 209,
+"keys": [
+209
+],
+"set": "erde_bogen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+}
+]
