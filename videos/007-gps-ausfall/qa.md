@@ -56,4 +56,4 @@ Tabelle: Aussage im Skript | Quelle (Link) | Stimmt? (ja / teilweise / nein / un
 - Motion-Grafiken: Remotion renderte mit concurrency 2 einzelne Frames als 2x2-Kacheln → mit MO_CONC=1 neu, `kachelcheck.py` = 0 defekt
 - Bild-Drehbuch (engine/bilddrehbuch.py): 0 Fehler, 192 Einstellungen, 17,9 Ereignisse/min; 25 Motion-Clips, 15 echte Clips
 
-## Ergebnis: TECHNIK OK · Fakten/Recht/Lizenzen abgehakt · wartet auf Laurins „ja“
+## Ergebnis: TECHNIK OK · Fakten/Recht/Lizenzen abgehakt · von Laurin freigegeben (04.12.), geplant 05.12. 19:00: https://www.youtube.com/watch?v=3WOlikay7zA
