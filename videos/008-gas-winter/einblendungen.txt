@@ -1,0 +1,171 @@
+0:00 Einblendung: über 3.000 Häuser ohne Gas
+0:03 Einblendung: Sheffield · 2. Dezember 2022
+0:07 Einblendung: über 1 Mio. Liter Wasser im Gasnetz
+0:15 Einblendung: Was, wenn bei uns das Gas knapp wird?
+0:18 Grafik grid: {"label": "HEIZEN MIT GAS", "n": 100, "icon": "house", "value": 56, "suffix": " %", "caption": "der Wohnungen in Deutschland", "count": 56}
+0:22 Einblendung: Speicher Anfang Dezember: ≈ 50 %
+0:26 Einblendung: 1 · Der Weg in deine Heizung
+0:29 Einblendung: 2 · Warum die Speicher leer sind
+0:31 Einblendung: 3 · Wer zuerst friert
+0:33 Einblendung: Szene nachgestellt
+0:36 Einblendung: Gedankenexperiment
+0:39 Bildschirm/Dokument: doc_quellen.png
+0:41 Karte: WAS PASSIERT, WENN DEUTSCHLAND IM WINTER DAS GAS AUSGEHT? UNTERBAU
+0:46 Karte: KAPITEL 1 Der unsichtbare Druck
+0:54 Einblendung: Druck
+0:57 Einblendung: Fernleitung: hoher Druck
+1:01 Einblendung: vor deinem Haus: nur ein Hauch
+1:07 Einblendung: Druck zu niedrig: Gas gesperrt
+1:10 Grafik flow: {"label": "WENN DER DRUCK FÄLLT", "nodes": [{"icon": "pipe", "label": "Druck fällt"}, {"icon": "power", "label": "Sicherung sperrt"}, {"icon": "water", "label": "Luft im Rohr"}, {"icon": "person", "label": "Fachmann prüft jede Anlage"}], "packet": "doc"}
+1:15 Einblendung: niemand darf einfach aufdrehen
+1:18 Einblendung: Sheffield: Wasser statt Luft
+1:21 Einblendung: in jedes einzelne Haus
+1:25 Einblendung: Fun Fact: Erdgas ist geruchlos
+1:27 Grafik flip: {"front": {"icon": "pipe", "title": "Der Gasgeruch?"}, "back": {"title": "künstlich beigemischt", "sub": "riecht nach Knoblauch – damit du ein Leck bemerkst"}, "at": 2.0}
+1:38 Einblendung: knapp die Hälfte: Norwegen
+1:42 Einblendung: Pipelines am Meeresgrund
+1:43 Einblendung: rund ein Drittel: über Nachbarländer
+1:47 Einblendung: Flüssiggas per Schiff
+1:48 Grafik counter: {"label": "GASLEITUNGEN IN DEUTSCHLAND", "value": 600000, "prefix": "≈ ", "suffix": " km", "caption": "rechnerisch ≈ 15-mal um die Erde"}
+1:53 Einblendung: Sommer: Import reicht
+1:56 Einblendung: Winter: nicht
+1:57 Grafik counter: {"label": "EIN EISKALTER TAG", "value": 6, "prefix": "bis ", "suffix": " TWh", "caption": "Gasbedarf in Deutschland – an einem Tag"}
+2:02 Einblendung: = 300.000 Einfamilienhäuser ein Jahr lang
+2:07 Grafik bars: {"label": "EIN EISKALTER TAG", "unit": " TWh", "bars": [["Bedarf", 6, false], ["Import max.", 3, true]]}
+2:11 Einblendung: die andere Hälfte: aus dem Boden
+2:14 Einblendung: Speicher tief unter dir
+2:16 Grafik counter: {"label": "GASSPEICHER IN DEUTSCHLAND", "value": 250, "prefix": "≈ ", "suffix": " TWh", "caption": "Platz – die größten Speicher der EU"}
+2:20 Einblendung: Kaverne: Hohlraum im Salz
+2:25 Einblendung: bis 500 m hoch · Fernsehturm 368 m
+2:30 Einblendung: Porenspeicher: Gas im Gestein
+2:36 Grafik grid: {"label": "EIN SPEICHER", "n": 10, "icon": "pipe", "value": 20, "prefix": "≈ ", "suffix": " %", "caption": "aller deutschen Speicher: Rehden", "count": 2}
+2:40 Einblendung: Rehden · Niedersachsen
+2:45 Grafik flip: {"front": {"icon": "money", "title": "bis 2022: Gazprom-Konzern"}, "back": {"title": "heute: Bund", "sub": "Betreiber: SEFE"}, "at": 2.0}
+2:51 Einblendung: Sommer füllen · Winter leeren
+2:59 Karte: KAPITEL 2 Die Wette auf den Winter
+3:03 Bildschirm/Dokument: scr_handel.png
+3:03 Bildschirm/Dokument: scr_sommer.png
+3:03 Bildschirm/Dokument: scr_winter.png
+3:05 Anzeigetafel: NICHT DER STAAT | HÄNDLER
+3:08 Grafik flow: {"label": "DIE WETTE AUF DIE JAHRESZEIT", "nodes": [{"icon": "money", "label": "Sommer: billig kaufen"}, {"icon": "pipe", "label": "einlagern"}, {"icon": "money", "label": "Winter: teuer verkaufen"}], "packet": "money"}
+3:16 Bildschirm/Dokument: scr_spread_pos.png
+3:16 Einblendung: Differenz = Gewinn
+3:18 Grafik flip: {"front": {"icon": "money", "title": "Sommer billig · Winter teuer"}, "back": {"title": "2026 umgekehrt", "sub": "Sommergas teurer als Wintergas"}, "at": 2.0}
+3:25 Bildschirm/Dokument: scr_spread_neg.png
+3:25 Einblendung: Einlagern: oft Verlust
+3:28 Einblendung: wenig eingelagert
+3:30 Grafik bars: {"label": "FÜLLSTAND AM 1. NOVEMBER 2026", "unit": " %", "bars": [["Vorgabe (Schnitt)", 70, false], ["tatsächlich", 61, true]]}
+3:34 Anzeigetafel: 1. NOVEMBER | 61 % STATT 70 %
+3:39 Einblendung: Porenspeicher im Süden
+3:43 Einblendung: Gestein nimmt das Gas nur langsam auf
+3:47 Bildschirm/Dokument: doc_haendler.png
+3:50 Bildschirm/Dokument: doc_haendler.png
+3:53 Bildschirm/Dokument: doc_sefe.png
+3:58 Grafik grid: {"label": "ANWEISUNG ENDE SEPTEMBER", "n": 100, "icon": "pipe", "value": 3, "prefix": "≈ ", "suffix": " %", "caption": "des Speicherplatzes: SEFE soll zusätzlich einspeichern", "count": 3}
+4:02 Grafik bars: {"label": "FÜLLSTAND ANFANG DEZEMBER", "unit": " %", "bars": [["2022", 96, false], ["2025", 65, false], ["2026", 50, true]]}
+4:11 Einblendung: Wer bezahlt?
+4:13 Grafik flip: {"front": {"icon": "doc", "title": "Gasspeicherumlage", "sub": "bis Ende 2025 auf jeder Gasrechnung"}, "back": {"title": "seit 1. Januar 2026: weg", "sub": "die Kosten trägt der Bund"}, "at": 2.2}
+4:20 Anzeigetafel: 31. MÄRZ 2027 | FÜLLVORGABEN ENDEN
+4:23 Grafik counter: {"label": "GEPLANTE STAATLICHE RESERVE", "value": 24, "prefix": "≈ ", "suffix": " TWh", "caption": "rechnerisch: Bedarf von 4 eiskalten Tagen"}
+4:30 Einblendung: für diesen Winter zu spät
+4:33 Bildschirm/Dokument: scr_lage.png
+4:33 Bildschirm/Dokument: scr_fuell.png
+4:36 Bildschirm/Dokument: scr_lage.png
+4:36 Bildschirm/Dokument: scr_fuell.png
+4:38 Bildschirm/Dokument: scr_winterende.png
+4:38 Einblendung: Winterende: Füllstand wohl niedrig
+4:40 Bildschirm/Dokument: scr_winterende.png
+4:42 Einblendung: Also alles gut?
+4:48 Karte: KAPITEL 3 Ein Februar
+4:53 Anzeigetafel: GEDANKENEXPERIMENT | WINTER WIE 2010
+4:55 Anzeigetafel: GEDANKENEXPERIMENT | WINTER WIE 2010
+4:57 Bildschirm/Dokument: doc_ines.png
+5:01 Einblendung: Mitte Januar · 6:00 Uhr
+5:04 Einblendung: strenger Frost
+5:07 Einblendung: Millionen Heizungen gleichzeitig
+5:09 Bildschirm/Dokument: scr_bedarf.png
+5:09 Bildschirm/Dokument: scr_fuell.png
+5:12 Einblendung: Norwegen: am Limit
+5:15 Einblendung: Terminals: am Limit
+5:16 Einblendung: mehr geht nicht
+5:20 Einblendung: Speicher: über 3 TWh pro Tag
+5:28 Grafik flip: {"front": {"icon": "pipe", "title": "Speicher = Tank?"}, "back": {"title": "Nein", "sub": "je leerer, desto weniger Gas pro Tag"}, "at": 2.0}
+5:35 Einblendung: Druck fällt · Gas fließt langsamer
+5:40 Bildschirm/Dokument: doc_fnb.png
+5:43 Grafik counter: {"label": "AM 1. FEBRUAR GEWÜNSCHT", "value": 35, "prefix": "≈ ", "suffix": " %", "caption": "Füllstand – wegen des Tempos, nicht der Menge"}
+5:48 Einblendung: Wie schnell schmilzt der Vorrat?
+5:50 Anzeigetafel: TAG 1 | TAG 4 | TAG 8 | TAG 11 | TAG 14 | UNTERGRENZE 30 %
+5:54 Anzeigetafel: TAG 1 | TAG 4 | TAG 8 | TAG 11 | TAG 14 | UNTERGRENZE 30 %
+5:58 Einblendung: Januar · Februar · März: Lücke
+6:03 Grafik counter: {"label": "INES · EXTREMWINTER", "value": 1.7, "dec": 1, "prefix": "bis ", "suffix": " TWh", "caption": "fehlen an einzelnen Tagen"}
+6:08 Grafik grid: {"label": "EIN EISKALTER TAG", "n": 100, "icon": "house", "value": 25, "prefix": "> ", "suffix": " %", "caption": "des Bedarfs fehlen", "count": 28}
+6:12 Einblendung: Was passiert dann?
+6:13 Grafik map: {"label": "JANUAR 2009", "view": [25.0, 45.5, 2200], "pins": [{"lonlat": [30.5, 50.4], "label": "Ukraine"}, {"lonlat": [23.32, 42.7], "label": "Bulgarien"}], "title": "Gasstreit Russland – Ukraine"}
+6:19 Einblendung: Bulgarien: abgeschnitten
+6:24 Einblendung: Schulen geschlossen
+6:26 Einblendung: Fabriken gedrosselt · Haushalte gekürzt
+6:30 Grafik stack: {"label": "NOTFALLPLAN GAS", "cards": [["Stufe 1", "Frühwarnstufe"], ["Stufe 2", "Alarmstufe"], ["Stufe 3", "Notfallstufe"]], "symbol": "3", "question": "drei Stufen"}
+6:36 Bildschirm/Dokument: scr_stufe1.png
+6:36 Einblendung: Fun Fact: seit März 2022 ununterbrochen
+6:40 Bildschirm/Dokument: scr_stufe1.png
+6:45 Anzeigetafel: JUNI 2022 | ALARMSTUFE | BIS JULI 2025
+6:48 Anzeigetafel: JUNI 2022 | ALARMSTUFE | BIS JULI 2025
+6:51 Grafik flip: {"front": {"icon": "power", "title": "Stufe 3: Notfallstufe"}, "back": {"title": "noch nie ausgerufen", "sub": ""}, "at": 1.8}
+6:55 Bildschirm/Dokument: scr_stufe3.png
+6:55 Bildschirm/Dokument: scr_stufe3b.png
+6:55 Bildschirm/Dokument: scr_stufe3b.png
+6:55 Einblendung: Gedankenexperiment: zum ersten Mal
+6:57 Bildschirm/Dokument: scr_stufe3.png
+6:57 Bildschirm/Dokument: scr_stufe3b.png
+6:57 Bildschirm/Dokument: scr_stufe3b.png
+7:00 Einblendung: Bonn · Bundesnetzagentur
+7:05 Anzeigetafel: BUNDES- | LASTVERTEILER
+7:06 Grafik flow: {"label": "BUNDESLASTVERTEILER", "nodes": [{"icon": "pipe", "label": "knappes Gas"}, {"icon": "power", "label": "Bundesnetzagentur"}, {"icon": "factory", "label": "wer bekommt noch Gas?"}], "packet": "doc"}
+7:10 Bildschirm/Dokument: scr_krisen.png
+7:10 Bildschirm/Dokument: scr_bedarf.png
+7:10 Einblendung: Krisenraum · 24 Stunden · eigene Versorgung
+7:14 Einblendung: Wer wird zuerst abgeschaltet?
+7:20 Karte: KAPITEL 4 Wer zuerst friert
+7:24 Einblendung: Sheffield
+7:28 Einblendung: erst prüfen, dann Gas
+7:32 Einblendung: rund 200 Techniker · fast 2 Wochen
+7:37 Einblendung: über 3.000 Häuser – jedes einzeln
+7:39 Grafik counter: {"label": "AM GASNETZ IN DEUTSCHLAND", "value": 21, "prefix": "≈ ", "suffix": " Mio.", "caption": "Haushalte – 7.000-mal so viele"}
+7:45 Einblendung: nicht Tage – womöglich Wochen
+7:54 Einblendung: nur ganze Leitungsstränge
+7:59 Grafik stack: {"label": "GESCHÜTZTE KUNDEN", "cards": [["Haushalte", "EU-Recht"], ["Krankenhäuser", "Pflegeheime"], ["Feuerwehr", "Polizei"]], "symbol": "§", "question": "zuletzt abgeschaltet"}
+8:04 Einblendung: Haushalte: geschützt
+8:09 Grafik grid: {"label": "WER VERBRAUCHT DAS GAS?", "n": 10, "icon": "factory", "value": 60, "suffix": " %", "caption": "Industrie – sie trifft es zuerst", "count": 6}
+8:14 Bildschirm/Dokument: scr_einzelfall.png
+8:14 Einblendung: keine feste Reihenfolge
+8:17 Bildschirm/Dokument: scr_einzelfall.png
+8:21 Einblendung: Ludwigshafen
+8:26 Grafik counter: {"label": "EIN EINZIGES WERK (2022)", "value": 4, "prefix": "≈ ", "suffix": " %", "caption": "des deutschen Gases – BASF Ludwigshafen"}
+8:30 Einblendung: unter 50 %: Stillstand droht
+8:33 Einblendung: Glas braucht enorme Hitze
+8:35 Einblendung: ≈ 1.500 °C · Tag und Nacht
+8:39 Einblendung: unkontrolliert abgekühlt: zerstört
+8:42 Grafik counter: {"label": "BIS DIE WANNE WIEDER LÄUFT", "value": 1, "prefix": "≥ ", "suffix": " Jahr", "caption": "Fun Fact: so lange dauert der Neustart"}
+8:46 Einblendung: Die Antwort
+8:48 Einblendung: Menschen: nicht zuerst
+8:52 Einblendung: zuerst: die Fabriken
+8:54 Einblendung: damit der Druck nicht fällt
+9:01 Karte: KAPITEL 5 Was jetzt?
+9:06 Anzeigetafel: UNSER FEBRUAR | GEDANKENEXPERIMENT
+9:08 Einblendung: normaler Winter: Gas reicht
+9:13 Einblendung: der Puffer: dünn wie lange nicht
+9:16 Bildschirm/Dokument: doc_ines2.png
+9:19 Einblendung: das Wetter
+9:21 Grafik stack: {"label": "DREI SZENARIEN", "cards": [["1", "milder Winter"], ["2", "Winter wie 2010"], ["3", "Norwegen fällt aus"]], "symbol": "3", "question": "Was kommt?"}
+9:25 Einblendung: 1 · milder Winter
+9:28 Einblendung: Speicher: niedrig aus dem Winter
+9:30 Einblendung: Sommer 2027: ohne Füllvorgabe
+9:35 Einblendung: 2 · Winter wie 2010
+9:38 Einblendung: Notfallstufe droht · Fabriken drosseln
+9:44 Einblendung: 3 · drei Monate ohne Norwegen
+9:49 Grafik bars: {"label": "GASRESERVE", "unit": " TWh", "bars": [["Wunsch INES", 78, false], ["geplant", 24, true]]}
+9:53 Einblendung: geplant: knapp ein Drittel
+9:57 Einblendung: Hast du die Heizung heruntergedreht?
+10:01 Einblendung: Schreib es in die Kommentare
+
+Bildschirm-/Dokument-Texte: siehe screens_008.py (display/doc/bars-Aufrufe am Ende der Datei)

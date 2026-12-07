@@ -1,0 +1,2439 @@
+[
+ {
+  "satz": "Über 3000 Häuser haben plötzlich kein Gas mehr.",
+  "sek": 3.36,
+  "zeigt": "Sheffield bei Nacht: Reihenhausstraße, Baugrube, Transporter mit Rundumleuchte (Hook-Bild)",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:warum",
+  "i": 0,
+  "t0": 0.0
+ },
+ {
+  "satz": "Sheffield in England, zweiter Dezember 2022.",
+  "sek": 4.4,
+  "zeigt": "Modellkarte: Sheffield in England leuchtet auf, 2. Dezember 2022",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 1,
+  "t0": 3.36
+ },
+ {
+  "satz": "Über eine Million Liter Wasser sind in die Gasleitungen gelaufen.",
+  "sek": 3.68,
+  "zeigt": "Querschnitt unter der Straße: die Wasserleitung platzt, Wasser läuft ins Gasrohr",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 2,
+  "t0": 7.76
+ },
+ {
+  "satz": "Bald kommt der Frost.",
+  "sek": 1.53,
+  "zeigt": "Echter Clip: ein gefrorenes Blatt im Raureif – bald kommt der Frost",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 3,
+  "t0": 11.44
+ },
+ {
+  "satz": "Ein Techniker klingelt an einer Haustür.",
+  "sek": 2.48,
+  "zeigt": "Ein Techniker in oranger Jacke klingelt an einer Haustür",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:tuer",
+  "i": 4,
+  "t0": 12.97
+ },
+ {
+  "satz": "Was passiert, wenn bei uns im Februar das Gas knapp wird?",
+  "sek": 3.36,
+  "zeigt": "Die Modellstadt bei Nacht: bei uns",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:haupt",
+  "i": 5,
+  "t0": 15.45
+ },
+ {
+  "satz": "In Deutschland heizt mehr als jede zweite Wohnung mit Gas.",
+  "sek": 4.15,
+  "zeigt": "Raster aus 100 Häusern, 56 markiert: mehr als jede zweite Wohnung heizt mit Gas",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 6,
+  "t0": 18.81
+ },
+ {
+  "satz": "Und unsere Speicher waren Anfang Dezember so leer wie seit 10 Jahren nicht.",
+  "sek": 3.69,
+  "zeigt": "Kaverne im Querschnitt: Gas nur noch in der oberen Hälfte",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 7,
+  "t0": 22.96
+ },
+ {
+  "satz": "Am Ende weißt du, wie das Gas in deine Heizung kommt.",
+  "sek": 3.2,
+  "zeigt": "Haus im Schnitt: Leitung, Zähler, Therme – wie das Gas in deine Heizung kommt",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 8,
+  "t0": 26.65
+ },
+ {
+  "satz": "Warum die Speicher so leer sind.",
+  "sek": 2.0,
+  "zeigt": "Untergrund-Querschnitt: Kaverne und Porenspeicher halb leer",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 9,
+  "t0": 29.85
+ },
+ {
+  "satz": "Und wer zuerst friert.",
+  "sek": 2.08,
+  "zeigt": "Chemiewerk bei Nacht mit Fackel",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 10,
+  "t0": 31.85
+ },
+ {
+  "satz": "Die Szene in Sheffield ist nachgestellt.",
+  "sek": 2.48,
+  "zeigt": "Die Reihenhausstraße in Sheffield von unten",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 11,
+  "t0": 33.93
+ },
+ {
+  "satz": "Der eiskalte Februar ist ein Gedankenexperiment.",
+  "sek": 3.2,
+  "zeigt": "Echter Clip: verschneite Straße bei Nacht – Gedankenexperiment",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 12,
+  "t0": 36.41
+ },
+ {
+  "satz": "Jede Zahl darin ist belegt.",
+  "sek": 2.36,
+  "zeigt": "Schreibtisch mit Lampe, darauf die Quellenliste zum Video",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 13,
+  "t0": 39.61
+ },
+ {
+  "satz": "Titelkarte",
+  "sek": 4.6,
+  "zeigt": "Titelkarte über der Speicheranlage mit Querschnitt",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 41.97
+ },
+ {
+  "satz": "Kapitel 1",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 1 vor dem Straßen-Querschnitt",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 46.57
+ },
+ {
+  "satz": "Warum kann der Techniker das Gas nicht einfach wieder aufdrehen?",
+  "sek": 3.52,
+  "zeigt": "Nah: der Techniker vor der Tür – warum kann er nicht einfach aufdrehen?",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:aufdrehen",
+  "i": 14,
+  "t0": 51.07
+ },
+ {
+  "satz": "Die Antwort ist ein unsichtbarer Druck.",
+  "sek": 2.72,
+  "zeigt": "Querschnitt Straße: orange Pulse laufen durch das Gasrohr – der Druck",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 15,
+  "t0": 54.59
+ },
+ {
+  "satz": "In den großen Fernleitungen steht das Gas unter hohem Druck.",
+  "sek": 3.76,
+  "zeigt": "Fernleitung über das Feld, orange Pulse laufen schnell – hoher Druck",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 16,
+  "t0": 57.31
+ },
+ {
+  "satz": "Vor deinem Haus ist davon nur noch ein Hauch übrig.",
+  "sek": 3.05,
+  "zeigt": "Dein Haus bei Nacht: hier kommt nur noch ein Hauch an",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 17,
+  "t0": 61.07
+ },
+ {
+  "satz": "Genau dieser kleine Druck hält alles am Laufen.",
+  "sek": 3.12,
+  "zeigt": "Haus im Schnitt: langsame Pulse in der Hausleitung bis zur Therme",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 18,
+  "t0": 64.12
+ },
+ {
+  "satz": "Fällt er unter ein Minimum, sperren Sicherungen das Gas ab.",
+  "sek": 3.6,
+  "zeigt": "Therme nah: die blaue Flamme erlischt – Sicherung sperrt",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 19,
+  "t0": 67.24
+ },
+ {
+  "satz": "In die Leitungen kann Luft eindringen. Dann darf niemand einfach wieder aufdrehen. Erst muss ein Fachmann jede einzelne Anlage prüfen.",
+  "sek": 4.3,
+  "zeigt": "Ablauf-Kette: Druck fällt → Sicherung sperrt → Luft im Rohr → Fachmann prüft jede Anlage",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 20,
+  "t0": 70.84
+ },
+ {
+  "satz": "In die Leitungen kann Luft eindringen. Dann darf niemand einfach wieder aufdrehen. Erst muss ein Fachmann jede einzelne Anlage prüfen.",
+  "sek": 3.86,
+  "zeigt": "Querschnitt: das Gasrohr ist leer, keine Pulse – Luft könnte eindringen",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 20,
+  "t0": 75.14
+ },
+ {
+  "satz": "In Sheffield war es Wasser statt Luft.",
+  "sek": 2.38,
+  "zeigt": "Querschnitt: in Sheffield steht Wasser im Gasrohr",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 23,
+  "t0": 79.0
+ },
+ {
+  "satz": "Die Folge ist dieselbe: Jemand muss in jedes Haus.",
+  "sek": 3.92,
+  "zeigt": "Die Häuserzeile: jemand muss in jedes Haus",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 24,
+  "t0": 81.38
+ },
+ {
+  "satz": "Übrigens: Erdgas selbst riecht nach nichts.",
+  "sek": 2.2,
+  "zeigt": "Echter Clip: blaue Gasflamme – Erdgas selbst riecht nach nichts",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 25,
+  "t0": 85.3
+ },
+ {
+  "satz": "Der Geruch, den du kennst, wird künstlich beigemischt. Er erinnert an Knoblauch. So bemerkst du ein Leck.",
+  "sek": 6.56,
+  "zeigt": "Tafel dreht sich: der Gasgeruch wird künstlich beigemischt, erinnert an Knoblauch",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 26,
+  "t0": 87.5
+ },
+ {
+  "satz": "Aber woher kommt das Gas, das den Druck hält?",
+  "sek": 4.1,
+  "zeigt": "Modellkarte Europa: woher kommt das Gas?",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:woher",
+  "i": 29,
+  "t0": 94.06
+ },
+ {
+  "satz": "Knapp die Hälfte kommt aus Norwegen, durch Rohre am Meeresgrund.",
+  "sek": 4.3,
+  "zeigt": "Modellkarte: Lichtpunkte laufen von Norwegen durch die Nordsee nach Deutschland",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 30,
+  "t0": 98.16
+ },
+ {
+  "satz": "Knapp die Hälfte kommt aus Norwegen, durch Rohre am Meeresgrund.",
+  "sek": 1.0,
+  "zeigt": "Echter Clip: Wellen an der Küste – die Leitungen liegen am Meeresgrund",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 30,
+  "t0": 102.46
+ },
+ {
+  "satz": "Rund ein Drittel kommt über unsere Nachbarländer. Vieles davon als Flüssiggas per Schiff.",
+  "sek": 4.3,
+  "zeigt": "Modellkarte: Lichtpunkte aus den Niederlanden nach Deutschland",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 31,
+  "t0": 103.46
+ },
+ {
+  "satz": "Rund ein Drittel kommt über unsere Nachbarländer. Vieles davon als Flüssiggas per Schiff.",
+  "sek": 1.14,
+  "zeigt": "Flüssiggas-Schiff mit Kugeltanks am Anleger",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 31,
+  "t0": 107.76
+ },
+ {
+  "satz": "Zusammen reichen unsere Gasleitungen rechnerisch 15-mal um die Erde.",
+  "sek": 4.72,
+  "zeigt": "Fallblatt-Zahl: rund 600.000 Kilometer Leitungen, 15-mal um die Erde",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 33,
+  "t0": 108.9
+ },
+ {
+  "satz": "Im Sommer reicht, was über die Grenzen kommt.",
+  "sek": 2.56,
+  "zeigt": "Verdichterstation im Sommer: es reicht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 34,
+  "t0": 113.62
+ },
+ {
+  "satz": "Im Winter nicht.",
+  "sek": 1.16,
+  "zeigt": "Echter Clip: Schneesturm in der Stadt – im Winter nicht",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 35,
+  "t0": 116.18
+ },
+ {
+  "satz": "An einem eiskalten Tag braucht Deutschland bis zu 6 Terawattstunden Gas.",
+  "sek": 4.88,
+  "zeigt": "Fallblatt-Zahl: bis zu 6 Terawattstunden an einem eiskalten Tag",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 36,
+  "t0": 117.34
+ },
+ {
+  "satz": "So viel verheizen rechnerisch 300.000 Einfamilienhäuser in einem ganzen Jahr.",
+  "sek": 2.72,
+  "zeigt": "Ein Einfamilienhaus in der Modellstadt: so viel wie 300.000 Häuser im Jahr",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 37,
+  "t0": 122.22
+ },
+ {
+  "satz": "(Fortsetzung) So viel verheizen rechnerisch dreihunder",
+  "sek": 2.72,
+  "zeigt": "Ein Einfamilienhaus in der Modellstadt: so viel wie 300.000 Häuser im Jahr",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 37,
+  "t0": 124.94
+ },
+ {
+  "satz": "Über die Grenzen kommen an so einem Tag aber höchstens rund 3.",
+  "sek": 4.15,
+  "zeigt": "Häuserzeilen-Balken: Bedarf 6, Import höchstens 3 Terawattstunden",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 38,
+  "t0": 127.66
+ },
+ {
+  "satz": "Die andere Hälfte muss aus dem Boden kommen.",
+  "sek": 2.45,
+  "zeigt": "Speicheranlage an der Oberfläche, darunter der Querschnitt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 39,
+  "t0": 131.81
+ },
+ {
+  "satz": "Aus Speichern tief unter dir.",
+  "sek": 2.2,
+  "zeigt": "Untergrund im Schnitt: Gas steigt aus Kaverne und Porenspeicher nach oben",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 40,
+  "t0": 134.26
+ },
+ {
+  "satz": "Deutschland hat die größten Gasspeicher der EU.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: rund 250 Terawattstunden Speicherplatz, größte der EU",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 41,
+  "t0": 136.46
+ },
+ {
+  "satz": "Viele davon sind Kavernen. Riesige Hohlräume, mit Wasser in Salzstöcke gespült.",
+  "sek": 2.2,
+  "zeigt": "Kaverne im Salzstock, mit Gas gefüllt",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 42,
+  "t0": 140.61
+ },
+ {
+  "satz": "(Fortsetzung) Viele davon sind Kavernen. Riesige Hohlr",
+  "sek": 2.65,
+  "zeigt": "Kaverne im Salzstock, mit Gas gefüllt",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 42,
+  "t0": 142.81
+ },
+ {
+  "satz": "Manche sind bis zu 500 Meter hoch.",
+  "sek": 2.48,
+  "zeigt": "Neben der Kaverne erscheint der Berliner Fernsehturm im gleichen Maßstab",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 44,
+  "t0": 145.46
+ },
+ {
+  "satz": "(Fortsetzung) Manche sind bis zu fünfhundert Meter hoc",
+  "sek": 2.48,
+  "zeigt": "Neben der Kaverne erscheint der Berliner Fernsehturm im gleichen Maßstab",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 44,
+  "t0": 147.94
+ },
+ {
+  "satz": "Andere sind Porenspeicher. Dort steckt das Gas im Gestein, wie Wasser in einem Schwamm.",
+  "sek": 2.86,
+  "zeigt": "Porenspeicher: Gas als Perlen im Gestein, wie in einem Schwamm",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 46,
+  "t0": 150.42
+ },
+ {
+  "satz": "(Fortsetzung) Andere sind Porenspeicher. Dort steckt d",
+  "sek": 2.74,
+  "zeigt": "Porenspeicher: Gas als Perlen im Gestein, wie in einem Schwamm",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 46,
+  "t0": 153.28
+ },
+ {
+  "satz": "Ein einziger davon fasst rund ein Fünftel aller deutschen Speicher.",
+  "sek": 4.15,
+  "zeigt": "Raster aus 10 Speichern, 2 markiert: Rehden fasst rund ein Fünftel",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 48,
+  "t0": 156.01
+ },
+ {
+  "satz": "Rehden in Niedersachsen, ein altes Gasfeld tief unter der Erde.",
+  "sek": 4.93,
+  "zeigt": "Modellkarte: Rehden in Niedersachsen leuchtet auf",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 49,
+  "t0": 160.16
+ },
+ {
+  "satz": "Bis 2022 gehörte er zum russischen Gazprom-Konzern.",
+  "sek": 6.56,
+  "zeigt": "Tafel dreht sich: bis 2022 Gazprom-Konzern, heute dem Bund",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 50,
+  "t0": 165.1
+ },
+ {
+  "satz": "Das Prinzip ist einfach: im Sommer füllen, im Winter leeren.",
+  "sek": 4.24,
+  "zeigt": "Querschnitt: im Sommer füllen sich die Speicher von oben nach unten",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 52,
+  "t0": 171.66
+ },
+ {
+  "satz": "Doch in diesem Jahr hat genau das nicht geklappt.",
+  "sek": 3.4,
+  "zeigt": "Die Kaverne bleibt halb leer – es hat nicht geklappt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:warumleer",
+  "i": 53,
+  "t0": 175.9
+ },
+ {
+  "satz": "Kapitel 2",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 2 über dem Flüssiggas-Terminal",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 179.3
+ },
+ {
+  "satz": "Wer füllt die Speicher eigentlich?",
+  "sek": 2.08,
+  "zeigt": "Handelsraum: Bildschirme mit Gaspreisen – wer füllt die Speicher?",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:warumleer",
+  "i": 54,
+  "t0": 183.8
+ },
+ {
+  "satz": "Nicht der Staat, sondern Händler.",
+  "sek": 2.16,
+  "zeigt": "Anzeigetafel klappt um: NICHT DER STAAT → HÄNDLER",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 55,
+  "t0": 185.88
+ },
+ {
+  "satz": "Ihr Geschäft ist eine Wette auf die Jahreszeit. Sie kaufen Gas im Sommer, wenn es billig ist. Und verkaufen es im Winter, wenn es teuer ist.",
+  "sek": 4.3,
+  "zeigt": "Ablauf-Kette: im Sommer billig kaufen → einlagern → im Winter teuer verkaufen",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 56,
+  "t0": 188.04
+ },
+ {
+  "satz": "Ihr Geschäft ist eine Wette auf die Jahreszeit. Sie kaufen Gas im Sommer, wenn es billig ist. Und verkaufen es im Winter, wenn es teuer ist.",
+  "sek": 3.7,
+  "zeigt": "Verdichterstation: orange Pulse strömen Richtung Speicher – Einlagern im Sommer",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 56,
+  "t0": 192.34
+ },
+ {
+  "satz": "Die Differenz ist ihr Gewinn.",
+  "sek": 2.15,
+  "zeigt": "Bildschirm: Winterpreis über Sommerpreis = Gewinn",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 59,
+  "t0": 196.04
+ },
+ {
+  "satz": "2026 dreht sich diese Rechnung um.",
+  "sek": 7.44,
+  "zeigt": "Tafel dreht sich: 2026 ist Gas für den Sommer teurer als für den Winter",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 60,
+  "t0": 198.19
+ },
+ {
+  "satz": "Wer einlagert, legt oft drauf.",
+  "sek": 2.4,
+  "zeigt": "Bildschirm: Einlagern = Verlust, rote Zahlen",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 62,
+  "t0": 205.63
+ },
+ {
+  "satz": "Also lagern viele nur wenig ein.",
+  "sek": 2.32,
+  "zeigt": "Die Kaverne füllt sich kaum",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 63,
+  "t0": 208.03
+ },
+ {
+  "satz": "Am ersten November sollen die Speicher im Schnitt rund 70 Prozent voll sein. Am Stichtag sind es 61.",
+  "sek": 4.5,
+  "zeigt": "Häuserzeilen-Balken: Vorgabe rund 70, tatsächlich 61 Prozent",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 64,
+  "t0": 210.35
+ },
+ {
+  "satz": "Am ersten November sollen die Speicher im Schnitt rund 70 Prozent voll sein. Am Stichtag sind es 61.",
+  "sek": 4.5,
+  "zeigt": "Anzeigetafel klappt um: 1. NOVEMBER – 61 % STATT 70 %",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 64,
+  "t0": 214.85
+ },
+ {
+  "satz": "Manche Speicher im Süden hätten ihr Ziel gar nicht mehr schaffen können. Es sind Porenspeicher. Das Gestein nimmt das Gas nur langsam auf.",
+  "sek": 4.3,
+  "zeigt": "Modellkarte: Porenspeicher im Süden, in Bayern",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 67,
+  "t0": 219.35
+ },
+ {
+  "satz": "Manche Speicher im Süden hätten ihr Ziel gar nicht mehr schaffen können. Es sind Porenspeicher. Das Gestein nimmt das Gas nur langsam auf.",
+  "sek": 3.75,
+  "zeigt": "Porenspeicher: die Perlen füllen sich nur langsam von oben",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 67,
+  "t0": 223.65
+ },
+ {
+  "satz": "Und die Politik? Zunächst heißt es aus dem Wirtschaftsministerium: Das ist Sache der Händler.",
+  "sek": 2.96,
+  "zeigt": "Dokument: Ministerium – Befüllung ist Sache der Händler (sinngemäß)",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 70,
+  "t0": 227.4
+ },
+ {
+  "satz": "(Fortsetzung) Und die Politik? Zunächst heißt es aus d",
+  "sek": 2.96,
+  "zeigt": "Dokument: Ministerium – Befüllung ist Sache der Händler (sinngemäß)",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 70,
+  "t0": 230.36
+ },
+ {
+  "satz": "Gerade einmal 3 Prozent des Platzes.",
+  "sek": 4.78,
+  "zeigt": "Dokument: Anweisung an SEFE – zusätzlich einspeichern, Frist 15. Dezember",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 72,
+  "t0": 233.32
+ },
+ {
+  "satz": "Gerade einmal 3 Prozent des Platzes.",
+  "sek": 4.78,
+  "zeigt": "Raster aus 100 Feldern, 3 markiert: die Zusatzmenge für SEFE sind nur rund 3 Prozent",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 72,
+  "t0": 238.1
+ },
+ {
+  "satz": "Vor einem Jahr waren es 2 Drittel. 2022 waren sie fast voll.",
+  "sek": 4.3,
+  "zeigt": "Häuserzeilen-Balken: 2022 96, 2025 65, 2026 rund 50 Prozent",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 75,
+  "t0": 242.87
+ },
+ {
+  "satz": "Vor einem Jahr waren es 2 Drittel. 2022 waren sie fast voll.",
+  "sek": 4.26,
+  "zeigt": "Porenspeicher halb leer: nur noch die obere Hälfte der Perlen leuchtet",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 75,
+  "t0": 247.17
+ },
+ {
+  "satz": "Und wer bezahlt die Sicherheit?",
+  "sek": 2.15,
+  "zeigt": "Gaszähler im Keller: wer bezahlt die Sicherheit?",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:zahlt",
+  "i": 78,
+  "t0": 251.43
+ },
+ {
+  "satz": "Bis Ende letzten Jahres hast du über deine Gasrechnung eine Speicherumlage gezahlt. Seit Januar trägt der Bund diese Kosten.",
+  "sek": 7.28,
+  "zeigt": "Tafel dreht sich: Gasspeicherumlage abgeschafft, der Bund trägt die Kosten",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:zahlt",
+  "i": 79,
+  "t0": 253.59
+ },
+ {
+  "satz": "Und Ende März laufen die Füllvorgaben aus.",
+  "sek": 2.88,
+  "zeigt": "Anzeigetafel: 31. MÄRZ 2027 – FÜLLVORGABEN ENDEN",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 81,
+  "t0": 260.87
+ },
+ {
+  "satz": "Sie entspricht rechnerisch dem Bedarf von 4 eiskalten Tagen.",
+  "sek": 7.17,
+  "zeigt": "Fallblatt-Zahl: geplante Reserve rund 24 Terawattstunden – vier eiskalte Tage",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 82,
+  "t0": 263.75
+ },
+ {
+  "satz": "Und für diesen Winter kommt sie ohnehin zu spät.",
+  "sek": 2.88,
+  "zeigt": "Echter Clip: rauchende Schornsteine im Winter – für diesen Winter zu spät",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 84,
+  "t0": 270.91
+ },
+ {
+  "satz": "Die Bundesnetzagentur nennt die Lage trotzdem stabil, das Risiko gering.",
+  "sek": 2.34,
+  "zeigt": "Bildschirm: Lagebericht – stabil, Risiko gering",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 85,
+  "t0": 273.79
+ },
+ {
+  "satz": "(Fortsetzung) Die Bundesnetzagentur nennt die Lage tro",
+  "sek": 2.34,
+  "zeigt": "Bildschirm: Lagebericht – stabil, Risiko gering",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 85,
+  "t0": 276.13
+ },
+ {
+  "satz": "Sie sagt aber auch: Zum Winterende wird der Füllstand wohl niedrig sein.",
+  "sek": 2.24,
+  "zeigt": "Bildschirm: Winterende – Füllstand wohl niedrig",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 86,
+  "t0": 278.47
+ },
+ {
+  "satz": "(Fortsetzung) Sie sagt aber auch: Zum Winterende wird ",
+  "sek": 2.24,
+  "zeigt": "Bildschirm: Winterende – Füllstand wohl niedrig",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 86,
+  "t0": 280.71
+ },
+ {
+  "satz": "Also alles gut? Das hängt an etwas, das niemand steuern kann: dem Wetter.",
+  "sek": 2.78,
+  "zeigt": "Echter Clip: zugefrorener Fluss aus der Luft – das Wetter entscheidet",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wetter",
+  "i": 87,
+  "t0": 282.95
+ },
+ {
+  "satz": "(Fortsetzung) Also alles gut? Das hängt an etwas, das ",
+  "sek": 2.78,
+  "zeigt": "Echter Clip: zugefrorener Fluss aus der Luft – das Wetter entscheidet",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 87,
+  "t0": 285.73
+ },
+ {
+  "satz": "Kapitel 3",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 3 vor der Rathausuhr",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 288.51
+ },
+ {
+  "satz": "Ein Winter so kalt wie 2010.",
+  "sek": 2.4,
+  "zeigt": "Anzeigetafel: GEDANKENEXPERIMENT – WINTER WIE 2010",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 89,
+  "t0": 293.01
+ },
+ {
+  "satz": "(Fortsetzung) Ein Gedankenexperiment. Ein Winter so ka",
+  "sek": 2.4,
+  "zeigt": "Anzeigetafel: GEDANKENEXPERIMENT – WINTER WIE 2010",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 89,
+  "t0": 295.41
+ },
+ {
+  "satz": "Genau so einen Winter spielt der Speicherverband INES durch.",
+  "sek": 3.92,
+  "zeigt": "Dokument: INES-Szenario Extremwinter (Referenz 2010)",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 91,
+  "t0": 297.81
+ },
+ {
+  "satz": "Mitte Januar, 6 Uhr morgens.",
+  "sek": 2.32,
+  "zeigt": "Rathausuhr springt auf 6 Uhr – Mitte Januar",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 92,
+  "t0": 301.73
+ },
+ {
+  "satz": "Draußen strenger Frost.",
+  "sek": 1.93,
+  "zeigt": "Echter Clip: Raureif und Eiskristalle an Zweigen – strenger Frost",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 93,
+  "t0": 304.05
+ },
+ {
+  "satz": "Millionen Heizungen springen fast gleichzeitig an.",
+  "sek": 1.56,
+  "zeigt": "Therme nah: die blaue Flamme springt an",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 94,
+  "t0": 305.97
+ },
+ {
+  "satz": "Millionen Heizungen springen fast gleichzeitig an.",
+  "sek": 1.56,
+  "zeigt": "Echter Clip: ein Gasbrenner zündet",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 94,
+  "t0": 307.53
+ },
+ {
+  "satz": "Der Bedarf steigt Richtung 6 Terawattstunden am Tag.",
+  "sek": 3.36,
+  "zeigt": "Leitstand: Bedarfskurve steigt Richtung 6 Terawattstunden",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 95,
+  "t0": 309.09
+ },
+ {
+  "satz": "Die Leitungen aus Norwegen laufen am Limit.",
+  "sek": 2.56,
+  "zeigt": "Fernleitung: dichte, schnelle Pulse – am Limit",
+  "animation": "Fluss in Rohren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 96,
+  "t0": 312.45
+ },
+ {
+  "satz": "Die Flüssiggas-Terminals an der Küste auch. Mehr geht über die Grenzen nicht.",
+  "sek": 1.0,
+  "zeigt": "Flüssiggas-Terminal bei Nacht, Schiff am Anleger – auch am Limit",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 97,
+  "t0": 315.01
+ },
+ {
+  "satz": "Die Flüssiggas-Terminals an der Küste auch. Mehr geht über die Grenzen nicht.",
+  "sek": 4.3,
+  "zeigt": "Modellkarte: der Strom aus Norwegen ist voll – mehr geht nicht",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 97,
+  "t0": 316.01
+ },
+ {
+  "satz": "Jeden Tag über 3 Terawattstunden.",
+  "sek": 2.48,
+  "zeigt": "Querschnitt: Gas strömt aus beiden Speichern nach oben",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 99,
+  "t0": 320.31
+ },
+ {
+  "satz": "(Fortsetzung) Also müssen die Speicher liefern. Jeden ",
+  "sek": 2.48,
+  "zeigt": "Querschnitt: Gas strömt aus beiden Speichern nach oben",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 99,
+  "t0": 322.79
+ },
+ {
+  "satz": "Und jetzt kommt der Haken, den kaum jemand kennt.",
+  "sek": 2.96,
+  "zeigt": "Die Kaverne nah – der Haken",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:haken",
+  "i": 101,
+  "t0": 325.27
+ },
+ {
+  "satz": "Ein Speicher ist kein Tank, den man bis zum letzten Tropfen leert. Je leerer er wird, desto weniger Gas kommt pro Tag heraus.",
+  "sek": 4.3,
+  "zeigt": "Tafel dreht sich: ein Speicher ist kein Tank – je leerer, desto weniger pro Tag",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:haken",
+  "i": 102,
+  "t0": 328.23
+ },
+ {
+  "satz": "Ein Speicher ist kein Tank, den man bis zum letzten Tropfen leert. Je leerer er wird, desto weniger Gas kommt pro Tag heraus.",
+  "sek": 3.34,
+  "zeigt": "Querschnitt: im Steigrohr laufen nur noch wenige, langsame Pulse",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 102,
+  "t0": 332.53
+ },
+ {
+  "satz": "Der Druck im Speicher fällt. Vor allem die Porenspeicher werden langsam.",
+  "sek": 4.32,
+  "zeigt": "Porenspeicher: die Perlen werden weniger, der Druck fällt",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 104,
+  "t0": 335.87
+ },
+ {
+  "satz": "Deshalb wollen die Netzbetreiber am ersten Februar noch gut ein Drittel im Speicher sehen. Nicht wegen der Menge. Sondern wegen des Tempos.",
+  "sek": 3.6,
+  "zeigt": "Dokument: Netzbetreiber und INES – am 1. Februar noch rund 35 Prozent",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 106,
+  "t0": 340.19
+ },
+ {
+  "satz": "Deshalb wollen die Netzbetreiber am ersten Februar noch gut ein Drittel im Speicher sehen. Nicht wegen der Menge. Sondern wegen des Tempos.",
+  "sek": 4.3,
+  "zeigt": "Fallblatt-Zahl: Netzbetreiber wollen am 1. Februar rund 35 Prozent",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 106,
+  "t0": 343.79
+ },
+ {
+  "satz": "Und wie schnell schmilzt der Vorrat?",
+  "sek": 2.16,
+  "zeigt": "Rathausuhr dreht schnell – Tag um Tag",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 109,
+  "t0": 348.09
+ },
+ {
+  "satz": "Bei halb vollen Speichern reichen rechnerisch rund 2 Wochen solcher Tage.",
+  "sek": 4.11,
+  "zeigt": "Anzeigetafel zählt: TAG 1 … TAG 14 – UNTERGRENZE 30 %",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 110,
+  "t0": 350.25
+ },
+ {
+  "satz": "(Fortsetzung) Bei halb vollen Speichern reichen rechne",
+  "sek": 4.11,
+  "zeigt": "Anzeigetafel zählt: TAG 1 … TAG 14 – UNTERGRENZE 30 %",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 110,
+  "t0": 354.36
+ },
+ {
+  "satz": "Nach den Rechnungen von INES fehlt in so einem Winter Gas. Im Januar, im Februar und im März.",
+  "sek": 3.24,
+  "zeigt": "Die Kaverne fast leer, Licht flackert – Lücke im Januar, Februar, März",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 112,
+  "t0": 358.47
+ },
+ {
+  "satz": "(Fortsetzung) Nach den Rechnungen von INES fehlt in so",
+  "sek": 2.26,
+  "zeigt": "Die Kaverne fast leer, Licht flackert – Lücke im Januar, Februar, März",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 112,
+  "t0": 361.71
+ },
+ {
+  "satz": "An einzelnen Tagen bis zu 1,7 Terawattstunden.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: bis zu 1,7 Terawattstunden fehlen an einzelnen Tagen",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 114,
+  "t0": 363.97
+ },
+ {
+  "satz": "Mehr als ein Viertel des Bedarfs an einem eiskalten Tag.",
+  "sek": 4.15,
+  "zeigt": "Raster aus 100 Häusern, 28 dunkel: mehr als ein Viertel des Bedarfs fehlt",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 115,
+  "t0": 368.12
+ },
+ {
+  "satz": "Was passiert dann?",
+  "sek": 1.36,
+  "zeigt": "Dein Haus in der Modellstadt – was passiert dann?",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:dann",
+  "i": 116,
+  "t0": 372.27
+ },
+ {
+  "satz": "Januar 2009.",
+  "sek": 5.76,
+  "zeigt": "Karte: Leitungen durch die Ukraine nach Bulgarien, Januar 2009",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 117,
+  "t0": 373.63
+ },
+ {
+  "satz": "Alle Leitungen durch die Ukraine sind zu. Bulgarien ist komplett abgeschnitten.",
+  "sek": 2.45,
+  "zeigt": "Modellkarte: die Lichtpunkte nach Bulgarien bleiben stehen und erlöschen",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 119,
+  "t0": 379.39
+ },
+ {
+  "satz": "(Fortsetzung) Alle Leitungen durch die Ukraine sind zu",
+  "sek": 2.45,
+  "zeigt": "Modellkarte: die Lichtpunkte nach Bulgarien bleiben stehen und erlöschen",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 119,
+  "t0": 381.84
+ },
+ {
+  "satz": "Mitten im Winter schließen die Schulen.",
+  "sek": 2.0,
+  "zeigt": "Eine Schule im Winter, alle Fenster dunkel",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 121,
+  "t0": 384.29
+ },
+ {
+  "satz": "Ungarn drosselt Fabriken, Serbien kürzt sogar bei Haushalten.",
+  "sek": 4.16,
+  "zeigt": "Echter Clip: Fabrik mit Rohren und Rauch – Ungarn drosselt Fabriken, Serbien kürzt bei Haushalten",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 122,
+  "t0": 386.29
+ },
+ {
+  "satz": "Er hat 3 Stufen.",
+  "sek": 5.92,
+  "zeigt": "Karten-Stapel: Notfallplan Gas mit drei Stufen",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 123,
+  "t0": 390.45
+ },
+ {
+  "satz": "Kaum jemand weiß: Wir stecken seit März 2022 ununterbrochen darin.",
+  "sek": 4.37,
+  "zeigt": "Leitstand: Bildschirm FRÜHWARNSTUFE – seit März 2022 ununterbrochen",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 125,
+  "t0": 396.37
+ },
+ {
+  "satz": "(Fortsetzung) Kaum jemand weiß: Wir stecken seit März ",
+  "sek": 4.37,
+  "zeigt": "Leitstand: Bildschirm FRÜHWARNSTUFE – seit März 2022 ununterbrochen",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 125,
+  "t0": 400.74
+ },
+ {
+  "satz": "Im Sommer 2022 kam die zweite, die Alarmstufe. Sie galt ganze 3 Jahre.",
+  "sek": 3.08,
+  "zeigt": "Anzeigetafel: JUNI 2022 – ALARMSTUFE – BIS JUNI 2025",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 127,
+  "t0": 405.11
+ },
+ {
+  "satz": "(Fortsetzung) Im Sommer zweitausendzweiundzwanzig kam ",
+  "sek": 3.08,
+  "zeigt": "Anzeigetafel: JUNI 2022 – ALARMSTUFE – BIS JUNI 2025",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 127,
+  "t0": 408.19
+ },
+ {
+  "satz": "Die dritte, die Notfallstufe, wurde noch nie ausgerufen.",
+  "sek": 4.15,
+  "zeigt": "Tafel dreht sich: Notfallstufe – noch nie ausgerufen",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 129,
+  "t0": 411.27
+ },
+ {
+  "satz": "In unserem Gedankenexperiment ruft die Bundesregierung sie Anfang Februar aus. Zum ersten Mal.",
+  "sek": 2.41,
+  "zeigt": "Leitstand: alle Bildschirme rot – NOTFALLSTUFE (Gedankenexperiment)",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 130,
+  "t0": 415.42
+ },
+ {
+  "satz": "(Fortsetzung) In unserem Gedankenexperiment ruft die B",
+  "sek": 3.04,
+  "zeigt": "Leitstand: alle Bildschirme rot – NOTFALLSTUFE (Gedankenexperiment)",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 130,
+  "t0": 417.84
+ },
+ {
+  "satz": "Jetzt übernimmt die Bundesnetzagentur in Bonn. Sie wird zum Bundeslastverteiler.",
+  "sek": 4.3,
+  "zeigt": "Modellkarte: Bonn leuchtet auf – Bundesnetzagentur",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 132,
+  "t0": 420.88
+ },
+ {
+  "satz": "Jetzt übernimmt die Bundesnetzagentur in Bonn. Sie wird zum Bundeslastverteiler.",
+  "sek": 1.0,
+  "zeigt": "Anzeigetafel klappt um: BUNDES- LASTVERTEILER",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 132,
+  "t0": 425.18
+ },
+ {
+  "satz": "Sie entscheidet, wer noch Gas bekommt. Dafür hat sie einen Krisenraum, rund um die Uhr besetzt. Mit eigener Strom- und Wasserversorgung.",
+  "sek": 4.3,
+  "zeigt": "Ablauf-Kette: knappes Gas → Bundesnetzagentur → wer bekommt noch Gas",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 134,
+  "t0": 426.18
+ },
+ {
+  "satz": "Sie entscheidet, wer noch Gas bekommt. Dafür hat sie einen Krisenraum, rund um die Uhr besetzt. Mit eigener Strom- und Wasserversorgung.",
+  "sek": 3.94,
+  "zeigt": "Krisenraum, rund um die Uhr besetzt, eigene Strom- und Wasserversorgung",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 134,
+  "t0": 430.48
+ },
+ {
+  "satz": "Und dort muss jemand die härteste Frage beantworten. Wer wird zuerst abgeschaltet?",
+  "sek": 2.85,
+  "zeigt": "Die Modellstadt: Lichter gehen Straße für Straße aus – wer zuerst?",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:zuerst",
+  "i": 137,
+  "t0": 434.42
+ },
+ {
+  "satz": "(Fortsetzung) Und dort muss jemand die härteste Frage ",
+  "sek": 2.85,
+  "zeigt": "Die Modellstadt: Lichter gehen Straße für Straße aus – wer zuerst?",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 137,
+  "t0": 437.27
+ },
+ {
+  "satz": "Kapitel 4",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 4 in der Straße von Sheffield",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 440.11
+ },
+ {
+  "satz": "Zurück nach Sheffield. Der Techniker steht noch immer vor der Tür.",
+  "sek": 4.0,
+  "zeigt": "Zurück in Sheffield: der Techniker steht noch vor der Tür",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 139,
+  "t0": 444.61
+ },
+ {
+  "satz": "Erst wenn er drinnen alles geprüft hat, darf das Gas zurück.",
+  "sek": 3.76,
+  "zeigt": "Therme: erst nach der Prüfung geht die Flamme wieder an",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 141,
+  "t0": 448.61
+ },
+ {
+  "satz": "Rund 200 Techniker gehen von Haus zu Haus. Fast 2 Wochen lang.",
+  "sek": 2.44,
+  "zeigt": "Transporter mit Rundumleuchte: rund 200 Techniker, fast zwei Wochen",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 142,
+  "t0": 452.37
+ },
+ {
+  "satz": "(Fortsetzung) Rund zweihundert Techniker gehen von Hau",
+  "sek": 2.44,
+  "zeigt": "Transporter mit Rundumleuchte: rund 200 Techniker, fast zwei Wochen",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 142,
+  "t0": 454.81
+ },
+ {
+  "satz": "Für über 3000 Häuser.",
+  "sek": 2.37,
+  "zeigt": "Sheffield von oben: über 3.000 Häuser, jedes einzeln",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 144,
+  "t0": 457.25
+ },
+ {
+  "satz": "In Deutschland hängen rund 21 Millionen Haushalte am Gasnetz. 7000-mal so viele.",
+  "sek": 6.32,
+  "zeigt": "Fallblatt-Zahl: rund 21 Millionen Haushalte, 7.000-mal so viele",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 145,
+  "t0": 459.62
+ },
+ {
+  "satz": "Läuft hier ein Netz leer, rechnen Fachleute nicht mit Tagen. Sondern womöglich mit Wochen.",
+  "sek": 2.85,
+  "zeigt": "Querschnitt: das Rohr ist leer, keine Pulse mehr – Wochen",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 147,
+  "t0": 465.94
+ },
+ {
+  "satz": "(Fortsetzung) Läuft hier ein Netz leer, rechnen Fachle",
+  "sek": 2.85,
+  "zeigt": "Querschnitt: das Rohr ist leer, keine Pulse mehr – Wochen",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 147,
+  "t0": 468.79
+ },
+ {
+  "satz": "Auch deshalb bist du wahrscheinlich nicht zuerst dran.",
+  "sek": 2.8,
+  "zeigt": "Dein Haus im Schnitt, Therme brennt – du bist wahrscheinlich nicht zuerst dran",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:zuerst",
+  "i": 149,
+  "t0": 471.64
+ },
+ {
+  "satz": "Einzelne Häuser kann man nicht per Knopfdruck abschalten. Nur ganze Leitungsstränge.",
+  "sek": 2.48,
+  "zeigt": "Querschnitt: ein ganzer Strang mit sechs Hausanschlüssen wird dunkel",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 150,
+  "t0": 474.44
+ },
+ {
+  "satz": "(Fortsetzung) Einzelne Häuser kann man nicht per Knopf",
+  "sek": 2.48,
+  "zeigt": "Querschnitt: ein ganzer Strang mit sechs Hausanschlüssen wird dunkel",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 150,
+  "t0": 476.92
+ },
+ {
+  "satz": "Und Haushalte gelten als geschützte Kunden. So steht es im EU-Recht. Nach deutschem Gesetz auch Krankenhäuser, Pflegeheime, Feuerwehr und Polizei.",
+  "sek": 4.99,
+  "zeigt": "Karten-Stapel: geschützte Kunden – Haushalte, Krankenhäuser, Pflegeheime, Feuerwehr, Polizei",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 152,
+  "t0": 479.4
+ },
+ {
+  "satz": "Und Haushalte gelten als geschützte Kunden. So steht es im EU-Recht. Nach deutschem Gesetz auch Krankenhäuser, Pflegeheime, Feuerwehr und Polizei.",
+  "sek": 4.99,
+  "zeigt": "Echter Clip: Gasflamme am Herd – Haushalte sind geschützt",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 152,
+  "t0": 484.39
+ },
+ {
+  "satz": "Sie verbraucht 60 Prozent unseres Gases.",
+  "sek": 5.28,
+  "zeigt": "Raster aus 10 Fabriken, 6 markiert: Industrie verbraucht 60 Prozent",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 155,
+  "t0": 489.38
+ },
+ {
+  "satz": "Eine feste Reihenfolge gibt es nicht. Die Bundesnetzagentur entscheidet im Einzelfall.",
+  "sek": 2.53,
+  "zeigt": "Krisenraum: Entscheidung im Einzelfall",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 157,
+  "t0": 494.66
+ },
+ {
+  "satz": "(Fortsetzung) Eine feste Reihenfolge gibt es nicht. Di",
+  "sek": 2.53,
+  "zeigt": "Krisenraum: Entscheidung im Einzelfall",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 157,
+  "t0": 497.19
+ },
+ {
+  "satz": "Und jede Entscheidung hat Folgen.",
+  "sek": 2.2,
+  "zeigt": "Chemiewerk bei Nacht – jede Entscheidung hat Folgen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 159,
+  "t0": 499.72
+ },
+ {
+  "satz": "2022 brauchte ein einziges Werk rund 4 Prozent des deutschen Gases.",
+  "sek": 4.15,
+  "zeigt": "Modellkarte: Ludwigshafen leuchtet auf",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 160,
+  "t0": 501.92
+ },
+ {
+  "satz": "2022 brauchte ein einziges Werk rund 4 Prozent des deutschen Gases.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: ein Werk brauchte rund 4 Prozent des deutschen Gases",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 160,
+  "t0": 506.07
+ },
+ {
+  "satz": "Bei weniger als der Hälfte drohte dem ganzen Standort der Stillstand.",
+  "sek": 3.61,
+  "zeigt": "Chemiewerk: die Lichter gehen aus – Stillstand droht",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 162,
+  "t0": 510.22
+ },
+ {
+  "satz": "Oder eine Glashütte.",
+  "sek": 1.76,
+  "zeigt": "Echter Clip: Glas wird in heißer Flamme geschmolzen – Glas braucht enorme Hitze",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 163,
+  "t0": 513.83
+ },
+ {
+  "satz": "Ihre Schmelzwanne läuft bei rund 1500 Grad, Tag und Nacht.",
+  "sek": 4.24,
+  "zeigt": "Schmelzwanne glüht orange, Tag und Nacht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 164,
+  "t0": 515.59
+ },
+ {
+  "satz": "Kühlt sie unkontrolliert ab, kann sie zerstört werden.",
+  "sek": 2.64,
+  "zeigt": "Die Wanne kühlt ab, das Glühen erlischt",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 165,
+  "t0": 519.83
+ },
+ {
+  "satz": "Bis sie wieder läuft, vergeht mindestens ein Jahr.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: mindestens ein Jahr bis zum Neustart",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 166,
+  "t0": 522.47
+ },
+ {
+  "satz": "Das ist die Antwort auf unsere Frage.",
+  "sek": 2.2,
+  "zeigt": "Dein Haus, Licht im Fenster – die Antwort",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 167,
+  "t0": 526.62
+ },
+ {
+  "satz": "Wird das Gas knapp, frieren nicht zuerst die Menschen.",
+  "sek": 3.2,
+  "zeigt": "Haus im Schnitt, die Therme brennt weiter",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 168,
+  "t0": 528.82
+ },
+ {
+  "satz": "Zuerst trifft es die Fabriken.",
+  "sek": 2.16,
+  "zeigt": "Echter Clip: Industriegebiet bei Nacht aus der Luft – zuerst trifft es die Fabriken",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 169,
+  "t0": 532.02
+ },
+ {
+  "satz": "Damit der Druck in deiner Straße nicht fällt. Denn wenn er fällt, dann nicht für eine Nacht, sondern womöglich für Wochen.",
+  "sek": 3.66,
+  "zeigt": "Querschnitt deiner Straße: der Druck bleibt, die Pulse laufen",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 170,
+  "t0": 534.18
+ },
+ {
+  "satz": "(Fortsetzung) Damit der Druck in deiner Straße nicht f",
+  "sek": 3.66,
+  "zeigt": "Querschnitt deiner Straße: der Druck bleibt, die Pulse laufen",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 170,
+  "t0": 537.84
+ },
+ {
+  "satz": "Kapitel 5",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 5 über der Speicheranlage",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 541.5
+ },
+ {
+  "satz": "Unser Februar ist ein Gedankenexperiment.",
+  "sek": 2.8,
+  "zeigt": "Anzeigetafel klappt um: UNSER FEBRUAR – GEDANKENEXPERIMENT",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 172,
+  "t0": 546.0
+ },
+ {
+  "satz": "In einem normalen oder milden Winter reicht das Gas, sagt auch INES.",
+  "sek": 2.24,
+  "zeigt": "Dein Haus warm erleuchtet: im normalen Winter reicht das Gas",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 173,
+  "t0": 548.8
+ },
+ {
+  "satz": "(Fortsetzung) In einem normalen oder milden Winter rei",
+  "sek": 2.24,
+  "zeigt": "Dein Haus warm erleuchtet: im normalen Winter reicht das Gas",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 173,
+  "t0": 551.04
+ },
+ {
+  "satz": "Aber der Puffer ist so dünn wie lange nicht.",
+  "sek": 2.8,
+  "zeigt": "Kaverne: der Puffer ist dünn",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 174,
+  "t0": 553.28
+ },
+ {
+  "satz": "Am zwölften Januar rechnet der Speicherverband neu.",
+  "sek": 3.12,
+  "zeigt": "Dokument: INES – nächste Rechnung am 12. Januar",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 175,
+  "t0": 556.08
+ },
+ {
+  "satz": "Bis dahin entscheidet vor allem eines: das Wetter.",
+  "sek": 2.58,
+  "zeigt": "Echter Clip: Raureif an Zweigen in der Sonne – das Wetter entscheidet",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 176,
+  "t0": 559.2
+ },
+ {
+  "satz": "3 Szenarien.",
+  "sek": 4.15,
+  "zeigt": "Karten-Stapel mit drei Karten: drei Szenarien für diesen Winter",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 177,
+  "t0": 561.78
+ },
+ {
+  "satz": "Erstens: Der Winter bleibt mild. Das Gas reicht.",
+  "sek": 2.2,
+  "zeigt": "Szenario 1: milder Winter, die Stadt ruhig erleuchtet",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 178,
+  "t0": 565.93
+ },
+ {
+  "satz": "Doch die Speicher gehen niedrig aus dem Winter.",
+  "sek": 2.56,
+  "zeigt": "Querschnitt: die Speicher gehen fast leer aus dem Winter",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 180,
+  "t0": 568.13
+ },
+ {
+  "satz": "Und im Sommer beginnt die Wette von vorn. Diesmal ohne Füllvorgabe.",
+  "sek": 2.3,
+  "zeigt": "Speicheranlage im Sommer: die Wette beginnt neu – ohne Füllvorgabe",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 181,
+  "t0": 570.69
+ },
+ {
+  "satz": "(Fortsetzung) Und im Sommer beginnt die Wette von vorn",
+  "sek": 2.3,
+  "zeigt": "Speicheranlage im Sommer: die Wette beginnt neu – ohne Füllvorgabe",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 181,
+  "t0": 572.99
+ },
+ {
+  "satz": "Zweitens: ein Winter wie 2010.",
+  "sek": 3.28,
+  "zeigt": "Echter Clip: Schneesturm – Szenario 2, ein Winter wie 2010",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 183,
+  "t0": 575.29
+ },
+ {
+  "satz": "An einzelnen Tagen fehlt Gas. Dann droht die Notfallstufe, und zuerst drosseln die Fabriken.",
+  "sek": 3.13,
+  "zeigt": "Chemiewerk drosselt: die Hälfte der Lichter geht aus",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 184,
+  "t0": 578.57
+ },
+ {
+  "satz": "(Fortsetzung) An einzelnen Tagen fehlt Gas. Dann droht",
+  "sek": 3.13,
+  "zeigt": "Chemiewerk drosselt: die Hälfte der Lichter geht aus",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 184,
+  "t0": 581.7
+ },
+ {
+  "satz": "Drittens: Die Leitungen aus Norwegen fallen für 3 Monate aus.",
+  "sek": 4.4,
+  "zeigt": "Modellkarte: der Strom aus Norwegen stoppt",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 186,
+  "t0": 584.83
+ },
+ {
+  "satz": "Für genau diesen Fall wünscht sich der Speicherverband eine Reserve von 78 Terawattstunden.",
+  "sek": 4.3,
+  "zeigt": "Häuserzeilen-Balken: INES wünscht 78, geplant sind 24 Terawattstunden",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 187,
+  "t0": 589.23
+ },
+ {
+  "satz": "Für genau diesen Fall wünscht sich der Speicherverband eine Reserve von 78 Terawattstunden.",
+  "sek": 3.88,
+  "zeigt": "Kaverne: nur ein kleiner Rest Gas als Reserve",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 187,
+  "t0": 593.53
+ },
+ {
+  "satz": "Und du? Hast du deine Heizung diesen Winter heruntergedreht?",
+  "sek": 3.68,
+  "zeigt": "Echter Clip: eine Hand dreht das Thermostat herunter",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 189,
+  "t0": 597.41
+ },
+ {
+  "satz": "Schreib es in die Kommentare. Und wenn du wissen willst, welches System wir als Nächstes aufschrauben: Abonnier Unterbau und aktivier die Glocke.",
+  "sek": 3.98,
+  "zeigt": "Die Modellstadt bei Nacht – schreib es in die Kommentare",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 191,
+  "t0": 601.09
+ },
+ {
+  "satz": "(Fortsetzung) Schreib es in die Kommentare. Und wenn d",
+  "sek": 3.98,
+  "zeigt": "Die Modellstadt bei Nacht – schreib es in die Kommentare",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 191,
+  "t0": 605.07
+ },
+ {
+  "satz": "In Sheffield laufen die Heizungen längst wieder.",
+  "sek": 2.8,
+  "zeigt": "Sheffield: die Tür ist zu, warmes Licht in den Fenstern",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 193,
+  "t0": 609.05
+ },
+ {
+  "satz": "Unter deiner Straße fließt Gas mit kaum Druck.",
+  "sek": 2.96,
+  "zeigt": "Querschnitt: Gas fließt mit kaum Druck unter deiner Straße",
+  "animation": "Netz-Puls",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 194,
+  "t0": 611.85
+ },
+ {
+  "satz": "Solange er hält, klingelt bei dir kein Techniker.",
+  "sek": 3.2,
+  "zeigt": "Dein Haus bei Nacht: niemand klingelt",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 195,
+  "t0": 614.81
+ },
+ {
+  "satz": "Das war Unterbau.",
+  "sek": 4.12,
+  "zeigt": "Speicheranlage bei Nacht, Rückflug",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 196,
+  "t0": 618.01
+ }
+]

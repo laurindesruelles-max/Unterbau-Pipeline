@@ -1,0 +1,3556 @@
+[
+{
+"id": "s000",
+"set": "sh_total",
+"cam": {
+"loc": [
+4987.88,
+-12.125,
+14.9675
+],
+"tgt": [
+4998.5,
+0.0,
+0.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer",
+"sh_grube",
+"sh_van"
+]
+},
+{
+"id": "s001",
+"set": "karte_nord",
+"cam": {
+"loc": [
+-0.922,
+192.21,
+22.216
+],
+"tgt": [
+-1,
+206,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s002",
+"set": "qs_riss",
+"cam": {
+"loc": [
+5053.2,
+-5.5,
+-1.2
+],
+"tgt": [
+5052.6,
+0.6,
+-1.5
+],
+"lens": 36
+},
+"A": {
+"sh_wasser": 0
+},
+"B": {
+"sh_wasser": 1
+},
+"anchors": [
+"qs_gasrohr",
+"qs_riss"
+]
+},
+{
+"id": "s004",
+"set": "sh_tuer",
+"cam": {
+"loc": [
+4997.8525,
+-1.355,
+1.7249999999999999
+],
+"tgt": [
+4999.45,
+1.9,
+1.25
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer"
+]
+},
+{
+"id": "s005",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.9699999999999998,
+-29.832,
+15.724
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s007",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.5
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s008",
+"set": "haus_cut",
+"cam": {
+"loc": [
+5100.0,
+-9.5,
+1.2
+],
+"tgt": [
+5100.0,
+0.0,
+0.9
+],
+"lens": 30
+},
+"A": {
+"haus_cut": 1
+},
+"B": null,
+"anchors": [
+"dh_rohr",
+"zaehler",
+"therme"
+]
+},
+{
+"id": "s009",
+"set": "sp_cut",
+"cam": {
+"loc": [
+5300.0,
+-44.0,
+-5.5
+],
+"tgt": [
+5300.0,
+0.0,
+-6.5
+],
+"lens": 35
+},
+"A": {
+"fuell": 0.45
+},
+"B": null,
+"anchors": [
+"kaverne",
+"poren",
+"sp_steig_k",
+"sp_steig_p"
+]
+},
+{
+"id": "s010",
+"set": "chemie_total",
+"cam": {
+"loc": [
+5549.945,
+1939.895,
+14.985
+],
+"tgt": [
+5600.0,
+2005.0,
+10.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"chemie"
+]
+},
+{
+"id": "s011",
+"set": "sh_strasse",
+"cam": {
+"loc": [
+5013.055,
+-1.59,
+0.8174999999999999
+],
+"tgt": [
+4990.0,
+-0.6,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer"
+]
+},
+{
+"id": "s013",
+"set": "doc_total",
+"cam": {
+"loc": [
+5701.4,
+-1.6,
+1.55
+],
+"tgt": [
+5700.0,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"gas_doc"
+]
+},
+{
+"id": "s014",
+"set": "sp_oben",
+"cam": {
+"loc": [
+5286.0225,
+-13.96,
+6.01
+],
+"tgt": [
+5300.0,
+4.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s015",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s016",
+"set": "sh_tuer_nah",
+"cam": {
+"loc": [
+4998.75,
+0.1,
+1.55
+],
+"tgt": [
+4999.5,
+1.95,
+1.3
+],
+"lens": 34
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer"
+]
+},
+{
+"id": "s017",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s018",
+"set": "fern_total",
+"cam": {
+"loc": [
+5167.9725,
+969.9425,
+3.8925
+],
+"tgt": [
+5200.0,
+1000.0,
+1.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fern_route",
+"verdichter"
+]
+},
+{
+"id": "s019",
+"set": "haus_aussen",
+"cam": {
+"loc": [
+5092.8875,
+-11.39,
+3.03
+],
+"tgt": [
+5100.0,
+-1.0,
+1.6
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_druck"
+]
+},
+{
+"id": "s020",
+"set": "haus_cut",
+"cam": {
+"loc": [
+5100.0,
+-9.5,
+1.2
+],
+"tgt": [
+5100.0,
+0.0,
+0.9
+],
+"lens": 30
+},
+"A": {
+"haus_cut": 1
+},
+"B": null,
+"anchors": [
+"dh_rohr",
+"zaehler",
+"therme"
+]
+},
+{
+"id": "s021",
+"set": "therme_nah",
+"cam": {
+"loc": [
+5100.35,
+-0.7,
+1.05
+],
+"tgt": [
+5100.8,
+1.4,
+0.85
+],
+"lens": 30
+},
+"A": {
+"flamme": 1
+},
+"B": {
+"flamme": 0
+},
+"anchors": [
+"therme"
+]
+},
+{
+"id": "s023",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 0
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s024",
+"set": "qs_riss",
+"cam": {
+"loc": [
+5053.2,
+-5.5,
+-1.2
+],
+"tgt": [
+5052.6,
+0.6,
+-1.5
+],
+"lens": 36
+},
+"A": {
+"sh_wasser": 1
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_riss"
+]
+},
+{
+"id": "s025",
+"set": "sh_strasse",
+"cam": {
+"loc": [
+5013.1,
+-1.6175000000000002,
+0.6425
+],
+"tgt": [
+4990.0,
+-0.6,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer"
+]
+},
+{
+"id": "s028",
+"set": "karte_eu",
+"cam": {
+"loc": [
+-2.832,
+167.952,
+37.898
+],
+"tgt": [
+-3,
+197,
+0
+],
+"lens": 35
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s029",
+"set": "karte_nord",
+"cam": {
+"loc": [
+-0.934,
+192.018,
+22.054
+],
+"tgt": [
+-1,
+206,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s031",
+"set": "karte_de",
+"cam": {
+"loc": [
+-1.06,
+188.79,
+14.228
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s032",
+"set": "lng_nah",
+"cam": {
+"loc": [
+5422.055,
+-1002.1,
+5.9375
+],
+"tgt": [
+5390.0,
+-978.0,
+8.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"lng_schiff",
+"lng_route"
+]
+},
+{
+"id": "s034",
+"set": "fern_station",
+"cam": {
+"loc": [
+5194.085,
+989.965,
+2.9725
+],
+"tgt": [
+5210.0,
+1010.0,
+3.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"verdichter",
+"fern_route"
+]
+},
+{
+"id": "s037",
+"set": "haus_aussen_t",
+"cam": {
+"loc": [
+-14.928,
+-13.218,
+2.2439999999999998
+],
+"tgt": [
+-12.0,
+-8.2,
+0.6
+],
+"lens": 38
+},
+"A": {
+"mine": 1
+},
+"B": null,
+"anchors": [
+"haus"
+]
+},
+{
+"id": "s038",
+"set": "haus_aussen_t",
+"cam": {
+"loc": [
+-14.928,
+-13.218,
+2.2439999999999998
+],
+"tgt": [
+-12.0,
+-8.2,
+0.6
+],
+"lens": 38
+},
+"A": {
+"mine": 1
+},
+"B": null,
+"anchors": [
+"haus"
+]
+},
+{
+"id": "s040",
+"set": "sp_oben",
+"cam": {
+"loc": [
+5285.9275,
+-13.9975,
+5.8825
+],
+"tgt": [
+5300.0,
+4.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s041",
+"set": "sp_cut",
+"cam": {
+"loc": [
+5300.0,
+-44.0,
+-5.5
+],
+"tgt": [
+5300.0,
+0.0,
+-6.5
+],
+"lens": 35
+},
+"A": {
+"fuell": 0.8
+},
+"B": null,
+"anchors": [
+"kaverne",
+"poren",
+"sp_steig_k",
+"sp_steig_p"
+]
+},
+{
+"id": "s043",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.9
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s044",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.9
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s045",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.9,
+"turm": 0
+},
+"B": {
+"fuell": 0.9,
+"turm": 1
+},
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s046",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.9,
+"turm": 1
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s047",
+"set": "sp_poren",
+"cam": {
+"loc": [
+5310.0,
+-19.0,
+-8.3
+],
+"tgt": [
+5310.0,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.9
+},
+"B": null,
+"anchors": [
+"poren",
+"poren_quad",
+"sp_steig_p"
+]
+},
+{
+"id": "s048",
+"set": "sp_poren",
+"cam": {
+"loc": [
+5310.0,
+-19.0,
+-8.3
+],
+"tgt": [
+5310.0,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.9
+},
+"B": null,
+"anchors": [
+"poren",
+"poren_quad",
+"sp_steig_p"
+]
+},
+{
+"id": "s050",
+"set": "karte_de",
+"cam": {
+"loc": [
+-0.796,
+188.802,
+14.114
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s052",
+"set": "sp_cut",
+"cam": {
+"loc": [
+5300.0,
+-44.0,
+-5.5
+],
+"tgt": [
+5300.0,
+0.0,
+-6.5
+],
+"lens": 35
+},
+"A": {
+"fuell": 0.15
+},
+"B": {
+"fuell": 1.0
+},
+"anchors": [
+"kaverne",
+"poren",
+"sp_steig_k",
+"sp_steig_p"
+]
+},
+{
+"id": "s053",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.45
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s054",
+"set": "lng_total",
+"cam": {
+"loc": [
+5309.935,
+-1079.9975,
+30.0375
+],
+"tgt": [
+5400.0,
+-980.0,
+5.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"lng_schiff",
+"lng_route"
+]
+},
+{
+"id": "s055",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s056",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s058",
+"set": "fern_station",
+"cam": {
+"loc": [
+5194.0975,
+989.935,
+3.0175
+],
+"tgt": [
+5210.0,
+1010.0,
+3.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"verdichter",
+"fern_route"
+]
+},
+{
+"id": "s059",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s061",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s062",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.3
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s064",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s065",
+"set": "karte_sued",
+"cam": {
+"loc": [
+7.808,
+172.006,
+26.09
+],
+"tgt": [
+10,
+190,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s066",
+"set": "sp_poren",
+"cam": {
+"loc": [
+5310.0,
+-19.0,
+-8.3
+],
+"tgt": [
+5310.0,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.2
+},
+"B": {
+"fuell": 0.4
+},
+"anchors": [
+"poren",
+"poren_quad",
+"sp_steig_p"
+]
+},
+{
+"id": "s067",
+"set": "doc_nah",
+"cam": {
+"loc": [
+5700.0,
+-0.42,
+1.32
+],
+"tgt": [
+5700.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"gas_doc"
+]
+},
+{
+"id": "s068",
+"set": "doc_nah",
+"cam": {
+"loc": [
+5700.0,
+-0.42,
+1.32
+],
+"tgt": [
+5700.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"gas_doc"
+]
+},
+{
+"id": "s069",
+"set": "doc_nah",
+"cam": {
+"loc": [
+5700.0,
+-0.42,
+1.32
+],
+"tgt": [
+5700.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"gas_doc"
+]
+},
+{
+"id": "s072",
+"set": "sp_poren",
+"cam": {
+"loc": [
+5310.0,
+-19.0,
+-8.3
+],
+"tgt": [
+5310.0,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.5
+},
+"B": null,
+"anchors": [
+"poren",
+"poren_quad",
+"sp_steig_p"
+]
+},
+{
+"id": "s073",
+"set": "zaehler_nah",
+"cam": {
+"loc": [
+5099.5,
+-1.5,
+0.45
+],
+"tgt": [
+5099.0,
+0.1,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"zaehler"
+]
+},
+{
+"id": "s075",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s078",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s079",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s080",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s081",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s084",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s085",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s086",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s087",
+"set": "doc_nah",
+"cam": {
+"loc": [
+5700.0,
+-0.42,
+1.32
+],
+"tgt": [
+5700.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"gas_doc"
+]
+},
+{
+"id": "s088",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s090",
+"set": "therme_nah",
+"cam": {
+"loc": [
+5100.35,
+-0.7,
+1.05
+],
+"tgt": [
+5100.8,
+1.4,
+0.85
+],
+"lens": 30
+},
+"A": {
+"flamme": 0
+},
+"B": {
+"flamme": 1
+},
+"anchors": [
+"therme"
+]
+},
+{
+"id": "s092",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s093",
+"set": "fern_total",
+"cam": {
+"loc": [
+5168.0825,
+970.0425,
+4.025
+],
+"tgt": [
+5200.0,
+1000.0,
+1.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fern_route",
+"verdichter"
+]
+},
+{
+"id": "s094",
+"set": "lng_total",
+"cam": {
+"loc": [
+5310.0925,
+-1079.94,
+29.995
+],
+"tgt": [
+5400.0,
+-980.0,
+5.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"lng_schiff",
+"lng_route"
+]
+},
+{
+"id": "s095",
+"set": "karte_nord",
+"cam": {
+"loc": [
+-0.742,
+192.03,
+21.904
+],
+"tgt": [
+-1,
+206,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s096",
+"set": "sp_cut",
+"cam": {
+"loc": [
+5300.0,
+-44.0,
+-5.5
+],
+"tgt": [
+5300.0,
+0.0,
+-6.5
+],
+"lens": 35
+},
+"A": {
+"fuell": 0.5
+},
+"B": null,
+"anchors": [
+"kaverne",
+"poren",
+"sp_steig_k",
+"sp_steig_p"
+]
+},
+{
+"id": "s097",
+"set": "sp_cut",
+"cam": {
+"loc": [
+5300.0,
+-44.0,
+-5.5
+],
+"tgt": [
+5300.0,
+0.0,
+-6.5
+],
+"lens": 35
+},
+"A": {
+"fuell": 0.5
+},
+"B": null,
+"anchors": [
+"kaverne",
+"poren",
+"sp_steig_k",
+"sp_steig_p"
+]
+},
+{
+"id": "s098",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.45
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s100",
+"set": "sp_cut",
+"cam": {
+"loc": [
+5300.0,
+-44.0,
+-5.5
+],
+"tgt": [
+5300.0,
+0.0,
+-6.5
+],
+"lens": 35
+},
+"A": {
+"fuell": 0.35
+},
+"B": null,
+"anchors": [
+"kaverne",
+"poren",
+"sp_steig_k",
+"sp_steig_p"
+]
+},
+{
+"id": "s101",
+"set": "sp_poren",
+"cam": {
+"loc": [
+5310.0,
+-19.0,
+-8.3
+],
+"tgt": [
+5310.0,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.6
+},
+"B": {
+"fuell": 0.3
+},
+"anchors": [
+"poren",
+"poren_quad",
+"sp_steig_p"
+]
+},
+{
+"id": "s102",
+"set": "doc_nah",
+"cam": {
+"loc": [
+5700.0,
+-0.42,
+1.32
+],
+"tgt": [
+5700.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"gas_doc"
+]
+},
+{
+"id": "s104",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s105",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s106",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s107",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.15
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s108",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.15
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s111",
+"set": "haus_nacht",
+"cam": {
+"loc": [
+-13.443999999999999,
+-11.062,
+1.252
+],
+"tgt": [
+-12.0,
+-8.6,
+0.8
+],
+"lens": 40
+},
+"A": {
+"mine": 1,
+"lights": 0.6
+},
+"B": null,
+"anchors": [
+"haus"
+]
+},
+{
+"id": "s113",
+"set": "karte_sued",
+"cam": {
+"loc": [
+7.742,
+171.736,
+25.814
+],
+"tgt": [
+10,
+190,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s114",
+"set": "karte_sued",
+"cam": {
+"loc": [
+7.742,
+171.736,
+25.814
+],
+"tgt": [
+10,
+190,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s115",
+"set": "schule_total",
+"cam": {
+"loc": [
+5793.9275,
+-15.9675,
+2.9625
+],
+"tgt": [
+5800.0,
+4.0,
+3.0
+],
+"lens": 30
+},
+"A": {
+"schule": 0
+},
+"B": null,
+"anchors": [
+"schule"
+]
+},
+{
+"id": "s118",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s119",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s120",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s121",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s123",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s124",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s125",
+"set": "karte_de",
+"cam": {
+"loc": [
+-0.736,
+188.922,
+14.048
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s126",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s128",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s129",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.982,
+-30.018,
+15.862
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": {
+"lights": 0.25
+},
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s130",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.982,
+-30.018,
+15.862
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.25
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s131",
+"set": "sh_strasse",
+"cam": {
+"loc": [
+5013.07,
+-1.6975,
+0.6849999999999999
+],
+"tgt": [
+4990.0,
+-0.6,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer"
+]
+},
+{
+"id": "s132",
+"set": "sh_tuer_nah",
+"cam": {
+"loc": [
+4998.75,
+0.1,
+1.55
+],
+"tgt": [
+4999.5,
+1.95,
+1.3
+],
+"lens": 34
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer"
+]
+},
+{
+"id": "s133",
+"set": "therme_nah",
+"cam": {
+"loc": [
+5100.35,
+-0.7,
+1.05
+],
+"tgt": [
+5100.8,
+1.4,
+0.85
+],
+"lens": 30
+},
+"A": {
+"flamme": 0
+},
+"B": {
+"flamme": 1
+},
+"anchors": [
+"therme"
+]
+},
+{
+"id": "s134",
+"set": "sh_van",
+"cam": {
+"loc": [
+4997.537499999999,
+-3.885,
+1.5225
+],
+"tgt": [
+4992.65,
+-1.2,
+1.2
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_van"
+]
+},
+{
+"id": "s135",
+"set": "sh_van",
+"cam": {
+"loc": [
+4997.537499999999,
+-3.885,
+1.5225
+],
+"tgt": [
+4992.65,
+-1.2,
+1.2
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_van"
+]
+},
+{
+"id": "s136",
+"set": "sh_total",
+"cam": {
+"loc": [
+4987.9975,
+-11.9,
+15.06
+],
+"tgt": [
+4998.5,
+0.0,
+0.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"sh_tuer",
+"sh_grube",
+"sh_van"
+]
+},
+{
+"id": "s138",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 0
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s139",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 0
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s140",
+"set": "haus_cut",
+"cam": {
+"loc": [
+5100.0,
+-9.5,
+1.2
+],
+"tgt": [
+5100.0,
+0.0,
+0.9
+],
+"lens": 30
+},
+"A": {
+"haus_cut": 1,
+"flamme": 1
+},
+"B": null,
+"anchors": [
+"dh_rohr",
+"zaehler",
+"therme"
+]
+},
+{
+"id": "s141",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 1
+},
+"B": {
+"puls": 0
+},
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s142",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 0
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s146",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s147",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s148",
+"set": "chemie_total",
+"cam": {
+"loc": [
+5550.105,
+1940.0125,
+14.975
+],
+"tgt": [
+5600.0,
+2005.0,
+10.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"chemie"
+]
+},
+{
+"id": "s149",
+"set": "karte_de",
+"cam": {
+"loc": [
+-1.138,
+188.892,
+14.198
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s151",
+"set": "chemie_total",
+"cam": {
+"loc": [
+5549.89,
+1940.0775,
+15.075
+],
+"tgt": [
+5600.0,
+2005.0,
+10.0
+],
+"lens": 30
+},
+"A": {
+"werk": 1
+},
+"B": {
+"werk": 0.05
+},
+"anchors": [
+"chemie"
+]
+},
+{
+"id": "s153",
+"set": "glas_wanne",
+"cam": {
+"loc": [
+5504.8825,
+-4.0625,
+2.9124999999999996
+],
+"tgt": [
+5499.0,
+1.5,
+1.8
+],
+"lens": 28
+},
+"A": {
+"glut": 1
+},
+"B": null,
+"anchors": [
+"glas"
+]
+},
+{
+"id": "s154",
+"set": "glas_total",
+"cam": {
+"loc": [
+5509.9925,
+-8.9625,
+4.055
+],
+"tgt": [
+5500.0,
+2.0,
+2.0
+],
+"lens": 26
+},
+"A": {
+"glut": 1
+},
+"B": {
+"glut": 0.05
+},
+"anchors": [
+"glas"
+]
+},
+{
+"id": "s156",
+"set": "haus_nacht",
+"cam": {
+"loc": [
+-13.696,
+-11.116,
+1.096
+],
+"tgt": [
+-12.0,
+-8.6,
+0.8
+],
+"lens": 40
+},
+"A": {
+"mine": 1,
+"lights": 0.6
+},
+"B": null,
+"anchors": [
+"haus"
+]
+},
+{
+"id": "s157",
+"set": "haus_cut",
+"cam": {
+"loc": [
+5100.0,
+-9.5,
+1.2
+],
+"tgt": [
+5100.0,
+0.0,
+0.9
+],
+"lens": 30
+},
+"A": {
+"haus_cut": 1,
+"flamme": 1
+},
+"B": null,
+"anchors": [
+"dh_rohr",
+"zaehler",
+"therme"
+]
+},
+{
+"id": "s159",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 1
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s160",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 1
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s161",
+"set": "sp_oben",
+"cam": {
+"loc": [
+5285.8875,
+-13.9525,
+5.915
+],
+"tgt": [
+5300.0,
+4.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s162",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s163",
+"set": "haus_aussen",
+"cam": {
+"loc": [
+5092.885,
+-11.5775,
+3.0025
+],
+"tgt": [
+5100.0,
+-1.0,
+1.6
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_druck"
+]
+},
+{
+"id": "s164",
+"set": "haus_aussen",
+"cam": {
+"loc": [
+5092.885,
+-11.5775,
+3.0025
+],
+"tgt": [
+5100.0,
+-1.0,
+1.6
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_druck"
+]
+},
+{
+"id": "s165",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.4
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s166",
+"set": "doc_nah",
+"cam": {
+"loc": [
+5700.0,
+-0.42,
+1.32
+],
+"tgt": [
+5700.0,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"gas_doc"
+]
+},
+{
+"id": "s169",
+"set": "haus_aussen_t",
+"cam": {
+"loc": [
+-15.108,
+-13.302,
+2.4299999999999997
+],
+"tgt": [
+-12.0,
+-8.2,
+0.6
+],
+"lens": 38
+},
+"A": {
+"mine": 1
+},
+"B": null,
+"anchors": [
+"haus"
+]
+},
+{
+"id": "s170",
+"set": "sp_cut",
+"cam": {
+"loc": [
+5300.0,
+-44.0,
+-5.5
+],
+"tgt": [
+5300.0,
+0.0,
+-6.5
+],
+"lens": 35
+},
+"A": {
+"fuell": 0.15
+},
+"B": null,
+"anchors": [
+"kaverne",
+"poren",
+"sp_steig_k",
+"sp_steig_p"
+]
+},
+{
+"id": "s171",
+"set": "sp_oben",
+"cam": {
+"loc": [
+5286.0475,
+-13.99,
+6.085
+],
+"tgt": [
+5300.0,
+4.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s172",
+"set": "sp_oben",
+"cam": {
+"loc": [
+5286.0475,
+-13.99,
+6.085
+],
+"tgt": [
+5300.0,
+4.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+},
+{
+"id": "s174",
+"set": "chemie_total",
+"cam": {
+"loc": [
+5549.975,
+1940.0375,
+14.9475
+],
+"tgt": [
+5600.0,
+2005.0,
+10.0
+],
+"lens": 30
+},
+"A": {
+"werk": 1
+},
+"B": {
+"werk": 0.35
+},
+"anchors": [
+"chemie"
+]
+},
+{
+"id": "s175",
+"set": "chemie_total",
+"cam": {
+"loc": [
+5549.975,
+1940.0375,
+14.9475
+],
+"tgt": [
+5600.0,
+2005.0,
+10.0
+],
+"lens": 30
+},
+"A": {
+"werk": 0.35
+},
+"B": null,
+"anchors": [
+"chemie"
+]
+},
+{
+"id": "s176",
+"set": "karte_nord",
+"cam": {
+"loc": [
+-0.802,
+192.138,
+21.802
+],
+"tgt": [
+-1,
+206,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_norwegen",
+"pin_nordsee",
+"pin_emden",
+"pin_rehden",
+"pin_wilhelmshaven",
+"pin_brunsbuettel",
+"pin_mukran",
+"pin_bonn",
+"pin_ludwigshafen",
+"pin_sheffield",
+"pin_sofia",
+"pin_breitbrunn",
+"pin_berlin",
+"pin_niederlande",
+"pin_belgien",
+"rt_norwegen",
+"rt_nl",
+"rt_be",
+"rt_lng",
+"rt_ukraine"
+]
+},
+{
+"id": "s178",
+"set": "sp_kaverne",
+"cam": {
+"loc": [
+5291.2,
+-17.0,
+-8.3
+],
+"tgt": [
+5291.2,
+0.0,
+-8.6
+],
+"lens": 40
+},
+"A": {
+"fuell": 0.2
+},
+"B": null,
+"anchors": [
+"kaverne",
+"kav_quad",
+"turm",
+"sp_steig_k"
+]
+},
+{
+"id": "s180",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.0,
+-30.06,
+15.79
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s181",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.0,
+-30.06,
+15.79
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s182",
+"set": "sh_tuer",
+"cam": {
+"loc": [
+4997.8525,
+-1.3099999999999998,
+1.7125
+],
+"tgt": [
+4999.45,
+1.9,
+1.25
+],
+"lens": 32
+},
+"A": {
+"beacon": 0
+},
+"B": null,
+"anchors": [
+"sh_tuer"
+]
+},
+{
+"id": "s183",
+"set": "qs_total",
+"cam": {
+"loc": [
+5050.0,
+-13.0,
+0.4
+],
+"tgt": [
+5050.0,
+0.6,
+-0.5
+],
+"lens": 40
+},
+"A": {
+"puls": 1
+},
+"B": null,
+"anchors": [
+"qs_gasrohr",
+"qs_rohr_quad",
+"qs_riss"
+]
+},
+{
+"id": "s184",
+"set": "haus_aussen",
+"cam": {
+"loc": [
+5092.95,
+-11.45,
+2.9775
+],
+"tgt": [
+5100.0,
+-1.0,
+1.6
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"haus_druck"
+]
+},
+{
+"id": "s185",
+"set": "sp_oben",
+"cam": {
+"loc": [
+5286.015,
+-13.93,
+5.885
+],
+"tgt": [
+5300.0,
+4.0,
+0.0
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": []
+}
+]

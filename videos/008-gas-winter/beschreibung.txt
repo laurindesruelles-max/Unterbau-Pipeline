@@ -1,0 +1,54 @@
+Sheffield, Dezember 2022: Wasser läuft in die Gasleitungen, über 3.000 Häuser haben kein Gas mehr, Techniker müssen in jedes einzelne Haus. Und Deutschland startet in diesen Winter mit so leeren Gasspeichern wie seit Jahren nicht. Was passiert, wenn im Februar wirklich das Gas knapp wird? Wir zeigen, wie das Gas in deine Heizung kommt, warum die Speicher so leer sind und wer zuerst abgeschaltet wird.
+
+Kapitel
+0:00 Sheffield, Dezember 2022
+0:46 Der unsichtbare Druck
+2:59 Die Wette auf den Winter
+4:48 Ein Februar (Gedankenexperiment)
+7:20 Wer zuerst friert
+9:01 Was jetzt?
+
+Die Szene in Sheffield ist nachgestellt, der kalte Februar ist ein Gedankenexperiment nach den Szenarien des Speicherverbands INES. Stand der Zahlen: Anfang Dezember 2026. Bilder und Animationen sind selbst gebaut (3D-Modellwelt, eigene Grafiken); die Thumbnail-Motive sind mit KI erstellt, die Stimme ist KI-generiert. Echte Videoclips: Pixabay (Pixabay Content License). Geräusch „Fast Running Water“ von Percy Duke (CC BY): https://freesound.org/people/Percy%20Duke/sounds/23443
+
+Quellen
+Sheffield 2022
+- Cadent: https://cadentgas.com/news/december-2022
+- Yorkshire Post: https://www.yorkshirepost.co.uk/news/stannington-gas-restored-to-every-home-after-leak-leaves-thousands-cut-off-3957250
+
+Der unsichtbare Druck
+- BNetzA, Gasversorgung 2025: https://www.bundesnetzagentur.de/DE/Gasversorgung/a_2025/start.html
+- BDEW, Gasspeicher: https://www.bdew.de/energie/gas-wasserstoff-biogas/gasversorgung-gasspeicher-fuellstand/
+- BDEW, Beheizungsstruktur: https://www.bdew.de/media/documents/Wohnungsbestand_Beheizungsstruktur_2025_online_o_dw_jaehrlich_CMi_19062026.pdf
+- BMWE, Erdgasversorgung: https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/gas-erdgasversorgung-in-deutschland.html
+- FNB Gas, Versorgungssicherheit 2026: https://fnb-gas.de/news/erdgasspeicher-bleiben-unverzichtbar-fnb-gas-veroeffentlicht-versorgungssicherheitsbericht-2026/
+- DVGW, Odorierung: https://www.dvgw.de/medien/dvgw/gas/gase/dvgw-stellungnahme-zdf-gasodorsfree.pdf
+- BVEG, Kavernenspeicher: https://www.bveg.de/die-branche/speicher-in-deutschland/kavernenspeicher/
+- SEFE Storage, Rehden: https://sefe-storage.de/en/storage-locations/rehden-storage-facility
+
+Die Wette auf den Winter
+- BNetzA, Lagebericht: https://www.bundesnetzagentur.de/DE/Gasversorgung/aktuelle_gasversorgung/start.html
+- GasSpFüllstV: https://www.gesetze-im-internet.de/gasspf_llstv_2025/BJNR0820A0025.html
+- INES, Gas-Szenarien 10.11.2026: https://energien-speichern.de/ines-gas-szenarien-niedrige-speicherfuellstaende-gefaehrden-versorgungssicherheit-bei-extremer-kaelte/
+- Bundestag, hib 703/2026: https://www.bundestag.de/1211456
+- ZDFheute, 8.9.2026: https://www.zdfheute.de/wirtschaft/gasspeicher-fuellstand-winter-2026-100.html
+- ZfK, Anweisung an SEFE: https://www.zfk.de/politik/deutschland/reiche-sefe-gasspeicher-befuellung-anweisung
+- Bundesregierung, Gasspeicherumlage: https://www.bundesregierung.de/breg-de/aktuelles/abschaffung-gasspeicherumlage-2375074
+- Gesetzentwurf Gasreserve (BR-Drs. 652/26): https://dserver.bundestag.de/brd/2026/0652-26.pdf
+
+Ein Februar
+- FNB Gas / INES, Impulspapier: https://energien-speichern.de/wp-content/uploads/2026/10/FNB-INES-Impuls_Versorgungssicherheit-mit-Speichern-im-aktuellen-und-zukuenftigen-Erdgassystem.pdf
+- RFE/RL, 7.1.2009: https://www.rferl.org/a/Russian_Gas_Flow_Through_Ukraine_To_Europe_Halted/1367259.html
+- BNetzA, Notfallplan Gas: https://www.bundesnetzagentur.de/DE/Allgemeines/DieBundesnetzagentur/Insight/Texte/BNetzA/Blog10_BNetzA_Notfallplan_Gas.html
+- BNetzA, Rolle im Krisenfall: https://bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/Gasversorgung/RolleBNetzA.pdf
+
+Wer zuerst friert
+- haustec, Gasmangellage: https://www.haustec.de/management/markt/gasmangellage-auswirkungen-fuer-betriebe-und-buerger
+- BDEW, Gasnetze: https://www.bdew.de/energie/netze/gasnetze/
+- BDEW, geschützte Kunden: https://www.bdew.de/energie/gasversorgung-auch-im-krisenfall/
+- ICIS, BASF 2022: https://www.icis.com/explore/resources/news/2022/07/27/10788967/basf-expects-to-continue-ludwigshafen-production-in-gas-emergency/
+- DHZ, Glasindustrie: https://www.deutsche-handwerks-zeitung.de/?p=253819
+
+Was jetzt?
+- ZfK, INES-Reserve: https://www.zfk.de/unternehmen/beschaffung/ines-sieht-steigendes-risiko-fuer-die-winterversorgung
+
+Keine Verbindung zu den genannten Unternehmen und Behörden. Fehler korrigieren wir hier mit Zeitstempel.
