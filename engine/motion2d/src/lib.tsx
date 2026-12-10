@@ -59,6 +59,8 @@ export const ICONS: Record<string, (st: any, c: string) => React.ReactNode> = {
   eye: (st) => <><path d="M8 50 C28 18 72 18 92 50 C72 82 28 82 8 50 Z" {...st} /><circle cx={50} cy={50} r={12} fill={st.stroke} /></>,
   gavel: (st) => <path d="M30 20 L58 48 M44 6 L72 34 M37 13 L65 41 M51 41 L84 74 M14 92 H58" {...st} />,
   gear: (st) => <><circle cx={50} cy={50} r={14} {...st} /><path d="M50 10 V22 M50 78 V90 M10 50 H22 M78 50 H90 M22 22 L30 30 M70 70 L78 78 M78 22 L70 30 M22 78 L30 70" {...st} /><circle cx={50} cy={50} r={28} {...st} /></>,
+  tree: (st) => <path d="M50 6 L76 40 H62 L82 66 H58 V92 H42 V66 H18 L38 40 H24 Z" {...st} />,
+  cone: (st) => <><path d="M50 8 C70 22 72 60 50 92 C28 60 30 22 50 8 Z" {...st} /><path d="M36 34 L64 34 M32 50 L68 50 M34 66 L66 66 M40 80 L60 80" {...st} /></>,
   truck: (st) => <><path d="M8 30 H60 V72 H8 Z M60 44 H80 L92 58 V72 H60" {...st} /><circle cx={26} cy={76} r={8} {...st} /><circle cx={76} cy={76} r={8} {...st} /></>,
   crane: (st) => <path d="M30 92 V14 H88 M30 14 L14 30 H30 M30 30 L60 14 M76 14 V44 M70 44 H82 V54 H70 Z M20 92 H44" {...st} />,
   brain: (st) => <path d="M50 18 C36 6 14 16 18 34 C6 42 10 62 22 64 C22 80 40 88 50 76 C60 88 78 80 78 64 C90 62 94 42 82 34 C86 16 64 6 50 18 Z M50 18 V76" {...st} />,

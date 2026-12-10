@@ -1,0 +1,267 @@
+# Bild-Prüfung /home/claude/unterbau-work/v8/FINAL.mp4
+236 Schnitte erkannt, Schärfe-Median 9
+
+- FEHLER  170.6s Sprung-Schnitt laut Plan: pl_arbeiter zweimal hintereinander mit anderer Kamera
+- FEHLER    9.8s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.97) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER   11.6s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.93) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  221.0s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.92) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  221.2s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.91) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  221.4s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.95) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  224.4s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.96) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  229.4s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.92) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  232.2s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.95) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  345.2s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.85) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  347.4s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.90) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  362.8s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 0.99, Struktur 0.99) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  380.0s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.90) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  382.8s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 0.99, Struktur 0.84) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  383.0s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.74) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  439.6s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 0.99, Struktur 0.97) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  439.8s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 0.99, Struktur 0.83) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  442.6s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.98) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  447.2s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.96) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  450.8s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.92) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  487.8s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 0.90, Struktur 0.69) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  544.2s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.98) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- FEHLER  545.6s Sprung-Schnitt: Bild davor und danach sehr ähnlich (Histogramm 1.00, Struktur 0.96) – gleiche Szene? Durchgehende Fahrt oder Überblendung statt Schnitt
+- Warnung      4s sehr dunkel (Helligkeit 11)
+- Warnung      5s sehr dunkel (Helligkeit 10)
+- Warnung     18s sehr dunkel (Helligkeit 16)
+- Warnung     19s sehr dunkel (Helligkeit 17)
+- Warnung     20s sehr dunkel (Helligkeit 15)
+- Warnung     21s sehr dunkel (Helligkeit 17)
+- Warnung     22s sehr dunkel (Helligkeit 17)
+- Warnung     23s sehr dunkel (Helligkeit 17)
+- Warnung     24s sehr dunkel (Helligkeit 17)
+- Warnung     25s sehr dunkel (Helligkeit 17)
+- Warnung     26s sehr dunkel (Helligkeit 13)
+- Warnung     27s sehr dunkel (Helligkeit 13)
+- Warnung     41s sehr dunkel (Helligkeit 16)
+- Warnung     42s sehr dunkel (Helligkeit 16)
+- Warnung     48s sehr dunkel (Helligkeit 10)
+- Warnung     48s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     49s sehr dunkel (Helligkeit 10)
+- Warnung     49s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     50s sehr dunkel (Helligkeit 10)
+- Warnung     50s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     51s sehr dunkel (Helligkeit 11)
+- Warnung     51s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     52s sehr dunkel (Helligkeit 10)
+- Warnung     52s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     53s sehr dunkel (Helligkeit 10)
+- Warnung     53s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     54s sehr dunkel (Helligkeit 10)
+- Warnung     54s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     55s sehr dunkel (Helligkeit 11)
+- Warnung     55s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     56s sehr dunkel (Helligkeit 13)
+- Warnung     56s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     63s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung     66s sehr dunkel (Helligkeit 17)
+- Warnung     76s sehr dunkel (Helligkeit 14)
+- Warnung     77s sehr dunkel (Helligkeit 16)
+- Warnung     78s sehr dunkel (Helligkeit 16)
+- Warnung     85s sehr dunkel (Helligkeit 13)
+- Warnung     86s sehr dunkel (Helligkeit 15)
+- Warnung     87s sehr dunkel (Helligkeit 15)
+- Warnung     88s sehr dunkel (Helligkeit 15)
+- Warnung     91s sehr dunkel (Helligkeit 13)
+- Warnung     91s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     92s sehr dunkel (Helligkeit 14)
+- Warnung     92s über die Hälfte des Bildes fast schwarz/leer
+- Warnung     98s sehr dunkel (Helligkeit 10)
+- Warnung     99s sehr dunkel (Helligkeit 11)
+- Warnung    100s sehr dunkel (Helligkeit 11)
+- Warnung    101s sehr dunkel (Helligkeit 11)
+- Warnung    102s sehr dunkel (Helligkeit 14)
+- Warnung    105s sehr dunkel (Helligkeit 17)
+- Warnung    106s sehr dunkel (Helligkeit 18)
+- Warnung    107s sehr dunkel (Helligkeit 18)
+- Warnung    108s sehr dunkel (Helligkeit 18)
+- Warnung    109s sehr dunkel (Helligkeit 18)
+- Warnung    126s sehr dunkel (Helligkeit 16)
+- Warnung    127s sehr dunkel (Helligkeit 18)
+- Warnung    128s sehr dunkel (Helligkeit 18)
+- Warnung    129s sehr dunkel (Helligkeit 18)
+- Warnung    130s sehr dunkel (Helligkeit 18)
+- Warnung    134s sehr dunkel (Helligkeit 14)
+- Warnung    135s sehr dunkel (Helligkeit 15)
+- Warnung    145s sehr dunkel (Helligkeit 13)
+- Warnung    146s sehr dunkel (Helligkeit 15)
+- Warnung    147s sehr dunkel (Helligkeit 15)
+- Warnung    148s sehr dunkel (Helligkeit 13)
+- Warnung    149s sehr dunkel (Helligkeit 13)
+- Warnung    150s sehr dunkel (Helligkeit 13)
+- Warnung    153s sehr dunkel (Helligkeit 16)
+- Warnung    154s sehr dunkel (Helligkeit 16)
+- Warnung    155s sehr dunkel (Helligkeit 16)
+- Warnung    156s sehr dunkel (Helligkeit 16)
+- Warnung    160s sehr dunkel (Helligkeit 17)
+- Warnung    160s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    161s sehr dunkel (Helligkeit 18)
+- Warnung    161s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    162s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    163s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    166s sehr dunkel (Helligkeit 15)
+- Warnung    167s sehr dunkel (Helligkeit 17)
+- Warnung    168s sehr dunkel (Helligkeit 17)
+- Warnung    169s sehr dunkel (Helligkeit 17)
+- Warnung    170s sehr dunkel (Helligkeit 17)
+- Warnung    175s sehr dunkel (Helligkeit 16)
+- Warnung    176s sehr dunkel (Helligkeit 18)
+- Warnung    177s sehr dunkel (Helligkeit 18)
+- Warnung    178s sehr dunkel (Helligkeit 18)
+- Warnung    179s sehr dunkel (Helligkeit 18)
+- Warnung    180s sehr dunkel (Helligkeit 18)
+- Warnung    181s sehr dunkel (Helligkeit 18)
+- Warnung    202s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    208s sehr dunkel (Helligkeit 16)
+- Warnung    209s sehr dunkel (Helligkeit 18)
+- Warnung    210s sehr dunkel (Helligkeit 18)
+- Warnung    211s sehr dunkel (Helligkeit 18)
+- Warnung    212s sehr dunkel (Helligkeit 18)
+- Warnung    213s sehr dunkel (Helligkeit 18)
+- Warnung    217s sehr dunkel (Helligkeit 17)
+- Warnung    250s sehr dunkel (Helligkeit 17)
+- Warnung    252s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    262s sehr dunkel (Helligkeit 16)
+- Warnung    263s sehr dunkel (Helligkeit 16)
+- Warnung    264s sehr dunkel (Helligkeit 16)
+- Warnung    265s sehr dunkel (Helligkeit 15)
+- Warnung    266s sehr dunkel (Helligkeit 17)
+- Warnung    267s sehr dunkel (Helligkeit 17)
+- Warnung    268s sehr dunkel (Helligkeit 17)
+- Warnung    269s sehr dunkel (Helligkeit 17)
+- Warnung    270s sehr dunkel (Helligkeit 17)
+- Warnung    271s sehr dunkel (Helligkeit 17)
+- Warnung    276s sehr dunkel (Helligkeit 17)
+- Warnung    279s sehr dunkel (Helligkeit 17)
+- Warnung    280s sehr dunkel (Helligkeit 17)
+- Warnung    281s sehr dunkel (Helligkeit 17)
+- Warnung    289s sehr dunkel (Helligkeit 3)
+- Warnung    289s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    290s sehr dunkel (Helligkeit 5)
+- Warnung    290s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    291s sehr dunkel (Helligkeit 9)
+- Warnung    291s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    297s sehr dunkel (Helligkeit 16)
+- Warnung    297s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    298s sehr dunkel (Helligkeit 16)
+- Warnung    298s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    299s sehr dunkel (Helligkeit 16)
+- Warnung    299s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    300s sehr dunkel (Helligkeit 18)
+- Warnung    313s sehr dunkel (Helligkeit 17)
+- Warnung    314s sehr dunkel (Helligkeit 18)
+- Warnung    315s sehr dunkel (Helligkeit 18)
+- Warnung    316s sehr dunkel (Helligkeit 18)
+- Warnung    317s sehr dunkel (Helligkeit 18)
+- Warnung    328s sehr dunkel (Helligkeit 17)
+- Warnung    330s sehr dunkel (Helligkeit 18)
+- Warnung    332s sehr dunkel (Helligkeit 18)
+- Warnung    338s sehr dunkel (Helligkeit 15)
+- Warnung    339s sehr dunkel (Helligkeit 17)
+- Warnung    340s sehr dunkel (Helligkeit 17)
+- Warnung    341s sehr dunkel (Helligkeit 17)
+- Warnung    342s sehr dunkel (Helligkeit 17)
+- Warnung    343s sehr dunkel (Helligkeit 17)
+- Warnung    344s sehr dunkel (Helligkeit 17)
+- Warnung    358s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    359s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    360s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    361s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    365s sehr dunkel (Helligkeit 16)
+- Warnung    366s sehr dunkel (Helligkeit 18)
+- Warnung    367s sehr dunkel (Helligkeit 18)
+- Warnung    385s sehr dunkel (Helligkeit 16)
+- Warnung    392s sehr dunkel (Helligkeit 17)
+- Warnung    404s sehr dunkel (Helligkeit 15)
+- Warnung    405s sehr dunkel (Helligkeit 15)
+- Warnung    406s sehr dunkel (Helligkeit 15)
+- Warnung    407s sehr dunkel (Helligkeit 15)
+- Warnung    408s sehr dunkel (Helligkeit 16)
+- Warnung    409s sehr dunkel (Helligkeit 16)
+- Warnung    410s sehr dunkel (Helligkeit 11)
+- Warnung    410s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    411s sehr dunkel (Helligkeit 11)
+- Warnung    411s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    412s sehr dunkel (Helligkeit 11)
+- Warnung    412s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    413s sehr dunkel (Helligkeit 11)
+- Warnung    413s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    414s sehr dunkel (Helligkeit 12)
+- Warnung    414s über die Hälfte des Bildes fast schwarz/leer
+- Warnung    415s sehr dunkel (Helligkeit 16)
+- Warnung    416s sehr dunkel (Helligkeit 15)
+- Warnung    417s sehr dunkel (Helligkeit 17)
+- Warnung    418s sehr dunkel (Helligkeit 17)
+- Warnung    419s sehr dunkel (Helligkeit 17)
+- Warnung    420s sehr dunkel (Helligkeit 15)
+- Warnung    422s sehr dunkel (Helligkeit 15)
+- Warnung    423s sehr dunkel (Helligkeit 17)
+- Warnung    424s sehr dunkel (Helligkeit 17)
+- Warnung    425s sehr dunkel (Helligkeit 17)
+- Warnung    426s sehr dunkel (Helligkeit 17)
+- Warnung    427s sehr dunkel (Helligkeit 17)
+- Warnung    443s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    444s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    445s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    446s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    453s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    502s sehr dunkel (Helligkeit 14)
+- Warnung    503s sehr dunkel (Helligkeit 17)
+- Warnung    504s sehr dunkel (Helligkeit 17)
+- Warnung    505s sehr dunkel (Helligkeit 17)
+- Warnung    506s sehr dunkel (Helligkeit 17)
+- Warnung    527s sehr dunkel (Helligkeit 16)
+- Warnung    533s sehr dunkel (Helligkeit 18)
+- Warnung    534s sehr dunkel (Helligkeit 18)
+- Warnung    535s sehr dunkel (Helligkeit 18)
+- Warnung    536s sehr dunkel (Helligkeit 14)
+- Warnung    537s sehr dunkel (Helligkeit 14)
+- Warnung    538s sehr dunkel (Helligkeit 14)
+- Warnung    539s sehr dunkel (Helligkeit 15)
+- Warnung    540s sehr dunkel (Helligkeit 15)
+- Warnung    541s sehr dunkel (Helligkeit 15)
+- Warnung    542s sehr dunkel (Helligkeit 15)
+- Warnung    543s sehr dunkel (Helligkeit 15)
+- Warnung    546s sehr dunkel (Helligkeit 17)
+- Warnung    547s sehr dunkel (Helligkeit 18)
+- Warnung    548s sehr dunkel (Helligkeit 17)
+- Warnung    549s sehr dunkel (Helligkeit 18)
+- Warnung    550s sehr dunkel (Helligkeit 18)
+- Warnung    551s sehr dunkel (Helligkeit 18)
+- Warnung    552s sehr dunkel (Helligkeit 18)
+- Warnung    556s sehr dunkel (Helligkeit 16)
+- Warnung    557s sehr dunkel (Helligkeit 16)
+- Warnung    558s sehr dunkel (Helligkeit 17)
+- Warnung    559s sehr dunkel (Helligkeit 17)
+- Warnung    560s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 2 vs. Median 9)
+- Warnung    582s sehr dunkel (Helligkeit 16)
+- Warnung    583s sehr dunkel (Helligkeit 16)
+- Warnung    584s sehr dunkel (Helligkeit 17)
+- Warnung    585s sehr dunkel (Helligkeit 17)
+- Warnung    593s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    594s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    595s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    601s sehr dunkel (Helligkeit 17)
+- Warnung    602s sehr dunkel (Helligkeit 17)
+- Warnung    603s sehr dunkel (Helligkeit 15)
+- Warnung    604s sehr dunkel (Helligkeit 16)
+- Warnung    605s sehr dunkel (Helligkeit 16)
+- Warnung    615s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    616s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 4 vs. Median 9)
+- Warnung    632s sehr dunkel (Helligkeit 15)
+- Warnung    633s sehr dunkel (Helligkeit 17)
+- Warnung    634s sehr dunkel (Helligkeit 16)
+- Warnung    638s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 2 vs. Median 9)
+- Warnung    639s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 2 vs. Median 9)
+- Warnung    640s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    641s evtl. unscharf – im Kontaktabzug prüfen (Schärfe 3 vs. Median 9)
+- Warnung    642s sehr dunkel (Helligkeit 15)
+- Warnung    643s sehr dunkel (Helligkeit 15)
+- Warnung    644s sehr dunkel (Helligkeit 15)
+- Warnung    645s sehr dunkel (Helligkeit 15)
+- Warnung    646s sehr dunkel (Helligkeit 16)
+- Warnung    647s sehr dunkel (Helligkeit 16)
+23 Fehler ❌

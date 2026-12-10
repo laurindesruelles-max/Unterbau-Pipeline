@@ -1,0 +1,5484 @@
+[
+{
+"id": "s000",
+"tilt": false,
+"dur": 4.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "über 30 m hoch – für deinen Weihnachtsbaum",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 0,
+"keys": [
+0
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s001",
+"tilt": false,
+"dur": 1.28,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "ohne Gurt",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 1,
+"keys": [
+1
+],
+"set": "ge_runter",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s002",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Georgien · September 2019",
+"t0": 0.15,
+"anchor": "pin_tlugi"
+}
+],
+"anim": "Modell-Karte",
+"i": 2,
+"keys": [
+2
+],
+"set": "karte_ge",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s003",
+"video": "/home/claude/unterbau-work/vid/px144223.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.2,
+"fx": [
+{
+"type": "label",
+"text": "In den Zapfen: Samen für Weihnachtsbäume",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 3,
+"keys": [
+3
+],
+"set": "cl:px144223.mp4"
+},
+{
+"id": "s004",
+"video": "/home/claude/unterbau-work/motion/e7f2dd5c9ea6.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 4,
+"keys": [
+4
+],
+"set": "mo:e7f2dd5c9ea6.mp4"
+},
+{
+"id": "s005",
+"tilt": false,
+"dur": 2.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Was bekommt dieser Mann?",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 5,
+"keys": [
+5
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s006",
+"tilt": false,
+"dur": 2.228,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "bezahlt pro Kilo Zapfen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 6,
+"keys": [
+6
+],
+"set": "ge_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s007",
+"video": "/home/claude/unterbau-work/motion/f4958b3d62ed.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.66,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 7,
+"keys": [
+7,
+8
+],
+"set": "mo:f4958b3d62ed.mp4"
+},
+{
+"id": "s008",
+"tilt": false,
+"dur": 1.92,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 9,
+"keys": [
+9
+],
+"set": "ge_hoch",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s009",
+"video": "/home/claude/unterbau-work/motion/080b6b183278.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.44,
+"fx": [],
+"anim": "Warenstrom-Karte (`motion` map)",
+"i": 10,
+"keys": [
+10
+],
+"set": "mo:080b6b183278.mp4"
+},
+{
+"id": "s010",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "1 · Der Weg deines Baums",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 11,
+"keys": [
+11
+],
+"set": "wz_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s011",
+"tilt": false,
+"dur": 1.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "2 · Wer an ihm verdient",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 12,
+"keys": [
+12
+],
+"set": "vs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s012",
+"tilt": false,
+"dur": 2.72,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.25,
+0.75
+],
+"fx": [
+{
+"type": "label",
+"text": "3 · Warum er knapper werden könnte",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 13,
+"keys": [
+13
+],
+"set": "pl_duerre",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s013",
+"tilt": false,
+"dur": 2.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Szene nachgestellt",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 14,
+"keys": [
+14
+],
+"set": "ge_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s014",
+"tilt": false,
+"dur": 2.3,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_quellen.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 15,
+"keys": [
+15,
+16
+],
+"set": "doc_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s015",
+"tilt": false,
+"dur": 2.3,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_quellen.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 15,
+"keys": [
+15,
+16
+],
+"set": "doc_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s016",
+"tilt": false,
+"dur": 4.6,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "WER AN DEINEM WEIHNACHTSBAUM WIRKLICH VERDIENT",
+"title": "UNTERBAU",
+"sub": "Verstehen, wie die Welt funktioniert"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"T"
+],
+"set": "ge_berge",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s017",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 1",
+"title": "Der Mann im Baum"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K1"
+],
+"set": "ge_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s018",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 17,
+"keys": [
+17,
+18
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.46249999999999997
+]
+},
+{
+"id": "s019",
+"tilt": false,
+"dur": 3.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 19,
+"keys": [
+19
+],
+"set": "ge_spitze",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.46249999999999997,
+1.0
+]
+},
+{
+"id": "s020",
+"video": "/home/claude/unterbau-work/vid/px178262.mp4",
+"ss": 3.0,
+"kind": "clip",
+"dur": 3.36,
+"fx": [
+{
+"type": "label",
+"text": "Tlugi-Wald · Region Ratscha",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 20,
+"keys": [
+20
+],
+"set": "cl:px178262.mp4"
+},
+{
+"id": "s021",
+"video": "/home/claude/unterbau-work/motion/e22b0a9a8b5c.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 21,
+"keys": [
+21
+],
+"set": "mo:e22b0a9a8b5c.mp4"
+},
+{
+"id": "s022",
+"tilt": false,
+"dur": 2.835,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 0,
+"to": 2160,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "Ernte: 2–3 Wochen im September",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 22,
+"keys": [
+22
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s023",
+"video": "/home/claude/unterbau-work/vid/px90564.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.96,
+"fx": [
+{
+"type": "label",
+"text": "Hunderte Saisonkräfte",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 23,
+"keys": [
+23
+],
+"set": "cl:px90564.mp4"
+},
+{
+"id": "s024",
+"tilt": false,
+"dur": 2.4,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Lohn: pro Kilo Zapfen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 24,
+"keys": [
+24
+],
+"set": "ge_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s025",
+"video": "/home/claude/unterbau-work/motion/b43163fbc36e.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.503,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 25,
+"keys": [
+25,
+26
+],
+"set": "mo:b43163fbc36e.mp4"
+},
+{
+"id": "s026",
+"tilt": false,
+"dur": 3.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "ohne Gurt: dreimal so schnell",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 27,
+"keys": [
+27
+],
+"set": "ge_hoch",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s027",
+"tilt": false,
+"dur": 2.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 28,
+"keys": [
+28
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s028",
+"tilt": false,
+"dur": 1.921,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "flicker"
+}
+],
+"anim": "Leben in der Welt",
+"i": 29,
+"keys": [
+29
+],
+"set": "ge_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s029",
+"tilt": false,
+"dur": 5.04,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ratscha · 1990er Jahre",
+"t0": 0.15,
+"anchor": "pin_tlugi"
+}
+],
+"anim": "Modell-Karte",
+"i": 30,
+"keys": [
+30
+],
+"set": "karte_ge",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s030",
+"tilt": false,
+"dur": 3.959,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "≈ 45 m",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 31,
+"keys": [
+31,
+32
+],
+"set": "ge_runter",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s031",
+"tilt": false,
+"dur": 1.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Er überlebt nicht.",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 33,
+"keys": [
+33
+],
+"set": "ge_hoch",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s032",
+"video": "/home/claude/unterbau-work/motion/3a52f05ed004.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.88,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 34,
+"keys": [
+34,
+35
+],
+"set": "mo:3a52f05ed004.mp4"
+},
+{
+"id": "s033",
+"tilt": false,
+"dur": 1.961,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_statistik.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 36,
+"keys": [
+36
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s034",
+"tilt": false,
+"dur": 2.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Initiative aus Dänemark: Fair Trees",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 37,
+"keys": [
+37,
+38
+],
+"set": "sl_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s035",
+"tilt": false,
+"dur": 2.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 37,
+"keys": [
+37,
+38
+],
+"set": "sl_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s036",
+"tilt": false,
+"dur": 3.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "5 Tage Kletterkurs · Gurt · Seil · Prüfung",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 39,
+"keys": [
+39,
+40
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s037",
+"tilt": false,
+"dur": 3.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 39,
+"keys": [
+39,
+40
+],
+"set": "ge_spitze",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s038",
+"tilt": false,
+"dur": 3.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Krankenversicherung für die Familie",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 41,
+"keys": [
+41
+],
+"set": "haus_nacht",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s039",
+"video": "/home/claude/unterbau-work/motion/bcd88f48dde8.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.88,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 42,
+"keys": [
+42
+],
+"set": "mo:bcd88f48dde8.mp4"
+},
+{
+"id": "s040",
+"tilt": false,
+"dur": 2.8,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "das Doppelte bis Fünffache",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 43,
+"keys": [
+43
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s041",
+"tilt": false,
+"dur": 2.288,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 44,
+"keys": [
+44
+],
+"set": "ge_unten",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s042",
+"video": "/home/claude/unterbau-work/motion/c889f649ce61.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 45,
+"keys": [
+45
+],
+"set": "mo:c889f649ce61.mp4"
+},
+{
+"id": "s043",
+"tilt": false,
+"dur": 4.8,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Fund 1836/37 · heutiges Georgien",
+"t0": 0.15,
+"anchor": "pin_tlugi"
+}
+],
+"anim": "Modell-Karte",
+"i": 46,
+"keys": [
+46
+],
+"set": "karte_ge",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s044",
+"tilt": false,
+"dur": 2.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "im Kaukasus: bis 60 m · bis 700 Jahre",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 47,
+"keys": [
+47,
+48
+],
+"set": "ge_hoch",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s045",
+"tilt": false,
+"dur": 2.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Zahl in der Welt",
+"i": 47,
+"keys": [
+47,
+48
+],
+"set": "ge_hoch",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s046",
+"tilt": false,
+"dur": 2.54,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "dein Baum: ≈ 10 Jahre",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 49,
+"keys": [
+49
+],
+"set": "wz_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s047",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Warenstrom",
+"i": 50,
+"keys": [
+50
+],
+"set": "ge_tal",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.4429530201342282
+]
+},
+{
+"id": "s048",
+"tilt": false,
+"dur": 3.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "ab jetzt wird jedes Kilo wertvoller",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Warenstrom",
+"i": 51,
+"keys": [
+51
+],
+"set": "ge_tal",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.4429530201342282,
+1.0
+]
+},
+{
+"id": "s049",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 2",
+"title": "Zehn Jahre bis zu dir"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K2"
+],
+"set": "bs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s050",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Querschnitt",
+"i": 52,
+"keys": [
+52
+],
+"set": "zs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s051",
+"video": "/home/claude/unterbau-work/motion/9750af6cee5f.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.16,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 53,
+"keys": [
+53
+],
+"set": "mo:9750af6cee5f.mp4"
+},
+{
+"id": "s052",
+"tilt": false,
+"dur": 2.244,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Pflücker: grob 2–8 € je kg Samen (eigene Rechnung)",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 54,
+"keys": [
+54
+],
+"set": "zs_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s053",
+"tilt": false,
+"dur": 2.244,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Zahl in der Welt",
+"i": 54,
+"keys": [
+54
+],
+"set": "zs_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s054",
+"video": "/home/claude/unterbau-work/motion/cdbfb827ee6a.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.4,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 55,
+"keys": [
+55
+],
+"set": "mo:cdbfb827ee6a.mp4"
+},
+{
+"id": "s055",
+"tilt": false,
+"dur": 2.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "mindestens das 15-Fache",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 56,
+"keys": [
+56
+],
+"set": "zs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s056",
+"tilt": false,
+"dur": 4.4,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "dots",
+"path": "rt_saat",
+"n": 30,
+"speed": 0.05,
+"r": 6
+},
+{
+"type": "label",
+"text": "> 80 % nach Dänemark (2019)",
+"t0": 0.15,
+"anchor": "pin_daenemark"
+}
+],
+"anim": "Modell-Karte",
+"i": 57,
+"keys": [
+57
+],
+"set": "karte_eu",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s057",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"COUNTDOWN",
+"10 JAHRE"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 58,
+"keys": [
+58
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s058",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Jahr 1: Baumschule",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 59,
+"keys": [
+59
+],
+"set": "bs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s059",
+"video": "/home/claude/unterbau-work/motion/c0b8c9ebe406.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 60,
+"keys": [
+60
+],
+"set": "mo:c0b8c9ebe406.mp4"
+},
+{
+"id": "s060",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Jahr 3–4: raus aufs Feld",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 61,
+"keys": [
+61,
+62
+],
+"set": "bs_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s061",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 61,
+"keys": [
+61,
+62
+],
+"set": "bs_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s062",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Sauerland · wichtigstes Anbaugebiet Europas (Land NRW)",
+"t0": 0.15,
+"anchor": "pin_sauerland"
+}
+],
+"anim": "Modell-Karte",
+"i": 63,
+"keys": [
+63
+],
+"set": "karte_de",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s063",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tilt-Shift-Flug",
+"i": 64,
+"keys": [
+64
+],
+"set": "pl_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s064",
+"video": "/home/claude/unterbau-work/motion/b57bf4af938e.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.379,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 65,
+"keys": [
+65,
+66
+],
+"set": "mo:b57bf4af938e.mp4"
+},
+{
+"id": "s065",
+"tilt": false,
+"dur": 3.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "über 7.000 Bäumchen pro Hektar",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 67,
+"keys": [
+67
+],
+"set": "pl_reihe",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s066",
+"video": "/home/claude/unterbau-work/vid/px6949.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 3.52,
+"fx": [
+{
+"type": "label",
+"text": "Hessen: Hirsche fraßen ≈ 7.000 Bäumchen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 68,
+"keys": [
+68,
+69
+],
+"set": "cl:px6949.mp4"
+},
+{
+"id": "s067",
+"video": "/home/claude/unterbau-work/vid/px6949.mp4",
+"ss": 5.52,
+"kind": "clip",
+"dur": 3.52,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 68,
+"keys": [
+68,
+69
+],
+"set": "cl:px6949.mp4"
+},
+{
+"id": "s068",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 70,
+"keys": [
+70
+],
+"set": "pl_arbeiter",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s069",
+"video": "/home/claude/unterbau-work/vid/px10177.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 1.52,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 71,
+"keys": [
+71
+],
+"set": "cl:px10177.mp4"
+},
+{
+"id": "s070",
+"video": "/home/claude/unterbau-work/vid/px66872.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 3.36,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 72,
+"keys": [
+72
+],
+"set": "cl:px66872.mp4"
+},
+{
+"id": "s071",
+"video": "/home/claude/unterbau-work/motion/e535af0bab8b.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.18,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 73,
+"keys": [
+73,
+74
+],
+"set": "mo:e535af0bab8b.mp4"
+},
+{
+"id": "s072",
+"tilt": false,
+"dur": 3.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "in Plantagen erlaubt: Insektengift",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 75,
+"keys": [
+75
+],
+"set": "pl_arbeiter",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s073",
+"tilt": false,
+"dur": 3.688,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "BUND-Test 2020: 23 Bäume",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 76,
+"keys": [
+76
+],
+"set": "vs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s074",
+"video": "/home/claude/unterbau-work/motion/80bc51abacc1.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 77,
+"keys": [
+77
+],
+"set": "mo:80bc51abacc1.mp4"
+},
+{
+"id": "s075",
+"tilt": false,
+"dur": 2.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "14 von 23 · rund 6 von 10",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 78,
+"keys": [
+78
+],
+"set": "pl_reihe",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s076",
+"tilt": false,
+"dur": 3.605,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_lwl.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 79,
+"keys": [
+79,
+80
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s077",
+"tilt": false,
+"dur": 3.605,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_lwl.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 79,
+"keys": [
+79,
+80
+],
+"set": "doc_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s078",
+"tilt": false,
+"dur": 2.88,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "ab Jahr 5: Spezialzange",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 81,
+"keys": [
+81,
+82
+],
+"set": "pl_arbeiter",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s079",
+"tilt": false,
+"dur": 2.88,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 81,
+"keys": [
+81,
+82
+],
+"set": "pl_arbeiter",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s080",
+"video": "/home/claude/unterbau-work/motion/8029a65bc639.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 7.119,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 83,
+"keys": [
+83,
+84
+],
+"set": "mo:8029a65bc639.mp4"
+},
+{
+"id": "s081",
+"tilt": false,
+"dur": 4.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "nur ≈ 2 von 3 Bäumen in den Verkauf",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 85,
+"keys": [
+85
+],
+"set": "pl_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s082",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "August: Händler markieren",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 86,
+"keys": [
+86,
+87
+],
+"set": "pl_reihe",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s083",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 86,
+"keys": [
+86,
+87
+],
+"set": "pl_reihe",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s084",
+"tilt": false,
+"dur": 2.154,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"JAHR 10",
+"MITTE NOVEMBER"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 88,
+"keys": [
+88
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s085",
+"tilt": false,
+"dur": 3.28,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 89,
+"keys": [
+89
+],
+"set": "ne_trichter",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s086",
+"tilt": false,
+"dur": 1.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "10 Jahre Arbeit",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Warenstrom",
+"i": 90,
+"keys": [
+90
+],
+"set": "ne_lkw",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s087",
+"video": "/home/claude/unterbau-work/vid/px116918.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 3.12,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 91,
+"keys": [
+91
+],
+"set": "cl:px116918.mp4"
+},
+{
+"id": "s088",
+"tilt": false,
+"dur": 2.26,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "flicker"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 92,
+"keys": [
+92
+],
+"set": "vs_preis",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s089",
+"tilt": false,
+"dur": 2.26,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "flicker"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 92,
+"keys": [
+92
+],
+"set": "vs_preis",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s090",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 3",
+"title": "Das Preisschild"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K3"
+],
+"set": "vs_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.6923076923076923
+]
+},
+{
+"id": "s091",
+"tilt": false,
+"dur": 2.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Dezember",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 93,
+"keys": [
+93
+],
+"set": "vs_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.6923076923076923,
+1.0
+]
+},
+{
+"id": "s092",
+"tilt": false,
+"dur": 2.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "preis",
+"img": "/home/claude/unterbau-work/scr/scr_preis66.png"
+}
+],
+"anim": "Zahl in der Welt",
+"i": 94,
+"keys": [
+94
+],
+"set": "vs_preis",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s093",
+"tilt": false,
+"dur": 2.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "preis",
+"img": "/home/claude/unterbau-work/scr/scr_preis66.png"
+}
+],
+"anim": "Zahl in der Welt",
+"i": 94,
+"keys": [
+94
+],
+"set": "vs_preis",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s094",
+"tilt": true,
+"dur": 2.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Discounter 2025: 1,75–2 m für 24,99 €",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 95,
+"keys": [
+95
+],
+"set": "markt_aussen",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s095",
+"tilt": true,
+"dur": 2.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 95,
+"keys": [
+95
+],
+"set": "markt_aussen",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s096",
+"video": "/home/claude/unterbau-work/motion/b3fd39b89a9b.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.468,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 96,
+"keys": [
+96,
+97
+],
+"set": "mo:b3fd39b89a9b.mp4"
+},
+{
+"id": "s097",
+"tilt": false,
+"dur": 2.4,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 98,
+"keys": [
+98
+],
+"set": "vs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s098",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_aufteilung.png"
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_feld.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_stand.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 99,
+"keys": [
+99
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s099",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_aufteilung.png"
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_feld.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_stand.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 99,
+"keys": [
+99
+],
+"set": "leitstand",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s100",
+"tilt": false,
+"dur": 2.643,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Dänemark",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 100,
+"keys": [
+100
+],
+"set": "sl_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s101",
+"video": "/home/claude/unterbau-work/motion/c278908a18f6.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 7.2,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 101,
+"keys": [
+101,
+102
+],
+"set": "mo:c278908a18f6.mp4"
+},
+{
+"id": "s102",
+"tilt": false,
+"dur": 3.178,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "preis",
+"img": "/home/claude/unterbau-work/scr/scr_vergleich.png"
+}
+],
+"anim": "Zahl in der Welt",
+"i": 103,
+"keys": [
+103
+],
+"set": "vs_preis",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s103",
+"video": "/home/claude/unterbau-work/motion/9f20c3276b76.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.64,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 104,
+"keys": [
+104
+],
+"set": "mo:9f20c3276b76.mp4"
+},
+{
+"id": "s104",
+"video": "/home/claude/unterbau-work/vid/px66872.mp4",
+"ss": 24.0,
+"kind": "clip",
+"dur": 2.48,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 105,
+"keys": [
+105
+],
+"set": "cl:px66872.mp4"
+},
+{
+"id": "s105",
+"video": "/home/claude/unterbau-work/motion/11b803783a7c.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.279,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 106,
+"keys": [
+106,
+107
+],
+"set": "mo:11b803783a7c.mp4"
+},
+{
+"id": "s106",
+"tilt": false,
+"dur": 4.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "dots",
+"path": "rt_saat",
+"n": 24,
+"speed": -0.05,
+"r": 6
+},
+{
+"type": "label",
+"text": "wohl vielfach: Georgien",
+"t0": 0.15,
+"anchor": "pin_tlugi"
+}
+],
+"anim": "Modell-Karte",
+"i": 108,
+"keys": [
+108,
+109
+],
+"set": "karte_eu",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s107",
+"video": "/home/claude/unterbau-work/vid/px90564.mp4",
+"ss": 5.0,
+"kind": "clip",
+"dur": 2.24,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 110,
+"keys": [
+110
+],
+"set": "cl:px90564.mp4"
+},
+{
+"id": "s108",
+"video": "/home/claude/unterbau-work/vid/px90564.mp4",
+"ss": 7.24,
+"kind": "clip",
+"dur": 2.24,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 110,
+"keys": [
+110
+],
+"set": "cl:px90564.mp4"
+},
+{
+"id": "s109",
+"tilt": false,
+"dur": 1.92,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"PREIS PRO METER",
+"2009 → 2026"
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 111,
+"keys": [
+111
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s110",
+"video": "/home/claude/unterbau-work/motion/fd0a51053651.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.72,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 112,
+"keys": [
+112
+],
+"set": "mo:fd0a51053651.mp4"
+},
+{
+"id": "s111",
+"tilt": false,
+"dur": 2.49,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_1521.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 113,
+"keys": [
+113
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s112",
+"tilt": false,
+"dur": 2.49,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_1521.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 113,
+"keys": [
+113
+],
+"set": "doc_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s113",
+"video": "/home/claude/unterbau-work/motion/033b08ca1496.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.199,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 114,
+"keys": [
+114
+],
+"set": "mo:033b08ca1496.mp4"
+},
+{
+"id": "s114",
+"video": "/home/claude/unterbau-work/vid/px66872.mp4",
+"ss": 14.0,
+"kind": "clip",
+"dur": 3.36,
+"fx": [
+{
+"type": "label",
+"text": "Förster bewachen die Tannen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 115,
+"keys": [
+115
+],
+"set": "cl:px66872.mp4"
+},
+{
+"id": "s115",
+"tilt": false,
+"dur": 2.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 116,
+"keys": [
+116
+],
+"set": "pl_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s116",
+"video": "/home/claude/unterbau-work/motion/49a682d28d4b.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 7.281,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 117,
+"keys": [
+117,
+118
+],
+"set": "mo:49a682d28d4b.mp4"
+},
+{
+"id": "s117",
+"tilt": false,
+"dur": 3.04,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Acker/Wiese: höchstens ⅓",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 119,
+"keys": [
+119
+],
+"set": "pl_reihe",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s118",
+"tilt": false,
+"dur": 2.82,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"GELD ERST",
+"NACH 10 JAHREN"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 120,
+"keys": [
+120
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s119",
+"video": "/home/claude/unterbau-work/vid/px34141.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.16,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 121,
+"keys": [
+121
+],
+"set": "cl:px34141.mp4"
+},
+{
+"id": "s120",
+"tilt": false,
+"dur": 3.92,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Dänemark: ≈ 100 Erzeuger weniger pro Jahr",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 122,
+"keys": [
+122
+],
+"set": "karte_dk",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s121",
+"tilt": false,
+"dur": 2.94,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tilt-Shift-Flug",
+"i": 123,
+"keys": [
+123,
+124,
+125
+],
+"set": "ge_berge",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s122",
+"tilt": false,
+"dur": 2.94,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tilt-Shift-Flug",
+"i": 123,
+"keys": [
+123,
+124,
+125
+],
+"set": "ge_berge",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s123",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 4",
+"title": "Ein Zwanzigtausendstel"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K4"
+],
+"set": "ge_unten",
+"run_k": 0,
+"run_len": 3,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.43520309477756286
+]
+},
+{
+"id": "s124",
+"tilt": false,
+"dur": 1.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Szene nachgestellt",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Rückflug zum Anfang",
+"i": 126,
+"keys": [
+126
+],
+"set": "ge_unten",
+"run_k": 1,
+"run_len": 3,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.43520309477756286,
+0.6131528046421664
+]
+},
+{
+"id": "s125",
+"tilt": false,
+"dur": 4.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "10 kg von diesem Baum",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 127,
+"keys": [
+127,
+128
+],
+"set": "ge_unten",
+"run_k": 2,
+"run_len": 3,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.6131528046421664,
+1.0
+]
+},
+{
+"id": "s126",
+"tilt": false,
+"dur": 1.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Zahl in der Welt",
+"i": 129,
+"keys": [
+129
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s127",
+"video": "/home/claude/unterbau-work/motion/b5ed5432393c.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.188,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 130,
+"keys": [
+130,
+131
+],
+"set": "mo:b5ed5432393c.mp4"
+},
+{
+"id": "s128",
+"tilt": false,
+"dur": 2.8,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Fair Trees 2019: Ernte abgesagt",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 132,
+"keys": [
+132,
+133
+],
+"set": "sl_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5599999999999999
+]
+},
+{
+"id": "s129",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 132,
+"keys": [
+132,
+133
+],
+"set": "sl_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5599999999999999,
+1.0
+]
+},
+{
+"id": "s130",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Georgien · 2009",
+"t0": 0.15,
+"anchor": "pin_tlugi"
+}
+],
+"anim": "Modell-Karte",
+"i": 134,
+"keys": [
+134
+],
+"set": "karte_ge",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s131",
+"video": "/home/claude/unterbau-work/vid/px7328.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.2,
+"fx": [
+{
+"type": "label",
+"text": "2009: zu spät versteigert, früher Winter",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 135,
+"keys": [
+135,
+136
+],
+"set": "cl:px7328.mp4"
+},
+{
+"id": "s132",
+"video": "/home/claude/unterbau-work/vid/px7328.mp4",
+"ss": 4.47,
+"kind": "clip",
+"dur": 2.95,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 135,
+"keys": [
+135,
+136
+],
+"set": "cl:px7328.mp4"
+},
+{
+"id": "s133",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Modell-Karte",
+"i": 137,
+"keys": [
+137
+],
+"set": "karte_de",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s134",
+"video": "/home/claude/unterbau-work/vid/px89769.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 3.98,
+"fx": [
+{
+"type": "label",
+"text": "Sommer 2018",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 138,
+"keys": [
+138,
+139
+],
+"set": "cl:px89769.mp4"
+},
+{
+"id": "s135",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "wipe_lr",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "bis zu 100 % der Frühjahrspflanzungen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 140,
+"keys": [
+140
+],
+"set": "pl_duerre",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s136",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Sachsen 2018: ≈ 45 %",
+"t0": 0.15,
+"anchor": "pin_sachsen"
+}
+],
+"anim": "Modell-Karte",
+"i": 141,
+"keys": [
+141
+],
+"set": "karte_de",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s137",
+"tilt": false,
+"dur": 1.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"2018",
+"2026"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 142,
+"keys": [
+142
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s138",
+"video": "/home/claude/unterbau-work/motion/28c723c3c858.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.56,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 143,
+"keys": [
+143
+],
+"set": "mo:28c723c3c858.mp4"
+},
+{
+"id": "s139",
+"tilt": false,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 144,
+"keys": [
+144
+],
+"set": "vs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s140",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"HEUTE VERTROCKNET",
+"FEHLT IN 7–9 JAHREN"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 145,
+"keys": [
+145
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s141",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"HEUTE VERTROCKNET",
+"FEHLT IN 7–9 JAHREN"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 145,
+"keys": [
+145
+],
+"set": "bahnhof_tafel",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s142",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.3,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "eigene Folgerung: mögliche Lücke in den 2030ern",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 146,
+"keys": [
+146
+],
+"set": "vs_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s143",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.3,
+0.8
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 146,
+"keys": [
+146
+],
+"set": "vs_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s144",
+"tilt": false,
+"dur": 3.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_planb.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 147,
+"keys": [
+147,
+148
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s145",
+"tilt": false,
+"dur": 3.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "bm_doc",
+"img": "/home/claude/unterbau-work/scr/doc_planb.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 147,
+"keys": [
+147,
+148
+],
+"set": "doc_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s146",
+"tilt": false,
+"dur": 3.439,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "blühen erst nach 8–10 Jahren",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 149,
+"keys": [
+149
+],
+"set": "bs_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s147",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Tests: einige nur Mittelfeld",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 150,
+"keys": [
+150
+],
+"set": "bs_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s148",
+"tilt": false,
+"dur": 6.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ratscha-Tanne: Herkunftsschutz 2020 geplant",
+"t0": 0.15,
+"anchor": "pin_tlugi"
+}
+],
+"anim": "Modell-Karte",
+"i": 151,
+"keys": [
+151
+],
+"set": "karte_ge",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s149",
+"tilt": false,
+"dur": 4.197,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "dots",
+"path": "rt_tlugi_de",
+"n": 30,
+"speed": 0.05,
+"r": 6
+}
+],
+"anim": "Modell-Karte",
+"i": 152,
+"keys": [
+152,
+153
+],
+"set": "karte_eu",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s150",
+"tilt": false,
+"dur": 1.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_rechnen.png"
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_kilo.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_baeume.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 154,
+"keys": [
+154
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s151",
+"video": "/home/claude/unterbau-work/motion/62599f30056b.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.48,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 155,
+"keys": [
+155
+],
+"set": "mo:62599f30056b.mp4"
+},
+{
+"id": "s152",
+"tilt": false,
+"dur": 2.381,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "⅓ keimt · ⅔ verkauft",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 156,
+"keys": [
+156
+],
+"set": "bs_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s153",
+"tilt": false,
+"dur": 2.381,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Zahl in der Welt",
+"i": 156,
+"keys": [
+156
+],
+"set": "bs_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s154",
+"tilt": false,
+"dur": 3.6,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Pflücker: 2–8 € für dieses Kilo",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 157,
+"keys": [
+157
+],
+"set": "zs_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s155",
+"video": "/home/claude/unterbau-work/motion/5819525fc30f.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.321,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 158,
+"keys": [
+158,
+159
+],
+"set": "mo:5819525fc30f.mp4"
+},
+{
+"id": "s156",
+"video": "/home/claude/unterbau-work/motion/f2141b3a86ab.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.52,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 160,
+"keys": [
+160
+],
+"set": "mo:f2141b3a86ab.mp4"
+},
+{
+"id": "s157",
+"video": "/home/claude/unterbau-work/motion/3ec84fab0b74.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.4,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 161,
+"keys": [
+161
+],
+"set": "mo:3ec84fab0b74.mp4"
+},
+{
+"id": "s158",
+"tilt": false,
+"dur": 3.787,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Bericht 2010: ≈ 1.000 € in einem guten Jahr",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 162,
+"keys": [
+162,
+163,
+164
+],
+"set": "ge_unten",
+"run_k": 0,
+"run_len": 3,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.3333333333333333
+]
+},
+{
+"id": "s159",
+"tilt": false,
+"dur": 3.787,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 162,
+"keys": [
+162,
+163,
+164
+],
+"set": "ge_unten",
+"run_k": 1,
+"run_len": 3,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.3333333333333333,
+0.6666666666666666
+]
+},
+{
+"id": "s160",
+"tilt": false,
+"dur": 3.787,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 162,
+"keys": [
+162,
+163,
+164
+],
+"set": "ge_unten",
+"run_k": 2,
+"run_len": 3,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.6666666666666666,
+1.0
+]
+},
+{
+"id": "s161",
+"video": "/home/claude/unterbau-work/vid/px144223.mp4",
+"ss": 6.0,
+"kind": "clip",
+"dur": 1.82,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 165,
+"keys": [
+165
+],
+"set": "cl:px144223.mp4"
+},
+{
+"id": "s162",
+"video": "/home/claude/unterbau-work/motion/a6f0f78f5db2.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 7.12,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 166,
+"keys": [
+166,
+167,
+168
+],
+"set": "mo:a6f0f78f5db2.mp4"
+},
+{
+"id": "s163",
+"tilt": false,
+"dur": 3.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 169,
+"keys": [
+169
+],
+"set": "wz_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.40633245382585753
+]
+},
+{
+"id": "s164",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 5",
+"title": "Was jetzt?"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K5"
+],
+"set": "wz_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.40633245382585753,
+1.0
+]
+},
+{
+"id": "s165",
+"tilt": false,
+"dur": 4.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_pfluecker.png"
+},
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_bauer.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_handel.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 170,
+"keys": [
+170,
+171,
+172
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s166",
+"tilt": false,
+"dur": 4.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_pfluecker.png"
+},
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_bauer.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_handel.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 170,
+"keys": [
+170,
+171,
+172
+],
+"set": "leitstand",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s167",
+"tilt": false,
+"dur": 2.834,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 173,
+"keys": [
+173,
+174
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s168",
+"tilt": false,
+"dur": 2.834,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 173,
+"keys": [
+173,
+174
+],
+"set": "ge_spitze",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s169",
+"video": "/home/claude/unterbau-work/vid/px3565.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 3.64,
+"fx": [
+{
+"type": "label",
+"text": "Fun Fact: bis 2 Liter Wasser am Tag",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 175,
+"keys": [
+175,
+176
+],
+"set": "cl:px3565.mp4"
+},
+{
+"id": "s170",
+"video": "/home/claude/unterbau-work/vid/px3565.mp4",
+"ss": 5.64,
+"kind": "clip",
+"dur": 3.64,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 175,
+"keys": [
+175,
+176
+],
+"set": "cl:px3565.mp4"
+},
+{
+"id": "s171",
+"video": "/home/claude/unterbau-work/motion/66ed0837ac9d.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 177,
+"keys": [
+177,
+178
+],
+"set": "mo:66ed0837ac9d.mp4"
+},
+{
+"id": "s172",
+"tilt": false,
+"dur": 2.67,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "1 · Preise steigen wohl weiter (zuletzt +1–3 €/m pro Jahr)",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 179,
+"keys": [
+179,
+180
+],
+"set": "vs_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.4088820826952527
+]
+},
+{
+"id": "s173",
+"tilt": false,
+"dur": 3.86,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 179,
+"keys": [
+179,
+180
+],
+"set": "vs_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.4088820826952527,
+1.0
+]
+},
+{
+"id": "s174",
+"video": "/home/claude/unterbau-work/vid/px11053.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.88,
+"fx": [
+{
+"type": "label",
+"text": "2 · mehr Dürrejahre",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 181,
+"keys": [
+181
+],
+"set": "cl:px11053.mp4"
+},
+{
+"id": "s175",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Bäume könnten in den 2030ern fehlen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 182,
+"keys": [
+182,
+183
+],
+"set": "pl_duerre",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s176",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 182,
+"keys": [
+182,
+183
+],
+"set": "pl_duerre",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s177",
+"tilt": false,
+"dur": 2.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "3 · Missernten in Georgien",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 184,
+"keys": [
+184
+],
+"set": "ge_berge",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s178",
+"tilt": false,
+"dur": 2.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 184,
+"keys": [
+184
+],
+"set": "ge_berge",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s179",
+"tilt": false,
+"dur": 2.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Samen knapp → Lücke 10 Jahre später",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 185,
+"keys": [
+185,
+186
+],
+"set": "bs_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s180",
+"tilt": false,
+"dur": 2.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 185,
+"keys": [
+185,
+186
+],
+"set": "bs_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s181",
+"tilt": false,
+"dur": 3.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 187,
+"keys": [
+187
+],
+"set": "pl_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s182",
+"video": "/home/claude/unterbau-work/vid/px178262.mp4",
+"ss": 20.0,
+"kind": "clip",
+"dur": 2.32,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 188,
+"keys": [
+188
+],
+"set": "cl:px178262.mp4"
+},
+{
+"id": "s183",
+"tilt": false,
+"dur": 2.94,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "preis",
+"img": "/home/claude/unterbau-work/scr/scr_erzeuger.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 189,
+"keys": [
+189,
+190
+],
+"set": "vs_preis",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s184",
+"tilt": false,
+"dur": 2.94,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "preis",
+"img": "/home/claude/unterbau-work/scr/scr_erzeuger.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 189,
+"keys": [
+189,
+190
+],
+"set": "vs_preis",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s185",
+"tilt": false,
+"dur": 2.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Echter Baum, Plastik oder keiner?",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 191,
+"keys": [
+191,
+192,
+193
+],
+"set": "wz_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s186",
+"tilt": false,
+"dur": 2.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 191,
+"keys": [
+191,
+192,
+193
+],
+"set": "wz_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s187",
+"tilt": true,
+"dur": 4.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Unterbau abonnieren",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": 194,
+"keys": [
+194
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s188",
+"tilt": false,
+"dur": 2.381,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "nächster September · Tlugi-Wald",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Rückflug zum Anfang",
+"i": 195,
+"keys": [
+195
+],
+"set": "ge_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s189",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 196,
+"keys": [
+196
+],
+"set": "ge_spitze",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s190",
+"tilt": false,
+"dur": 4.16,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.3,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 197,
+"keys": [
+197
+],
+"set": "wz_spitze",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s191",
+"tilt": false,
+"dur": 3.34,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 198,
+"keys": [
+198,
+199
+],
+"set": "ge_berge",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s192",
+"tilt": false,
+"dur": 3.34,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 198,
+"keys": [
+198,
+199
+],
+"set": "ge_berge",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+}
+]

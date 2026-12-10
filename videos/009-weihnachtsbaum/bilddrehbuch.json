@@ -1,0 +1,2544 @@
+[
+ {
+  "satz": "Für deinen Weihnachtsbaum klettert dieser Mann über 30 Meter hoch.",
+  "sek": 4.24,
+  "zeigt": "Ein Pflücker in oranger Jacke klammert sich über 30 Meter hoch in die Spitze einer Tanne (Hook-Bild)",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:haupt",
+  "i": 0,
+  "t0": 0.0
+ },
+ {
+  "satz": "Ohne Gurt.",
+  "sek": 1.28,
+  "zeigt": "Blick vom Pflücker senkrecht nach unten: kein Seil, der Boden weit unten",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 1,
+  "t0": 4.24
+ },
+ {
+  "satz": "Georgien, September 2019.",
+  "sek": 4.15,
+  "zeigt": "Modellkarte: Georgien leuchtet auf, Region Ratscha, September 2019",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 2,
+  "t0": 5.52
+ },
+ {
+  "satz": "Dort oben hängen die Zapfen, aus denen Weihnachtsbäume wachsen.",
+  "sek": 2.2,
+  "zeigt": "Echter Clip: Zapfen hängen dicht an einem Nadelbaum",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 3,
+  "t0": 9.67
+ },
+ {
+  "satz": "2 Meter Tanne kosten bis zu 66 Euro.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: bis zu 66 Euro für zwei Meter Nordmanntanne",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 4,
+  "t0": 11.87
+ },
+ {
+  "satz": "Was davon bekommt dieser Mann?",
+  "sek": 2.0,
+  "zeigt": "Der Pflücker in der Spitze, nah: was davon bekommt er?",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:anteil",
+  "i": 5,
+  "t0": 16.02
+ },
+ {
+  "satz": "Er wird pro Kilo Zapfen bezahlt.",
+  "sek": 2.23,
+  "zeigt": "Unten: Zapfen werden auf einer Waage gewogen, Laterne brennt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 6,
+  "t0": 18.02
+ },
+ {
+  "satz": "Mit Sicherung schafft er einen Baum pro Stunde. Ohne Sicherung nur 20 Minuten.",
+  "sek": 5.66,
+  "zeigt": "Häuserzeilen-Balken: mit Sicherung 1 Baum pro Stunde, ohne Sicherung 3 (alle 20 Minuten)",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 7,
+  "t0": 20.25
+ },
+ {
+  "satz": "Er greift nach dem nächsten Ast.",
+  "sek": 1.92,
+  "zeigt": "Froschperspektive den Stamm hinauf: der Pflücker greift nach dem nächsten Ast",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:ast",
+  "i": 9,
+  "t0": 25.91
+ },
+ {
+  "satz": "Laut Branche stammen bis zu acht von zehn Samen für Europas Nordmanntannen von hier.",
+  "sek": 5.44,
+  "zeigt": "Warenstrom-Karte: von Georgien nach Dänemark und ins Sauerland, bis zu 80 Prozent der Samen",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 10,
+  "t0": 27.83
+ },
+ {
+  "satz": "Am Ende weißt du, welchen Weg dein Baum hinter sich hat.",
+  "sek": 3.36,
+  "zeigt": "Dein Wohnzimmer mit geschmücktem Baum: welchen Weg hat er hinter sich?",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 11,
+  "t0": 33.27
+ },
+ {
+  "satz": "Wer an ihm verdient.",
+  "sek": 1.52,
+  "zeigt": "Verkaufsstand mit eingenetzten Bäumen und Lichterkette",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 12,
+  "t0": 36.63
+ },
+ {
+  "satz": "Und warum er bald knapper werden könnte.",
+  "sek": 2.72,
+  "zeigt": "Plantage: junge Bäumchen vertrocknen braun",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:knapp",
+  "i": 13,
+  "t0": 38.15
+ },
+ {
+  "satz": "Die Kletterszene ist nachgestellt.",
+  "sek": 2.08,
+  "zeigt": "Totale des Tlugi-Walds am Hang, winziger Pflücker in einer Spitze",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 14,
+  "t0": 40.87
+ },
+ {
+  "satz": "Jede Zahl hat eine Quelle. Wo wir selbst rechnen, sagen wir es.",
+  "sek": 2.3,
+  "zeigt": "Schreibtisch mit Lampe, darauf die Quellenliste zum Video",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 15,
+  "t0": 42.95
+ },
+ {
+  "satz": "(Fortsetzung) Jede Zahl hat eine Quelle. Wo wir selbst",
+  "sek": 2.3,
+  "zeigt": "Schreibtisch mit Lampe, darauf die Quellenliste zum Video",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 15,
+  "t0": 45.25
+ },
+ {
+  "satz": "Titelkarte",
+  "sek": 4.6,
+  "zeigt": "Titelkarte über den Bergen des Kaukasus mit Tannenwald",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 47.55
+ },
+ {
+  "satz": "Kapitel 1",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 1 vor dem Tannenhang",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 52.15
+ },
+ {
+  "satz": "Zurück in die Spitze. Der Ast hält.",
+  "sek": 2.96,
+  "zeigt": "Zurück in der Spitze: der Pflücker hält sich",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:ast",
+  "i": 17,
+  "t0": 56.65
+ },
+ {
+  "satz": "Der Mann bricht die Zapfen ab und wirft sie in die Tiefe.",
+  "sek": 3.44,
+  "zeigt": "Zapfen fallen aus der Spitze in die Tiefe",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 19,
+  "t0": 59.61
+ },
+ {
+  "satz": "Der Wald heißt Tlugi und liegt in der Region Ratscha.",
+  "sek": 3.36,
+  "zeigt": "Echter Clip: Bergland in Georgien im Abendlicht – hier liegt der Tlugi-Wald",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 20,
+  "t0": 63.05
+ },
+ {
+  "satz": "5000 Hektar Tannen, hoch oben im Kaukasus.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: 5.000 Hektar Tannenwald",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 21,
+  "t0": 66.41
+ },
+ {
+  "satz": "Die Ernte dauert nur zwei bis 3 Wochen im September.",
+  "sek": 2.83,
+  "zeigt": "Die Uhr der Modellstadt läuft im Zeitraffer – nur 2 bis 3 Wochen im September",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 22,
+  "t0": 70.56
+ },
+ {
+  "satz": "Dann ziehen Hunderte Saisonkräfte in die Berge.",
+  "sek": 2.96,
+  "zeigt": "Echter Clip: Schlucht im Kaukasus mit Nadelwald – Saisonkräfte ziehen in die Berge",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 23,
+  "t0": 73.39
+ },
+ {
+  "satz": "Bezahlt wird pro Kilo Zapfen.",
+  "sek": 2.4,
+  "zeigt": "Der Sack wird auf die Waage gestellt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 24,
+  "t0": 76.35
+ },
+ {
+  "satz": "Zweitausendneunzehn bekamen die meisten ein bis zweieinhalb Lari. Das sind grob dreißig bis achtzig Cent.",
+  "sek": 6.5,
+  "zeigt": "Fallblatt-Zahl: 1 bis 2,5 Lari pro Kilo, grob 30 bis 80 Cent",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 25,
+  "t0": 78.75
+ },
+ {
+  "satz": "Ein Pflücker erzählt: Ohne Gurt ist er dreimal so schnell.",
+  "sek": 3.76,
+  "zeigt": "Der Pflücker klettert ohne Seil den Stamm hinauf",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 27,
+  "t0": 85.26
+ },
+ {
+  "satz": "Darum lassen viele den Gurt weg.",
+  "sek": 2.16,
+  "zeigt": "Kein Gurt am Stamm – nur Hände und Füße",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 28,
+  "t0": 89.02
+ },
+ {
+  "satz": "Aber nicht jeder Ast hält.",
+  "sek": 1.92,
+  "zeigt": "Totale: die hohen Tannen am Hang, ein Ast knackt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "frage:sturz",
+  "i": 29,
+  "t0": 91.18
+ },
+ {
+  "satz": "In den neunziger Jahren klettert ein sechsundzwanzigjähriger Pflücker hoch in der Krone.",
+  "sek": 5.04,
+  "zeigt": "Modellkarte Georgien: 1990er-Jahre, Region Ratscha",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 30,
+  "t0": 93.1
+ },
+ {
+  "satz": "Ein Ast bricht. Er stürzt rund 45 Meter tief.",
+  "sek": 3.96,
+  "zeigt": "Blick nach unten: ein Ast bricht, 45 Meter Tiefe",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:sturz",
+  "i": 31,
+  "t0": 98.14
+ },
+ {
+  "satz": "Er überlebt nicht.",
+  "sek": 1.2,
+  "zeigt": "Der leere Stamm von unten, der Platz in der Krone ist leer",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 33,
+  "t0": 102.1
+ },
+ {
+  "satz": "Im selben Jahrzehnt stirbt auch ein Sechzehnjähriger. Weitere Tote gab es 2001 und 2011.",
+  "sek": 6.88,
+  "zeigt": "Tafel dreht sich: Tote in den 1990ern, 2001 und 2011 – keine Statistik",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 34,
+  "t0": 103.3
+ },
+ {
+  "satz": "Eine Statistik darüber gibt es nicht.",
+  "sek": 1.96,
+  "zeigt": "Dokument: Pflücker-Unglücke – eine offizielle Statistik gibt es nicht",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 36,
+  "t0": 110.18
+ },
+ {
+  "satz": "Eine dänische Initiative will das ändern. Sie heißt Fair Trees.",
+  "sek": 2.36,
+  "zeigt": "Lagerhalle in Dänemark mit Säcken – von hier kommt die Initiative",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 37,
+  "t0": 112.14
+ },
+ {
+  "satz": "(Fortsetzung) Eine dänische Initiative will das ändern",
+  "sek": 2.36,
+  "zeigt": "Lagerhalle in Dänemark mit Säcken – von hier kommt die Initiative",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 37,
+  "t0": 114.5
+ },
+ {
+  "satz": "Ihre Pflücker lernen vor jeder Saison 5 Tage lang klettern. Mit Gurt, Seil und Prüfung.",
+  "sek": 3.0,
+  "zeigt": "Der Pflücker jetzt mit orangem Gurt und Seil am Stamm",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 39,
+  "t0": 116.86
+ },
+ {
+  "satz": "(Fortsetzung) Ihre Pflücker lernen vor jeder Saison fü",
+  "sek": 3.0,
+  "zeigt": "Der Pflücker jetzt mit orangem Gurt und Seil am Stamm",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 39,
+  "t0": 119.86
+ },
+ {
+  "satz": "Dazu kommt eine Krankenversicherung für die ganze Familie.",
+  "sek": 3.44,
+  "zeigt": "Ein Haus mit Licht im Fenster – die Familie ist versichert",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 41,
+  "t0": 122.86
+ },
+ {
+  "satz": "Und Fair Trees zahlte 2019 fest fünf Lari pro Kilo.",
+  "sek": 4.88,
+  "zeigt": "Häuserzeilen-Balken: üblich bis 2,5 Lari, Fair Trees 5 Lari pro Kilo",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 42,
+  "t0": 126.3
+ },
+ {
+  "satz": "Das Doppelte bis Fünffache des üblichen Lohns.",
+  "sek": 2.8,
+  "zeigt": "Der Pflücker mit Gurt – fair bezahlt",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 43,
+  "t0": 131.18
+ },
+ {
+  "satz": "Doch längst nicht alle Pflücker arbeiten so.",
+  "sek": 2.29,
+  "zeigt": "Die anderen Pflücker an der Waage, ohne Ausrüstung",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 44,
+  "t0": 133.98
+ },
+ {
+  "satz": "Übrigens: Ihren Namen hat die Nordmanntanne von einem Finnen.",
+  "sek": 4.15,
+  "zeigt": "Tafel dreht sich: benannt nach Alexander von Nordmann, Fund 1836/37",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:name",
+  "i": 45,
+  "t0": 136.27
+ },
+ {
+  "satz": "Alexander von Nordmann fand sie vor fast 200 Jahren im heutigen Georgien.",
+  "sek": 4.8,
+  "zeigt": "Modellkarte: Fundort im heutigen Georgien, 1836/37",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 46,
+  "t0": 140.42
+ },
+ {
+  "satz": "Hier im Kaukasus wird sie bis zu 60 Meter hoch. Und bis zu 700 Jahre alt.",
+  "sek": 2.84,
+  "zeigt": "Froschperspektive: die riesige Tanne ragt in den Himmel",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 47,
+  "t0": 145.22
+ },
+ {
+  "satz": "(Fortsetzung) Hier im Kaukasus wird sie bis zu sechzig",
+  "sek": 2.84,
+  "zeigt": "Froschperspektive: die riesige Tanne ragt in den Himmel",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 47,
+  "t0": 148.06
+ },
+ {
+  "satz": "Dein Wohnzimmerbaum ist etwa zehn.",
+  "sek": 2.54,
+  "zeigt": "Dein Wohnzimmerbaum, zwei Meter klein daneben",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 49,
+  "t0": 150.9
+ },
+ {
+  "satz": "Die Säcke voller Zapfen rollen ins Tal.",
+  "sek": 2.64,
+  "zeigt": "Ein Lkw mit Zapfensäcken fährt ins Tal, Scheinwerfer an",
+  "animation": "Warenstrom",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 50,
+  "t0": 153.44
+ },
+ {
+  "satz": "Und ab jetzt wird jedes Kilo wertvoller.",
+  "sek": 3.32,
+  "zeigt": "Der Lkw rollt weiter ins Tal",
+  "animation": "Warenstrom",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:wert",
+  "i": 51,
+  "t0": 156.08
+ },
+ {
+  "satz": "Kapitel 2",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 2 über der Baumschule",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 159.4
+ },
+ {
+  "satz": "Im Tal müssen die Samen aus den Zapfen.",
+  "sek": 2.56,
+  "zeigt": "Werkbank: ein großer Zapfen im Schnitt, die Samen darin",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 52,
+  "t0": 163.9
+ },
+ {
+  "satz": "Aus sieben bis zehn Kilo Zapfen wird ein einziges Kilo Samen.",
+  "sek": 4.16,
+  "zeigt": "Ablauf-Kette: 7 bis 10 Kilo Zapfen werden zu 1 Kilo Samen",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung",
+   "zahl"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 53,
+  "t0": 166.46
+ },
+ {
+  "satz": "Grob gerechnet bekommen die Pflücker für dieses Kilo 2 bis 8 Euro.",
+  "sek": 2.24,
+  "zeigt": "Nah: der Samenhaufen neben dem Zapfen",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 54,
+  "t0": 170.62
+ },
+ {
+  "satz": "(Fortsetzung) Grob gerechnet bekommen die Pflücker für",
+  "sek": 2.24,
+  "zeigt": "Nah: der Samenhaufen neben dem Zapfen",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 54,
+  "t0": 172.86
+ },
+ {
+  "satz": "Eine dänische Saatgutfirma verlangte 2019 für das Kilo über 120 Euro.",
+  "sek": 6.4,
+  "zeigt": "Häuserzeilen-Balken: Pflücker höchstens 8 Euro, Saatgutfirma 2019 über 120 Euro",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:wert",
+  "i": 55,
+  "t0": 175.1
+ },
+ {
+  "satz": "Mindestens das Fünfzehnfache.",
+  "sek": 2.08,
+  "zeigt": "Zapfen und Samenhaufen auf der Werkbank: mindestens das Fünfzehnfache",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 56,
+  "t0": 181.5
+ },
+ {
+  "satz": "Mehr als vier Fünftel der georgischen Samen gingen damals nach Dänemark.",
+  "sek": 4.4,
+  "zeigt": "Modellkarte: Lichtpunkte wandern von Georgien nach Dänemark",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 57,
+  "t0": 183.58
+ },
+ {
+  "satz": "Jetzt beginnt ein Countdown von rund 10 Jahren.",
+  "sek": 3.36,
+  "zeigt": "Anzeigetafel klappt um: COUNTDOWN · 10 JAHRE",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:zehn",
+  "i": 58,
+  "t0": 187.98
+ },
+ {
+  "satz": "Jahr eins: Die Samen kommen in die Baumschule.",
+  "sek": 2.2,
+  "zeigt": "Baumschule: Beete unter Folientunnel, Jahr 1",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 59,
+  "t0": 191.34
+ },
+ {
+  "satz": "Höchstens etwa jeder dritte keimt.",
+  "sek": 4.15,
+  "zeigt": "Raster aus 10 Samen, 7 bleiben dunkel: höchstens etwa 3 von 10 keimen",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 60,
+  "t0": 193.54
+ },
+ {
+  "satz": "Drei bis 4 Jahre wachsen die Sämlinge dort. Dann werden sie verkauft und umgepflanzt.",
+  "sek": 2.2,
+  "zeigt": "Nah: Sämlinge in Reihen, Jahr 3 bis 4",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 61,
+  "t0": 197.69
+ },
+ {
+  "satz": "(Fortsetzung) Drei bis vier Jahre wachsen die Sämlinge",
+  "sek": 2.2,
+  "zeigt": "Nah: Sämlinge in Reihen, Jahr 3 bis 4",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 61,
+  "t0": 199.89
+ },
+ {
+  "satz": "Zum Beispiel ins Sauerland.",
+  "sek": 4.15,
+  "zeigt": "Modellkarte Deutschland: das Sauerland leuchtet auf",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 63,
+  "t0": 202.09
+ },
+ {
+  "satz": "Laut Landesregierung das wichtigste Anbaugebiet Europas.",
+  "sek": 2.2,
+  "zeigt": "Plantage im Sauerland aus der Luft, Reihen bis zum Horizont",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 64,
+  "t0": 206.24
+ },
+ {
+  "satz": "Rund 18000 Hektar Weihnachtsbäume. Siebenmal so viel wie in ganz Baden-Württemberg.",
+  "sek": 5.38,
+  "zeigt": "Häuserzeilen-Balken: Sauerland 18.000 Hektar, siebenmal Baden-Württemberg",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 65,
+  "t0": 208.44
+ },
+ {
+  "satz": "Auf einen Hektar setzen die Bauern über siebentausend Bäumchen.",
+  "sek": 3.76,
+  "zeigt": "Entlang einer Reihe junger Bäume, Jahr 4",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 67,
+  "t0": 213.82
+ },
+ {
+  "satz": "Einem Erzeuger in Hessen fraßen Hirsche rund siebentausend Bäumchen. So viele, wie auf einem ganzen Hektar stehen.",
+  "sek": 3.52,
+  "zeigt": "Echter Clip: ein Rudel Hirsche im Raureif am Waldrand",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 68,
+  "t0": 217.58
+ },
+ {
+  "satz": "(Fortsetzung) Einem Erzeuger in Hessen fraßen Hirsche ",
+  "sek": 3.52,
+  "zeigt": "Echter Clip: ein Rudel Hirsche im Raureif am Waldrand",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 68,
+  "t0": 221.1
+ },
+ {
+  "satz": "Mähen, düngen, Triebe abknipsen.",
+  "sek": 2.96,
+  "zeigt": "Ein Arbeiter knipst Triebe ab",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 70,
+  "t0": 224.62
+ },
+ {
+  "satz": "Und manchmal spritzen.",
+  "sek": 1.52,
+  "zeigt": "Echter Clip: ein Traktor mit Spritzbalken fährt über ein Feld",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:passagier",
+  "i": 71,
+  "t0": 227.58
+ },
+ {
+  "satz": "Denn mit der Nordmanntanne reiste ein blinder Passagier.",
+  "sek": 3.36,
+  "zeigt": "Echter Clip: dichter Nadelwald von oben – mit der Tanne reiste ein Passagier",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 72,
+  "t0": 229.1
+ },
+ {
+  "satz": "In den 1840er Jahren kam auch ihre eigene Laus nach Europa. Die Tannentrieblaus.",
+  "sek": 6.18,
+  "zeigt": "Tafel dreht sich: die Tannentrieblaus kam in den 1840ern mit der Tanne",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:passagier",
+  "i": 73,
+  "t0": 232.46
+ },
+ {
+  "satz": "In Plantagen darf gegen sie Insektengift eingesetzt werden.",
+  "sek": 3.68,
+  "zeigt": "Plantage im Jahr 8: Insektengift ist hier erlaubt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 75,
+  "t0": 238.64
+ },
+ {
+  "satz": "Zweitausendzwanzig ließ der BUND dreiundzwanzig Weihnachtsbäume testen.",
+  "sek": 3.69,
+  "zeigt": "Am Verkaufsstand: Testbäume werden gekauft und abtransportiert",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 76,
+  "t0": 242.32
+ },
+ {
+  "satz": "In vierzehn fanden sich Rückstände von Pestiziden.",
+  "sek": 4.15,
+  "zeigt": "Raster aus 23 Bäumen, 14 markiert: Rückstände bei fast zwei von drei",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 77,
+  "t0": 246.01
+ },
+ {
+  "satz": "Fast zwei von drei Bäumen.",
+  "sek": 2.16,
+  "zeigt": "Reihe großer Bäume: fast zwei von drei mit Rückständen",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 78,
+  "t0": 250.16
+ },
+ {
+  "satz": "Fachleute halten dagegen. Eine Studie aus Westfalen nennt pro Hektar nur ein Fünftel der Chemie eines Getreidefelds.",
+  "sek": 3.6,
+  "zeigt": "Dokument: Studie aus Westfalen – ein Fünftel der Chemie eines Getreidefelds",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 79,
+  "t0": 252.32
+ },
+ {
+  "satz": "(Fortsetzung) Fachleute halten dagegen. Eine Studie au",
+  "sek": 3.6,
+  "zeigt": "Dokument: Studie aus Westfalen – ein Fünftel der Chemie eines Getreidefelds",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 79,
+  "t0": 255.93
+ },
+ {
+  "satz": "Ab etwa dem fünften Jahr schießt die Spitze zu schnell nach oben. Dann kommt eine Spezialzange.",
+  "sek": 2.88,
+  "zeigt": "Jahr 5: die Spitzen schießen nach oben, der Arbeiter setzt die Zange an",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 81,
+  "t0": 259.53
+ },
+ {
+  "satz": "(Fortsetzung) Ab etwa dem fünften Jahr schießt die Spi",
+  "sek": 2.88,
+  "zeigt": "Jahr 5: die Spitzen schießen nach oben, der Arbeiter setzt die Zange an",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 81,
+  "t0": 262.41
+ },
+ {
+  "satz": "Sie unterbricht den Saftstrom, damit der Baum gleichmäßig wächst. Denn verkauft wird nur, was aussieht wie ein Weihnachtsbaum.",
+  "sek": 7.12,
+  "zeigt": "Ablauf-Kette: Spitze zu schnell → Zange bremst den Saft → gleichmäßiger Baum",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 83,
+  "t0": 265.29
+ },
+ {
+  "satz": "Am Ende schaffen es nur rund zwei von drei Bäumen in den Verkauf.",
+  "sek": 4.0,
+  "zeigt": "Plantage im Jahr 10: ein Drittel der Plätze ist leer",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 85,
+  "t0": 272.41
+ },
+ {
+  "satz": "Im August laufen die Händler durch die Reihen. Sie markieren ihre Bäume mit farbigen Bändern.",
+  "sek": 2.64,
+  "zeigt": "August: Reihen großer Bäume, farbige Bänder flattern",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 86,
+  "t0": 276.41
+ },
+ {
+  "satz": "(Fortsetzung) Im August laufen die Händler durch die R",
+  "sek": 2.64,
+  "zeigt": "August: Reihen großer Bäume, farbige Bänder flattern",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 86,
+  "t0": 279.05
+ },
+ {
+  "satz": "Ab Mitte November wird geschlagen.",
+  "sek": 2.15,
+  "zeigt": "Anzeigetafel klappt um: MITTE NOVEMBER · ERNTE",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 88,
+  "t0": 281.69
+ },
+ {
+  "satz": "Der Baum fährt durch einen Trichter und kommt im Netz heraus.",
+  "sek": 3.28,
+  "zeigt": "Der Baum fährt durch den Trichter der Netzmaschine",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 89,
+  "t0": 283.84
+ },
+ {
+  "satz": "Zehn Jahre Arbeit.",
+  "sek": 1.52,
+  "zeigt": "Der Lkw voller eingenetzter Bäume, Scheinwerfer an",
+  "animation": "Warenstrom",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:zehn",
+  "i": 90,
+  "t0": 287.12
+ },
+ {
+  "satz": "Bis zu deinem Wohnzimmer fehlen nur noch ein paar Tage.",
+  "sek": 3.12,
+  "zeigt": "Echter Clip: Lastwagen nachts auf der Autobahn – nur noch ein paar Tage bis zu dir",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 91,
+  "t0": 288.64
+ },
+ {
+  "satz": "Doch auf diesem letzten Stück passiert mit dem Preis etwas Seltsames.",
+  "sek": 2.26,
+  "zeigt": "Das Preisschild am Verkaufsstand, noch verdeckt",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:preis",
+  "i": 92,
+  "t0": 291.76
+ },
+ {
+  "satz": "(Fortsetzung) Doch auf diesem letzten Stück passiert m",
+  "sek": 2.26,
+  "zeigt": "Das Preisschild am Verkaufsstand, noch verdeckt",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 92,
+  "t0": 294.02
+ },
+ {
+  "satz": "Kapitel 3",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 3 vor dem Verkaufsstand",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 296.28
+ },
+ {
+  "satz": "Ein Verkaufsstand im Dezember.",
+  "sek": 2.0,
+  "zeigt": "Verkaufsstand im Dezember: Lichterkette, Kunden zwischen den Bäumen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 93,
+  "t0": 300.78
+ },
+ {
+  "satz": "2 Meter Nordmanntanne kosten hier dieses Jahr bis zu 66 Euro.",
+  "sek": 2.36,
+  "zeigt": "Preisschild: 2 m Nordmanntanne bis 66 €",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 94,
+  "t0": 302.78
+ },
+ {
+  "satz": "(Fortsetzung) Zwei Meter Nordmanntanne kosten hier die",
+  "sek": 2.36,
+  "zeigt": "Preisschild: 2 m Nordmanntanne bis 66 €",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 94,
+  "t0": 305.14
+ },
+ {
+  "satz": "Beim Discounter gab es letztes Jahr fast genauso große Tannen für knapp 25 Euro.",
+  "sek": 2.68,
+  "zeigt": "Der Supermarkt der Modellstadt bei Nacht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 95,
+  "t0": 307.5
+ },
+ {
+  "satz": "(Fortsetzung) Beim Discounter gab es letztes Jahr fast",
+  "sek": 2.68,
+  "zeigt": "Der Supermarkt der Modellstadt bei Nacht",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 95,
+  "t0": 310.18
+ },
+ {
+  "satz": "Etwa die Hälfte dessen, was der Branchenverband damals als Preis nannte. Wie kann das sein?",
+  "sek": 5.47,
+  "zeigt": "Häuserzeilen-Balken: Discounter 25 Euro, etwa die Hälfte des Richtpreises",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 96,
+  "t0": 312.86
+ },
+ {
+  "satz": "Und wer bekommt am Stand den Rest?",
+  "sek": 2.4,
+  "zeigt": "Kunden zwischen den Bäumen am Stand – wer bekommt den Rest?",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:rest",
+  "i": 98,
+  "t0": 318.33
+ },
+ {
+  "satz": "Die ehrliche Antwort: Eine offizielle Aufteilung des Preises gibt es nicht.",
+  "sek": 2.32,
+  "zeigt": "Leitstand: Bildschirme mit Fragezeichen – keine offizielle Aufteilung",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:preis",
+  "i": 99,
+  "t0": 320.73
+ },
+ {
+  "satz": "(Fortsetzung) Die ehrliche Antwort: Eine offizielle Au",
+  "sek": 2.32,
+  "zeigt": "Leitstand: Bildschirme mit Fragezeichen – keine offizielle Aufteilung",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 99,
+  "t0": 323.05
+ },
+ {
+  "satz": "Für Dänemark gibt es immerhin eine Zahl.",
+  "sek": 2.64,
+  "zeigt": "Halle in Dänemark mit Säcken und Maschine",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 100,
+  "t0": 325.37
+ },
+ {
+  "satz": "Ein dänischer Erzeuger bekam 2024 im Schnitt rund 12 Euro pro Baum. Über alle Größen hinweg.",
+  "sek": 7.2,
+  "zeigt": "Fallblatt-Zahl: ein dänischer Erzeuger bekam 2024 rund 12 Euro pro Baum",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 101,
+  "t0": 328.01
+ },
+ {
+  "satz": "Kein genauer Vergleich, aber eine Größenordnung.",
+  "sek": 3.18,
+  "zeigt": "Preisschild am Stand: 66 Euro gegenüber 12 Euro beim Erzeuger",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:rest",
+  "i": 103,
+  "t0": 335.21
+ },
+ {
+  "satz": "Zwischen Feld und Wohnzimmer liegen Lastwagen, Großhandel, Standmiete, Verkäufer und Steuern.",
+  "sek": 6.64,
+  "zeigt": "Ablauf-Kette: Feld → Lastwagen → Großhandel → Stand → Steuern",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 104,
+  "t0": 338.39
+ },
+ {
+  "satz": "Die meisten Bäume wachsen zwar in Deutschland.",
+  "sek": 2.48,
+  "zeigt": "Echter Clip: dichte Nadelbäume von oben – die meisten wachsen in Deutschland",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 105,
+  "t0": 345.03
+ },
+ {
+  "satz": "Aber rund 2 Millionen kamen letztes Jahr aus dem Ausland. Mehr als neun von zehn davon aus Dänemark.",
+  "sek": 6.28,
+  "zeigt": "Fallblatt-Zahl: rund 2 Millionen importierte Bäume, 92 Prozent aus Dänemark",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 106,
+  "t0": 347.51
+ },
+ {
+  "satz": "Und woher haben die Dänen ihre Samen? Wohl vielfach aus Georgien.",
+  "sek": 4.64,
+  "zeigt": "Modellkarte: von Dänemark zurück nach Georgien – woher die Samen?",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:daensamen",
+  "i": 108,
+  "t0": 353.79
+ },
+ {
+  "satz": "Egal, woher dein Baum kommt: Gut möglich, dass er im Kaukasus begann.",
+  "sek": 2.24,
+  "zeigt": "Echter Clip: Nadelwald im Kaukasus – hier begann vielleicht dein Baum",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:daensamen",
+  "i": 110,
+  "t0": 358.43
+ },
+ {
+  "satz": "(Fortsetzung) Egal, woher dein Baum kommt: Gut möglich",
+  "sek": 2.24,
+  "zeigt": "Echter Clip: Nadelwald im Kaukasus – hier begann vielleicht dein Baum",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 110,
+  "t0": 360.67
+ },
+ {
+  "satz": "Und die Bäume werden teurer.",
+  "sek": 1.92,
+  "zeigt": "Anzeigetafel klappt um: PREIS PRO METER",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 111,
+  "t0": 362.91
+ },
+ {
+  "satz": "Seit 2009 ist die Preisspanne für den Meter um gut die Hälfte gestiegen.",
+  "sek": 4.72,
+  "zeigt": "Häuserzeilen-Balken: 2009 bis 21 Euro, 2026 bis 33 Euro pro Meter",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "zeit",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 112,
+  "t0": 364.83
+ },
+ {
+  "satz": "Übrigens: Die älteste schriftliche Spur eines Weihnachtsbaums handelt von Geld.",
+  "sek": 2.49,
+  "zeigt": "Dokument: die älteste Spur eines Weihnachtsbaums ist eine Rechnung",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:spur",
+  "i": 113,
+  "t0": 369.55
+ },
+ {
+  "satz": "(Fortsetzung) Übrigens: Die älteste schriftliche Spur ",
+  "sek": 2.49,
+  "zeigt": "Dokument: die älteste Spur eines Weihnachtsbaums ist eine Rechnung",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 113,
+  "t0": 372.04
+ },
+ {
+  "satz": "Schlettstadt im Elsass, einundzwanzigster Dezember 1521.",
+  "sek": 5.2,
+  "zeigt": "Tafel dreht sich: Schlettstadt im Elsass, 21. Dezember 1521",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 114,
+  "t0": 374.53
+ },
+ {
+  "satz": "Die Stadt bezahlt Förster dafür, dass sie die Tannen bewachen.",
+  "sek": 3.36,
+  "zeigt": "Echter Clip: Tannenwald von oben – Förster bewachen die Tannen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 115,
+  "t0": 379.73
+ },
+ {
+  "satz": "Lohnt sich der Baum für die Bauern?",
+  "sek": 2.0,
+  "zeigt": "Plantage im Sauerland: lohnt sich das?",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:lohnt",
+  "i": 116,
+  "t0": 383.09
+ },
+ {
+  "satz": "Fachleute im Sauerland haben das vor gut 10 Jahren geschätzt. Rund 3000 Euro bleiben pro Hektar und Jahr übrig.",
+  "sek": 7.28,
+  "zeigt": "Häuserzeilen-Balken: Weihnachtsbäume rund 3.000 Euro, Acker höchstens 1.000 Euro pro Hektar und Jahr",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 117,
+  "t0": 385.09
+ },
+ {
+  "satz": "Mit Acker oder Wiese höchstens ein Drittel davon.",
+  "sek": 3.04,
+  "zeigt": "Entlang der Baumreihe im Sauerland: mehr als Acker oder Wiese",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 119,
+  "t0": 392.37
+ },
+ {
+  "satz": "Aber das Geld kommt erst nach rund 10 Jahren.",
+  "sek": 2.82,
+  "zeigt": "Anzeigetafel klappt um: GELD ERST NACH 10 JAHREN",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:lohnt",
+  "i": 120,
+  "t0": 395.41
+ },
+ {
+  "satz": "Bis dahin kann alles vertrocknen.",
+  "sek": 2.16,
+  "zeigt": "Echter Clip: Nadelwald am Hang mit vertrockneten, grauen Bäumen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 121,
+  "t0": 398.23
+ },
+ {
+  "satz": "Und in Dänemark gibt es jedes Jahr rund hundert Erzeuger weniger.",
+  "sek": 3.92,
+  "zeigt": "Modellkarte Dänemark: Lichter gehen aus – jedes Jahr 100 Erzeuger weniger",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 122,
+  "t0": 400.39
+ },
+ {
+  "satz": "Bleibt der Mann vom Anfang. Was bekommt er? Dafür müssen wir zurück nach Georgien.",
+  "sek": 2.94,
+  "zeigt": "Zurück zu den Bergen Georgiens",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:anteil2",
+  "i": 123,
+  "t0": 404.31
+ },
+ {
+  "satz": "(Fortsetzung) Bleibt der Mann vom Anfang. Was bekommt ",
+  "sek": 2.94,
+  "zeigt": "Zurück zu den Bergen Georgiens",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 123,
+  "t0": 407.25
+ },
+ {
+  "satz": "Kapitel 4",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 4 an der Waage im Wald",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 410.19
+ },
+ {
+  "satz": "Der Mann ist unten angekommen.",
+  "sek": 1.84,
+  "zeigt": "Der Pflücker ist unten an der Waage angekommen",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 126,
+  "t0": 414.69
+ },
+ {
+  "satz": "Sein Sack wird gewogen. Zehn Kilo Zapfen von diesem Baum.",
+  "sek": 4.0,
+  "zeigt": "Der Sack liegt auf der Waage",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 127,
+  "t0": 416.53
+ },
+ {
+  "satz": "Mehr hängt dieses Jahr nicht dran.",
+  "sek": 1.76,
+  "zeigt": "Die Spitze: nur wenige Zapfen hängen",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 129,
+  "t0": 420.53
+ },
+ {
+  "satz": "Denn 2019 ist ein schlechtes Jahr. Im Vorjahr trug jeder Baum im Schnitt dreimal so viel.",
+  "sek": 6.19,
+  "zeigt": "Häuserzeilen-Balken: 2018 rund 30 Kilo, 2019 nur 10 Kilo Zapfen pro Baum",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "zeit",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 130,
+  "t0": 422.29
+ },
+ {
+  "satz": "Fair Trees sagt seine Ernte ganz ab. Rund zehn Arbeiter bezahlt die Initiative trotzdem.",
+  "sek": 2.8,
+  "zeigt": "Die Lagerhalle bleibt halb leer – Fair Trees sagt die Ernte ab",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 132,
+  "t0": 428.48
+ },
+ {
+  "satz": "(Fortsetzung) Fair Trees sagt seine Ernte ganz ab. Run",
+  "sek": 2.2,
+  "zeigt": "Die Lagerhalle bleibt halb leer – Fair Trees sagt die Ernte ab",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 132,
+  "t0": 431.28
+ },
+ {
+  "satz": "Es ist nicht das erste Mal.",
+  "sek": 4.15,
+  "zeigt": "Modellkarte Georgien leuchtet auf, Jahr 2009",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 134,
+  "t0": 433.48
+ },
+ {
+  "satz": "Zweitausendneun werden die Zapfen in Georgien zu spät versteigert. Sie sind überreif, dann kommt früh der Winter.",
+  "sek": 2.2,
+  "zeigt": "Echter Clip: verschneiter Nadelwald von oben – der Winter kommt früh",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 135,
+  "t0": 437.63
+ },
+ {
+  "satz": "(Fortsetzung) Zweitausendneun werden die Zapfen in Geo",
+  "sek": 2.95,
+  "zeigt": "Echter Clip: verschneiter Nadelwald von oben – der Winter kommt früh",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 135,
+  "t0": 439.83
+ },
+ {
+  "satz": "Doch die nächste Gefahr wächst nicht in Georgien, sondern hier.",
+  "sek": 4.15,
+  "zeigt": "Modellkarte Deutschland – die nächste Gefahr liegt hier",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:gefahr",
+  "i": 137,
+  "t0": 442.78
+ },
+ {
+  "satz": "Sommer 2018. Monatelang fällt kaum Regen.",
+  "sek": 3.98,
+  "zeigt": "Echter Clip: ausgetrockneter Boden von oben – Sommer 2018",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 138,
+  "t0": 446.93
+ },
+ {
+  "satz": "Bei manchen Erzeugern vertrocknen alle Bäumchen, die im Frühjahr gepflanzt wurden.",
+  "sek": 2.2,
+  "zeigt": "Plantage: alle frisch gepflanzten Bäumchen werden braun",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:gefahr",
+  "i": 140,
+  "t0": 450.91
+ },
+ {
+  "satz": "In Sachsen fast die Hälfte.",
+  "sek": 4.15,
+  "zeigt": "Modellkarte: Sachsen leuchtet auf – fast die Hälfte",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 141,
+  "t0": 453.11
+ },
+ {
+  "satz": "Und dieses Jahr wieder.",
+  "sek": 1.52,
+  "zeigt": "Anzeigetafel klappt um: 2026 · WIEDER",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 142,
+  "t0": 457.26
+ },
+ {
+  "satz": "Laut Christbaumverband vertrocknen in Baden-Württemberg und Hessen bis zu neun von zehn handgepflanzten Jungbäumen.",
+  "sek": 6.56,
+  "zeigt": "Raster aus 10 Jungbäumen, 9 werden dunkel: bis zu 9 von 10 vertrocknet",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 143,
+  "t0": 458.78
+ },
+ {
+  "satz": "Der Haken: Das merkst du nicht sofort.",
+  "sek": 2.48,
+  "zeigt": "Der Verkaufsstand voll – heute merkt man nichts",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:luecke",
+  "i": 144,
+  "t0": 465.34
+ },
+ {
+  "satz": "Was heute vertrocknet, fehlt erst in sieben bis 9 Jahren am Verkaufsstand.",
+  "sek": 2.32,
+  "zeigt": "Anzeigetafel klappt um: HEUTE VERTROCKNET → FEHLT IN 7–9 JAHREN",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 145,
+  "t0": 467.82
+ },
+ {
+  "satz": "(Fortsetzung) Was heute vertrocknet, fehlt erst in sie",
+  "sek": 2.32,
+  "zeigt": "Anzeigetafel klappt um: HEUTE VERTROCKNET → FEHLT IN 7–9 JAHREN",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 145,
+  "t0": 470.14
+ },
+ {
+  "satz": "Rechnet man weiter, könnte die Dürre von heute zur Lücke der Dreißigerjahre werden.",
+  "sek": 2.32,
+  "zeigt": "Der Verkaufsstand: die Lücke der 2030er – Bäume verschwinden",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:luecke",
+  "i": 146,
+  "t0": 472.46
+ },
+ {
+  "satz": "(Fortsetzung) Rechnet man weiter, könnte die Dürre von",
+  "sek": 2.32,
+  "zeigt": "Der Verkaufsstand: die Lücke der 2030er – Bäume verschwinden",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 146,
+  "t0": 474.78
+ },
+ {
+  "satz": "Gibt es einen Plan B für die Samen? Schon 2010 schlugen Forstleute in Bayern Samenplantagen in Deutschland vor.",
+  "sek": 3.68,
+  "zeigt": "Dokument: Plan B – Samenplantagen in Deutschland (Bayern 2010)",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:planb",
+  "i": 147,
+  "t0": 477.1
+ },
+ {
+  "satz": "(Fortsetzung) Gibt es einen Plan B für die Samen? Scho",
+  "sek": 3.68,
+  "zeigt": "Dokument: Plan B – Samenplantagen in Deutschland (Bayern 2010)",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 147,
+  "t0": 480.78
+ },
+ {
+  "satz": "Aber deren Bäume blühen erst nach acht bis 10 Jahren.",
+  "sek": 3.44,
+  "zeigt": "Samenplantage: Bäume blühen erst nach 8 bis 10 Jahren",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 149,
+  "t0": 484.46
+ },
+ {
+  "satz": "Und ihr Samen schnitt in Tests nur mittelmäßig ab.",
+  "sek": 2.96,
+  "zeigt": "Sämlinge – ihr Samen schnitt nur mittelmäßig ab",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:planb",
+  "i": 150,
+  "t0": 487.9
+ },
+ {
+  "satz": "Und Georgien wollte schon 2020 die Tanne aus Ratscha als geschützte Herkunft eintragen lassen.",
+  "sek": 6.0,
+  "zeigt": "Modellkarte: Ratscha – geschützte Herkunft geplant (2020)",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 151,
+  "t0": 490.86
+ },
+ {
+  "satz": "Bis heute führt der Weg meist über Georgien. Über Männer wie ihn.",
+  "sek": 4.2,
+  "zeigt": "Modellkarte: der Weg führt weiter über Georgien",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 152,
+  "t0": 496.86
+ },
+ {
+  "satz": "Also rechnen wir.",
+  "sek": 1.44,
+  "zeigt": "Leitstand: die Rechnung beginnt",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:rechnung",
+  "i": 154,
+  "t0": 501.06
+ },
+ {
+  "satz": "Ein Kilo Samen ergibt am Ende grob zweieinhalbtausend verkaufte Bäume.",
+  "sek": 4.48,
+  "zeigt": "Ablauf-Kette: 1 Kilo Samen → 13.000 Samen → ein Drittel keimt → zwei Drittel verkauft → 2.500 Bäume",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "zahl",
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 155,
+  "t0": 502.5
+ },
+ {
+  "satz": "Denn höchstens ein Drittel keimt, und nur zwei von drei Bäumen werden verkauft.",
+  "sek": 2.38,
+  "zeigt": "Sämlinge in der Baumschule: ein Drittel keimt, zwei Drittel verkauft",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 156,
+  "t0": 506.98
+ },
+ {
+  "satz": "(Fortsetzung) Denn höchstens ein Drittel keimt, und nu",
+  "sek": 2.38,
+  "zeigt": "Sämlinge in der Baumschule: ein Drittel keimt, zwei Drittel verkauft",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 156,
+  "t0": 509.36
+ },
+ {
+  "satz": "Für dieses Kilo haben die Pflücker 2 bis 8 Euro bekommen.",
+  "sek": 3.6,
+  "zeigt": "Der Samenhaufen auf der Werkbank: 2 bis 8 Euro für das Kilo",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 157,
+  "t0": 511.74
+ },
+ {
+  "satz": "Pro Weihnachtsbaum bleiben davon etwa ein bis drei Zehntel Cent. Das ist unsere eigene, grobe Rechnung.",
+  "sek": 6.32,
+  "zeigt": "Fallblatt-Zahl: 0,1 bis 0,3 Cent pro Weihnachtsbaum",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:anteil",
+  "i": 158,
+  "t0": 515.34
+ },
+ {
+  "satz": "Von deinen 66 Euro bekommt der Mann im Baum weniger als ein Zwanzigtausendstel.",
+  "sek": 5.52,
+  "zeigt": "Tafel dreht sich: von 66 Euro weniger als ein Zwanzigtausendstel",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:anteil2",
+  "i": 160,
+  "t0": 521.66
+ },
+ {
+  "satz": "Du müsstest über zwanzigtausend Bäume kaufen, bis bei ihm der Preis von einem ankommt.",
+  "sek": 5.4,
+  "zeigt": "Raster aus 200 Kacheln zu je 100 Bäumen: über 20.000 Bäume für den Preis von einem",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 161,
+  "t0": 527.18
+ },
+ {
+  "satz": "Für ihn ist die Saison trotzdem wichtig. Ein Bericht von 2010 nennt rund 1000 Euro in einem guten Jahr. Das Vierfache dessen, was der Pflücker und seine Frau sonst im Monat verdienten.",
+  "sek": 3.79,
+  "zeigt": "Der Pflücker an der Waage – für ihn zählt die Saison",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 162,
+  "t0": 532.58
+ },
+ {
+  "satz": "(Fortsetzung) Für ihn ist die Saison trotzdem wichtig.",
+  "sek": 3.79,
+  "zeigt": "Der Pflücker an der Waage – für ihn zählt die Saison",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 162,
+  "t0": 536.37
+ },
+ {
+  "satz": "(Fortsetzung) Für ihn ist die Saison trotzdem wichtig.",
+  "sek": 3.79,
+  "zeigt": "Der Pflücker an der Waage – für ihn zählt die Saison",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 162,
+  "t0": 540.15
+ },
+ {
+  "satz": "Und an ihm hängt alles.",
+  "sek": 1.82,
+  "zeigt": "Echter Clip: Zapfen an den Zweigen – an ihnen hängt alles",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:zukunft",
+  "i": 165,
+  "t0": 543.94
+ },
+ {
+  "satz": "Ohne Zapfen keine Samen. Ohne Samen keine Sämlinge. Ohne Sämlinge in 10 Jahren keine Bäume.",
+  "sek": 7.12,
+  "zeigt": "Ablauf-Kette: keine Zapfen → keine Samen → keine Sämlinge → in 10 Jahren keine Bäume",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 166,
+  "t0": 545.76
+ },
+ {
+  "satz": "Was heißt das für deinen Baum in 10 Jahren?",
+  "sek": 3.08,
+  "zeigt": "Dein Wohnzimmer: wie sieht dein Baum in zehn Jahren aus?",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 169,
+  "t0": 552.88
+ },
+ {
+  "satz": "Kapitel 5",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 5 im Wohnzimmer",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 555.96
+ },
+ {
+  "satz": "Also: Wer verdient an deinem Weihnachtsbaum? Viele ein bisschen. Der Bauer nach 10 Jahren, der Handel in wenigen Wochen.",
+  "sek": 4.32,
+  "zeigt": "Leitstand: wer verdient? Drei Bildschirme: Pflücker, Bauer, Handel",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:haupt",
+  "i": 170,
+  "t0": 560.46
+ },
+ {
+  "satz": "(Fortsetzung) Also: Wer verdient an deinem Weihnachtsb",
+  "sek": 4.32,
+  "zeigt": "Leitstand: wer verdient? Drei Bildschirme: Pflücker, Bauer, Handel",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 170,
+  "t0": 564.78
+ },
+ {
+  "satz": "Und der Mann, bei dem alles anfängt, am wenigsten. Obwohl er dafür sein Leben riskiert.",
+  "sek": 2.83,
+  "zeigt": "Der Pflücker hoch oben in der Spitze",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 173,
+  "t0": 569.1
+ },
+ {
+  "satz": "(Fortsetzung) Und der Mann, bei dem alles anfängt, am ",
+  "sek": 2.83,
+  "zeigt": "Der Pflücker hoch oben in der Spitze",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 173,
+  "t0": 571.93
+ },
+ {
+  "satz": "Wenn dein Baum jetzt im Wohnzimmer steht, hat er übrigens Durst. 2 Meter Tanne trinken bis zu 2 Liter Wasser am Tag.",
+  "sek": 3.64,
+  "zeigt": "Echter Clip: geschmückter Baum im Wohnzimmer neben dem Kamin",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 175,
+  "t0": 574.77
+ },
+ {
+  "satz": "(Fortsetzung) Wenn dein Baum jetzt im Wohnzimmer steht",
+  "sek": 3.64,
+  "zeigt": "Echter Clip: geschmückter Baum im Wohnzimmer neben dem Kamin",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 175,
+  "t0": 578.41
+ },
+ {
+  "satz": "Und die nächsten Jahre? Drei Szenarien.",
+  "sek": 4.15,
+  "zeigt": "Karten-Stapel: drei Szenarien für die nächsten Jahre",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:szenario",
+  "i": 177,
+  "t0": 582.05
+ },
+ {
+  "satz": "Erstens: Es bleibt, wie es ist. Dann dürften die Preise weiter steigen, wie zuletzt um ein bis 3 Euro pro Meter.",
+  "sek": 2.67,
+  "zeigt": "Szenario 1: der Stand wie heute, Preise steigen langsam",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:zukunft",
+  "i": 179,
+  "t0": 586.2
+ },
+ {
+  "satz": "(Fortsetzung) Erstens: Es bleibt, wie es ist. Dann dür",
+  "sek": 3.86,
+  "zeigt": "Szenario 1: der Stand wie heute, Preise steigen langsam",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 179,
+  "t0": 588.87
+ },
+ {
+  "satz": "Zweitens: Die Dürrejahre häufen sich.",
+  "sek": 2.88,
+  "zeigt": "Echter Clip: rissiger, ausgetrockneter Boden – Szenario 2",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 181,
+  "t0": 592.73
+ },
+ {
+  "satz": "Dann könnten in den Dreißigerjahren Bäume fehlen. Die übrigen würden knapper und teurer.",
+  "sek": 2.64,
+  "zeigt": "Plantage: viele Lücken, kleinere Bäume",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 182,
+  "t0": 595.61
+ },
+ {
+  "satz": "(Fortsetzung) Dann könnten in den Dreißigerjahren Bäum",
+  "sek": 2.64,
+  "zeigt": "Plantage: viele Lücken, kleinere Bäume",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 182,
+  "t0": 598.25
+ },
+ {
+  "satz": "Drittens: In Georgien fällt die Ernte mehrere Jahre hintereinander schlecht aus.",
+  "sek": 2.44,
+  "zeigt": "Szenario 3: die Berge Georgiens – Missernten mehrere Jahre",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 184,
+  "t0": 600.89
+ },
+ {
+  "satz": "(Fortsetzung) Drittens: In Georgien fällt die Ernte me",
+  "sek": 2.44,
+  "zeigt": "Szenario 3: die Berge Georgiens – Missernten mehrere Jahre",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 184,
+  "t0": 603.33
+ },
+ {
+  "satz": "Dann würde der Samen knapp. Und die Lücke käme 10 Jahre später bei dir an.",
+  "sek": 2.5,
+  "zeigt": "Baumschule mit leeren Beeten",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 185,
+  "t0": 605.77
+ },
+ {
+  "satz": "(Fortsetzung) Dann würde der Samen knapp. Und die Lück",
+  "sek": 2.5,
+  "zeigt": "Baumschule mit leeren Beeten",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 185,
+  "t0": 608.27
+ },
+ {
+  "satz": "Welches Szenario kommt, entscheidet sich nicht am Verkaufsstand.",
+  "sek": 3.76,
+  "zeigt": "Das Feld im Sauerland – hier entscheidet es sich",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:szenario",
+  "i": 187,
+  "t0": 610.77
+ },
+ {
+  "satz": "Sondern auf dem Feld und im Wald.",
+  "sek": 2.32,
+  "zeigt": "Echter Clip: Bergwald in Georgien – und im Wald",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 188,
+  "t0": 614.53
+ },
+ {
+  "satz": "Ein bisschen mitentscheiden kannst du trotzdem. Wer direkt beim Erzeuger kauft, lässt den Zwischenhandel weg.",
+  "sek": 2.94,
+  "zeigt": "Am Stand: direkt beim Erzeuger kaufen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 189,
+  "t0": 616.85
+ },
+ {
+  "satz": "(Fortsetzung) Ein bisschen mitentscheiden kannst du tr",
+  "sek": 2.94,
+  "zeigt": "Am Stand: direkt beim Erzeuger kaufen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 189,
+  "t0": 619.79
+ },
+ {
+  "satz": "Und du? Echter Baum, Plastikbaum oder gar keiner? Schreib es in die Kommentare.",
+  "sek": 2.76,
+  "zeigt": "Dein Wohnzimmer mit Baum – schreib es in die Kommentare",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 191,
+  "t0": 622.73
+ },
+ {
+  "satz": "(Fortsetzung) Und du? Echter Baum, Plastikbaum oder ga",
+  "sek": 2.76,
+  "zeigt": "Dein Wohnzimmer mit Baum – schreib es in die Kommentare",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 191,
+  "t0": 625.49
+ },
+ {
+  "satz": "Und wenn du mehr Systeme verstehen willst, abonniere Unterbau.",
+  "sek": 4.08,
+  "zeigt": "Die Modellstadt bei Nacht – abonniere Unterbau",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 194,
+  "t0": 628.25
+ },
+ {
+  "satz": "Nächsten September im Tlugi-Wald.",
+  "sek": 2.38,
+  "zeigt": "September im Tlugi-Wald, der Hang in der Abendsonne",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 195,
+  "t0": 632.33
+ },
+ {
+  "satz": "Wieder klettert ein Mann in die Spitze einer Tanne.",
+  "sek": 2.96,
+  "zeigt": "Wieder klettert ein Mann in die Spitze – diesmal mit Gurt",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 196,
+  "t0": 634.71
+ },
+ {
+  "satz": "Wenn du in diesen Tagen die Spitze auf deinen Baum steckst, denk an ihn.",
+  "sek": 4.16,
+  "zeigt": "Die Spitze wird auf deinen Baum gesteckt, die Lichter gehen an",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 197,
+  "t0": 637.67
+ },
+ {
+  "satz": "Dort oben hat alles angefangen. Das war Unterbau.",
+  "sek": 3.34,
+  "zeigt": "Rückflug: die Berge des Kaukasus mit den hohen Tannen",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 198,
+  "t0": 641.83
+ },
+ {
+  "satz": "(Fortsetzung) Dort oben hat alles angefangen. Das war ",
+  "sek": 3.34,
+  "zeigt": "Rückflug: die Berge des Kaukasus mit den hohen Tannen",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 198,
+  "t0": 645.17
+ }
+]

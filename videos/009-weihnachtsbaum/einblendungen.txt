@@ -1,0 +1,144 @@
+   0.0s Einblendung: über 30 m hoch – für deinen Weihnachtsbaum
+   4.2s Einblendung: ohne Gurt
+   5.5s Einblendung: Georgien · September 2019
+   9.7s Einblendung: Zapfen = Samen für Weihnachtsbäume
+  11.9s Grafik counter: {"label": "ZWEI METER NORDMANNTANNE", "value": 66, "prefix": "bis ", "suffix": " €", "caption": "Preis 2026 laut Branchenverbänden", "items": "tree"}
+  16.0s Einblendung: Was bekommt dieser Mann?
+  18.0s Einblendung: bezahlt pro Kilo Zapfen
+  20.2s Grafik bars: {"label": "BÄUME PRO STUNDE", "unit": "", "bars": [["mit Sicherung", 1, false], ["ohne Sicherung", 3, true]]}
+  27.8s Grafik map: {"label": "SAMEN FÜR EUROPAS NORDMANNTANNEN", "view": [25, 48, 900], "pins": [{"lonlat": [43.1, 42.55], "label": "Ratscha"}, {"lonlat": [9.4, 56.0], "label": "Dänemark"}, {"lonlat": [8.3, 51.2], "label": "Sauerland"}], "counter": {"value": 80, "suffix": " %", "prefix": "bis ", "label": "der Samen aus Georgien (Schätzung)"}}
+  33.3s Einblendung: 1 · Der Weg deines Baums
+  36.6s Einblendung: 2 · Wer an ihm verdient
+  38.1s Einblendung: 3 · Warum er knapper werden könnte
+  40.9s Einblendung: Szene nachgestellt
+  42.9s Bildschirm/Dokument: doc_quellen.png
+  45.2s Bildschirm/Dokument: doc_quellen.png
+  47.5s Karte: WER AN DEINEM WEIHNACHTSBAUM WIRKLICH VERDIENT / UNTERBAU
+  52.1s Karte: KAPITEL 1 / Der Mann im Baum
+  63.0s Einblendung: Tlugi-Wald · Region Ratscha
+  66.4s Grafik counter: {"label": "TLUGI-WALD", "value": 5000, "suffix": " ha", "caption": "Tannen hoch im Kaukasus", "items": "tree"}
+  70.6s Einblendung: Ernte: 2–3 Wochen im September
+  73.4s Einblendung: Hunderte Saisonkräfte
+  76.4s Einblendung: Lohn: pro Kilo Zapfen
+  78.8s Grafik counter: {"label": "LOHN 2019", "value": 2.5, "dec": 1, "prefix": "1 – ", "suffix": " Lari", "caption": "pro Kilo Zapfen · grob 30–80 Cent", "items": "cone"}
+  85.3s Einblendung: ohne Gurt: dreimal so schnell
+  93.1s Einblendung: Ratscha · 1990er Jahre
+  98.1s Einblendung: ≈ 45 m
+ 102.1s Einblendung: Er überlebt nicht.
+ 103.3s Grafik flip: {"front": {"icon": "person", "title": "1990er"}, "back": {"title": "Tote: 1990er · 2001 · 2011", "sub": "keine offizielle Statistik (Guardian 2019)"}, "at": 1.6}
+ 110.2s Bildschirm/Dokument: doc_statistik.png
+ 112.1s Einblendung: Initiative aus Dänemark: Fair Trees
+ 116.9s Einblendung: 5 Tage Kletterkurs · Gurt · Seil · Prüfung
+ 122.9s Einblendung: Krankenversicherung für die Familie
+ 126.3s Grafik bars: {"label": "LARI PRO KILO ZAPFEN (2019)", "unit": "", "bars": [["üblich", 2.5, false], ["Fair Trees", 5, true]]}
+ 131.2s Einblendung: das Doppelte bis Fünffache
+ 136.3s Grafik flip: {"front": {"icon": "tree", "title": "Nordmanntanne?"}, "back": {"title": "Alexander von Nordmann", "sub": "finnischer Naturforscher · fand sie 1836/37 im heutigen Georgien"}, "at": 1.8}
+ 140.4s Einblendung: Fund 1836/37 · heutiges Georgien
+ 145.2s Einblendung: im Kaukasus: bis 60 m · bis 700 Jahre
+ 150.9s Einblendung: dein Baum: ≈ 10 Jahre
+ 156.1s Einblendung: ab jetzt wird jedes Kilo wertvoller
+ 159.4s Karte: KAPITEL 2 / Zehn Jahre bis zu dir
+ 166.5s Grafik flow: {"label": "VOM ZAPFEN ZUM SAMEN", "nodes": [{"icon": "cone", "label": "7–10 kg Zapfen"}, {"icon": "gear", "label": "trocknen · ausklopfen"}, {"icon": "doc", "label": "1 kg Samen ≈ 13.000 Stück"}], "packet": "doc"}
+ 170.6s Einblendung: Pflücker: grob 2–8 € je kg Samen (eigene Rechnung)
+ 175.1s Grafik bars: {"label": "EIN KILO NORDMANN-SAMEN", "unit": " €", "bars": [["Pflücker (grob)", 8, false], ["Saatgutfirma 2019", 125, true]]}
+ 181.5s Einblendung: mindestens das 15-Fache
+ 183.6s Einblendung: > 80 % nach Dänemark
+ 188.0s Anzeigetafel: COUNTDOWN → 10 JAHRE
+ 191.3s Einblendung: Jahr 1: Baumschule
+ 193.5s Grafik grid: {"label": "KEIMFÄHIGKEIT", "n": 30, "icon": "tree", "value": 33, "prefix": "≈ ", "suffix": " %", "caption": "höchstens etwa jeder dritte Samen keimt", "count": 20}
+ 197.7s Einblendung: Jahr 3–4: Sämlinge
+ 202.1s Einblendung: Sauerland · wichtigstes Anbaugebiet Europas (Land NRW)
+ 208.4s Grafik bars: {"label": "WEIHNACHTSBAUM-FLÄCHE", "unit": " ha", "bars": [["Baden-Württemberg", 2550, false], ["Sauerland", 18000, true]]}
+ 213.8s Einblendung: über 7.000 Bäumchen pro Hektar
+ 217.6s Einblendung: Hessen: Hirsche fraßen ≈ 7.000 Bäumchen
+ 232.5s Grafik flip: {"front": {"icon": "tree", "title": "blinder Passagier?"}, "back": {"title": "Tannentrieblaus", "sub": "kam in den 1840ern mit der Nordmanntanne nach Europa"}, "at": 1.6}
+ 238.6s Einblendung: in Plantagen erlaubt: Insektengift
+ 242.3s Einblendung: BUND-Test 2020: 23 Bäume
+ 246.0s Grafik grid: {"label": "BUND-TEST 2020", "n": 23, "icon": "tree", "value": 14, "suffix": " von 23", "caption": "Bäume mit Pestizid-Rückständen", "count": 14}
+ 250.2s Einblendung: fast 2 von 3 Bäumen
+ 252.3s Bildschirm/Dokument: doc_lwl.png
+ 255.9s Bildschirm/Dokument: doc_lwl.png
+ 259.5s Einblendung: ab Jahr 5: Spezialzange
+ 265.3s Grafik flow: {"label": "DIE SPEZIALZANGE", "nodes": [{"icon": "tree", "label": "Spitze wächst zu schnell"}, {"icon": "gear", "label": "Zange unterbricht den Saftstrom"}, {"icon": "tree", "label": "Baum wächst gleichmäßig"}], "packet": "doc"}
+ 272.4s Einblendung: nur ≈ 2 von 3 Bäumen in den Verkauf
+ 276.4s Einblendung: August: Händler markieren
+ 281.7s Anzeigetafel: JAHR 10 → MITTE NOVEMBER
+ 287.1s Einblendung: 10 Jahre Arbeit
+ 296.3s Karte: KAPITEL 3 / Das Preisschild
+ 300.8s Einblendung: Dezember
+ 302.8s Bildschirm/Dokument: scr_preis66.png
+ 305.1s Bildschirm/Dokument: scr_preis66.png
+ 307.5s Einblendung: Discounter 2025: 1,75–2 m für 24,99 €
+ 312.9s Grafik bars: {"label": "2 METER NORDMANN (2025)", "unit": " €", "bars": [["Richtpreis Verband", 50, false], ["Discounter", 25, true]]}
+ 320.7s Bildschirm/Dokument: scr_aufteilung.png
+ 320.7s Bildschirm/Dokument: scr_feld.png
+ 320.7s Bildschirm/Dokument: scr_stand.png
+ 323.1s Bildschirm/Dokument: scr_aufteilung.png
+ 323.1s Bildschirm/Dokument: scr_feld.png
+ 323.1s Bildschirm/Dokument: scr_stand.png
+ 325.4s Einblendung: Dänemark
+ 328.0s Grafik counter: {"label": "DÄNISCHER ERZEUGER 2024", "value": 12, "prefix": "≈ ", "suffix": " €", "caption": "pro Baum im Schnitt · alle Größen (91 Kronen)", "items": "tree"}
+ 335.2s Bildschirm/Dokument: scr_vergleich.png
+ 338.4s Grafik flow: {"label": "VOM FELD INS WOHNZIMMER", "nodes": [{"icon": "tree", "label": "Feld"}, {"icon": "truck", "label": "Lastwagen"}, {"icon": "store", "label": "Großhandel"}, {"icon": "money", "label": "Stand · Verkäufer"}, {"icon": "doc", "label": "Steuern"}], "packet": "money"}
+ 347.5s Grafik counter: {"label": "IMPORT 2025", "value": 2, "prefix": "≈ ", "suffix": " Mio.", "caption": "Weihnachtsbäume · 92 % aus Dänemark (Destatis)", "items": "tree"}
+ 353.8s Einblendung: wohl vielfach: Georgien
+ 362.9s Anzeigetafel: PREIS PRO METER → 2009 → 2026
+ 364.8s Grafik bars: {"label": "NORDMANNTANNE · PREIS PRO METER (OBERGRENZE)", "unit": " €", "bars": [["2009", 21, false], ["2026", 33, true]]}
+ 369.6s Bildschirm/Dokument: doc_1521.png
+ 372.0s Bildschirm/Dokument: doc_1521.png
+ 374.5s Grafik flip: {"front": {"icon": "tree", "title": "Älteste Spur?"}, "back": {"title": "Schlettstadt 1521", "sub": "21. Dezember: Die Stadt bezahlt Förster, die Tannen zu bewachen"}, "at": 1.8}
+ 379.7s Einblendung: Förster bewachen die Tannen
+ 385.1s Grafik bars: {"label": "ÜBERSCHUSS PRO HEKTAR UND JAHR (SCHÄTZUNG 2015)", "unit": " €", "bars": [["Acker / Wiese", 1000, false], ["Weihnachtsbäume", 3000, true]]}
+ 392.4s Einblendung: Acker/Wiese: höchstens ⅓
+ 395.4s Anzeigetafel: GELD ERST → NACH 10 JAHREN
+ 400.4s Einblendung: Dänemark: ≈ 100 Erzeuger weniger pro Jahr
+ 410.2s Karte: KAPITEL 4 / Ein Zwanzigtausendstel
+ 414.7s Einblendung: Szene nachgestellt
+ 416.5s Einblendung: 10 kg von diesem Baum
+ 422.3s Grafik bars: {"label": "ZAPFEN PRO BAUM", "unit": " kg", "bars": [["2018", 30, false], ["2019", 10, true]]}
+ 428.5s Einblendung: Fair Trees 2019: Ernte abgesagt
+ 433.5s Einblendung: Georgien · 2009
+ 437.6s Einblendung: 2009: zu spät versteigert, früher Winter
+ 446.9s Einblendung: Sommer 2018
+ 450.9s Einblendung: bis zu 100 % der Frühjahrspflanzungen
+ 453.1s Einblendung: Sachsen 2018: ≈ 45 %
+ 457.3s Anzeigetafel: 2018 → 2026
+ 458.8s Grafik grid: {"label": "DÜRRE 2026 · BW UND HESSEN", "n": 10, "icon": "tree", "value": 9, "prefix": "bis ", "suffix": " von 10", "caption": "handgepflanzten Jungbäumen vertrocknet", "count": 9}
+ 467.8s Anzeigetafel: HEUTE VERTROCKNET → FEHLT IN 7–9 JAHREN
+ 470.1s Anzeigetafel: HEUTE VERTROCKNET → FEHLT IN 7–9 JAHREN
+ 472.5s Einblendung: Hochrechnung: Lücke der 2030er
+ 477.1s Bildschirm/Dokument: doc_planb.png
+ 480.8s Bildschirm/Dokument: doc_planb.png
+ 484.5s Einblendung: blühen erst nach 8–10 Jahren
+ 487.9s Einblendung: Tests: nur mittelmäßig
+ 490.9s Einblendung: Ratscha-Tanne: Herkunftsschutz 2020 geplant
+ 501.1s Bildschirm/Dokument: scr_rechnen.png
+ 501.1s Bildschirm/Dokument: scr_kilo.png
+ 501.1s Bildschirm/Dokument: scr_baeume.png
+ 502.5s Grafik flow: {"label": "1 KILO SAMEN", "nodes": [{"icon": "doc", "label": "≈ 13.000 Samen"}, {"icon": "tree", "label": "höchstens 1/3 keimt"}, {"icon": "store", "label": "2 von 3 verkauft"}, {"icon": "tree", "label": "≈ 2.500 Bäume"}], "packet": "doc"}
+ 507.0s Einblendung: ⅓ keimt · ⅔ verkauft
+ 511.7s Einblendung: Pflücker: 2–8 € für dieses Kilo
+ 515.3s Grafik counter: {"label": "PFLÜCKER-ANTEIL PRO WEIHNACHTSBAUM", "value": 0.3, "dec": 1, "prefix": "0,1 – ", "suffix": " Cent", "caption": "eigene, grobe Rechnung", "items": "cone"}
+ 521.7s Grafik flip: {"front": {"icon": "money", "title": "66 €"}, "back": {"title": "< 1/20.000", "sub": "bekommt der Mann im Baum"}, "at": 1.4}
+ 527.2s Grafik grid: {"label": "20.000 BÄUME", "n": 200, "icon": "tree", "value": 1, "caption": "erst dann kommt bei ihm der Preis von einem an", "count": 199}
+ 532.6s Einblendung: Bericht 2010: ≈ 1.000 € in einem guten Jahr
+ 545.8s Grafik flow: {"label": "WENN DIE KETTE REISST", "nodes": [{"icon": "cone", "label": "keine Zapfen"}, {"icon": "doc", "label": "keine Samen"}, {"icon": "tree", "label": "keine Sämlinge"}, {"icon": "store", "label": "in 10 Jahren keine Bäume"}], "packet": "doc", "branch": {"after": 0, "label": "Ernte fällt aus"}}
+ 556.0s Karte: KAPITEL 5 / Was jetzt?
+ 560.5s Bildschirm/Dokument: scr_pfluecker.png
+ 560.5s Bildschirm/Dokument: scr_bauer.png
+ 560.5s Bildschirm/Dokument: scr_handel.png
+ 564.8s Bildschirm/Dokument: scr_pfluecker.png
+ 564.8s Bildschirm/Dokument: scr_bauer.png
+ 564.8s Bildschirm/Dokument: scr_handel.png
+ 574.8s Einblendung: Fun Fact: bis 2 Liter Wasser am Tag
+ 582.0s Grafik stack: {"label": "DREI SZENARIEN", "cards": [["1", "alles bleibt"], ["2", "mehr Dürrejahre"], ["3", "Missernten in Georgien"]], "symbol": "3", "question": "Was kommt?"}
+ 586.2s Einblendung: 1 · Preise steigen weiter: +1–3 € pro Meter
+ 592.7s Einblendung: 2 · mehr Dürrejahre
+ 595.6s Einblendung: Bäume fehlen in den 2030ern
+ 600.9s Einblendung: 3 · Missernten in Georgien
+ 605.8s Einblendung: Samen knapp → Lücke 10 Jahre später
+ 616.8s Bildschirm/Dokument: scr_erzeuger.png
+ 619.8s Bildschirm/Dokument: scr_erzeuger.png
+ 622.7s Einblendung: Echter Baum, Plastik oder keiner?
+ 628.2s Einblendung: Unterbau abonnieren
+ 632.3s Einblendung: nächster September · Tlugi-Wald
