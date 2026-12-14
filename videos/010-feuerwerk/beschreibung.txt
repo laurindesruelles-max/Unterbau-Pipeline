@@ -1,0 +1,60 @@
+Fast 200 Millionen Euro in drei Tagen – und 98 % der Einfuhren kommen aus China. Wir folgen einer Batterie von der Fabrik in Liuyang bis in deine Straße: Wer verdient daran, wer zahlt die Rechnung?
+
+Kapitel
+0:00 Ein Regal voller Raketen
+0:49 Die Stadt des Feuerwerks
+2:30 Gefährliche Fracht
+4:28 Drei Tage Geld
+6:56 Die Rechnung nach Mitternacht
+8:33 Wer verdient?
+
+Szenen mit „unserer Batterie“ nachgestellt. Eine offizielle Preisaufteilung gibt es nicht; „jeder achte Euro“ (17 von 136 Mio. €) und „16 Cent je Euro“ (19 % MwSt. brutto) sind eigene Rechnungen. „Letztes Silvester“ = 2025/26. Beide Umfragen von Interessengruppen beauftragt. Stand: 12/2026. Modellwelt und Grafiken selbst gebaut; Stimme KI-generiert, Thumbnail-Motiv mit KI erstellt. Clips: Pixabay Content License. Keine Verbindung zu genannten Firmen. Geräusche: CC0 und „fireworks_2009_distant.wav“ von matucha (CC BY): https://freesound.org/people/matucha/sounds/115546
+
+Quellen
+Kaltstart + Liuyang
+- Destatis: https://www.finanznachrichten.de/nachrichten-2026-11/70211554-98-der-feuerwerk-importe-im-jahr-2025-kamen-aus-china-007.htm
+- bvpk: https://www.bvpk.org/pm-24-11-2026-bvpk-erwartet-konsolidierung-der-importmengen-von-feuerwerk-2026/
+- VPI: https://www.verbaende.com/news/pressemitteilung/silvesterfeuerwerk-umsatz-auf-hohem-niveau-172479/
+- Provinzregierung Hunan: https://www.enghunan.gov.cn/hneng/News/Localnews/202502/t20250208_33581500.html
+- China Daily: https://global.chinadaily.com.cn/a/202603/11/WS69b0ca53a310d6866eb3d281.html
+- AP/WTOP: https://wtop.com/world/2026/05/the-death-toll-from-an-explosion-at-a-fireworks-plant-in-china-rises-to-37/
+- The Peninsula: https://thepeninsulaqatar.com/article/06/05/2026/chinese-province-suspends-fireworks-production-after-factory-blast-kills-26
+- LMU München: https://www.lmu.de/de/die-lmu/struktur/zentrale-universitaetsverwaltung/presse-und-kommunikation-puk/press-room/pressemitteilung/strahlendes-blau-5a4f4709.html
+- TÜV Nord: https://www.tuev-nord.de/de/wissen/explore/wie-funktioniert-feuerwerk/
+
+Gefährliche Fracht
+- nord24: https://www.nord24.de/bremerhaven/500-container-voller-feuerwerk-so-ruestet-sich-comet-fuer-silvester-178696.html
+- WirtschaftsWoche: https://www.wiwo.de/unternehmen/industrie/weco-pyrotechnik-feuerwerk-ist-fuer-uns-ein-hochrisiko-geschaeft/19192082.html
+- Hafen Hamburg: https://www.polizei.hamburg/resource/blob/1042920/83543f7ec21b763598305b78cbadc9c1/gefahrgut-und-brandschutzverordnung-hafen-hamburg-aktuelle-gesamtausgabe-data.pdf
+- EU-Kommission JRC: https://minerva.jrc.ec.europa.eu/en/shorturl/minerva/11_nov_10_incident_enschede_13_may_2000pdf
+- NOS: https://nos.nl/artikel/157088
+- Richtlinie 2003/105/EG: https://umwelt-online.de/recht/eu/00_04/03_105.htm
+
+Drei Tage Geld
+- § 22 1. SprengV: https://www.gesetze-im-internet.de/sprengv_1/__22.html
+- VPI: https://www.presseportal.de/pm/129041/5485330
+- taz/dpa: https://taz.de/Kurz-vor-Silvester/!6141228/
+- Markt und Mittelstand: https://www.marktundmittelstand.de/ratgeber/boellerboom-2025-milliardenfunken-moralkeule-machtfrage
+- DHBW: https://handel-dhbw.de/blogeintrag/feuerwerksverkauf/
+- Berliner Kurier: https://www.berliner-kurier.de/article/wegen-boeller-verbot-feuerwerk-fabrik-von-weco-steht-vor-dem-aus-171365
+- OVG Berlin-Brandenburg: https://www.berlin.de/gerichte/oberverwaltungsgericht/presse/pressemitteilungen/2020/pressemitteilung.1034652.php
+- IG BCE: https://igbce.de/igbce/feuerwerksbranche-unter-druck-201348
+- Ärzteblatt/DKG: https://www.aerzteblatt.de/themen/krankenhauseinweisungen/krankenhauser-in-silvesternachten-durch-feuerwerksverletzungen-stark-belastet-9440d151-b91a-4b6a-9306-ecc99bf22966
+
+Die Rechnung nach Mitternacht
+- Senat Berlin: https://www.berlin.de/sen/inneres/presse/pressemitteilungen/2026/pressemitteilung.1629620.php
+- epd/DOG: https://www.evangelisch.de/inhalte/261852/09-12-2026/augenaerzte-privates-feuerwerk-produziert-einfach-zu-viel-leid
+- UBA: https://www.umweltbundesamt.de/presse/pressemitteilungen/2050-tonnen-feinstaub-durch-feuerwerk-pro-jahr
+- ZfK: https://www.zfk.de/entsorgung/abfallwirtschaft/weniger-silvesterabfall-in-deutschlands-groessten-staedten
+
+Wer verdient?
+- NL Times: https://nltimes.nl/2026/05/09/dutch-government-unveils-eu100-million-compensation-fireworks-ban
+- ZDFheute: https://www.zdfheute.de/panorama/silvester-niederlande-gewalt-boeller-raketen-100.html
+- ZDFheute: https://www.zdfheute.de/politik/ausland/schweiz-referndum-volksabstimmung-boellerverbot-100.html
+- taz: https://taz.de/Polizeigewerkschaft-fordert-Boellerverbot/!6234744/
+- LTO: https://www.lto.de/recht/nachrichten/n/innenministerkonferenz-in-hamburg-drohnenabwehr-russland-abschiebung-afd-pruefverfahren-geheimnistraeger-boellerverbot
+- t-online/dpa: https://www.t-online.de/nachrichten/panorama/buntes-kurioses/id_101558102/boellern-nein-danke-oder-oefter-endlosstreit-geht-weiter.html
+
+Verbieten oder Tradition? Schreib es in die Kommentare.
+
+#Silvester #Feuerwerk #Unterbau

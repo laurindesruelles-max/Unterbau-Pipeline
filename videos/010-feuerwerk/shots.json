@@ -1,0 +1,3315 @@
+[
+{
+"id": "s000",
+"set": "sm_total",
+"cam": {
+"loc": [
+7599.88,
+-7.625,
+2.2674999999999996
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 1
+},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s001",
+"set": "sm_schild",
+"cam": {
+"loc": [
+7599.8,
+-3.2,
+2.2
+],
+"tgt": [
+7600,
+2.6,
+2.6
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_schild"
+]
+},
+{
+"id": "s003",
+"set": "sm_nah",
+"cam": {
+"loc": [
+7601.275,
+-2.4,
+1.4325
+],
+"tgt": [
+7600,
+1.4,
+0.9
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_regal"
+]
+},
+{
+"id": "s005",
+"set": "li_total",
+"cam": {
+"loc": [
+6968.0125,
+-45.93,
+18.885
+],
+"tgt": [
+7000,
+14,
+1.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk",
+"fab_explo"
+]
+},
+{
+"id": "s006",
+"set": "li_explo",
+"cam": {
+"loc": [
+7004.0725,
+-33.88,
+8.9825
+],
+"tgt": [
+7005,
+20,
+9
+],
+"lens": 26
+},
+"A": {
+"explo": 0,
+"fab_licht": 1
+},
+"B": {
+"explo": 1,
+"fab_licht": 0.3
+},
+"anchors": [
+"fab_explo"
+]
+},
+{
+"id": "s007",
+"set": "li_explo",
+"cam": {
+"loc": [
+7004.0725,
+-33.88,
+8.9825
+],
+"tgt": [
+7005,
+20,
+9
+],
+"lens": 26
+},
+"A": {
+"explo": 1,
+"fab_licht": 0.3
+},
+"B": null,
+"anchors": [
+"fab_explo"
+]
+},
+{
+"id": "s009",
+"set": "hf_total",
+"cam": {
+"loc": [
+7125.0075,
+-74.9625,
+34.1175
+],
+"tgt": [
+7200,
+2,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_schiff",
+"hf_gefahr"
+]
+},
+{
+"id": "s010",
+"set": "wb_total",
+"cam": {
+"loc": [
+7100.945,
+-1.805,
+1.435
+],
+"tgt": [
+7100,
+0,
+0.92
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"fb_batt",
+"fb_label"
+]
+},
+{
+"id": "s011",
+"set": "sm_nah",
+"cam": {
+"loc": [
+7601.455,
+-2.3899999999999997,
+1.6675
+],
+"tgt": [
+7600,
+1.4,
+0.9
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_regal"
+]
+},
+{
+"id": "s012",
+"set": "st_total",
+"cam": {
+"loc": [
+7677.8975,
+-2.505,
+1.8900000000000001
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1,
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s014",
+"set": "doc_total",
+"cam": {
+"loc": [
+7901.4,
+-1.6,
+1.55
+],
+"tgt": [
+7900,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s015",
+"set": "st_himmel",
+"cam": {
+"loc": [
+7697.895,
+-1.5,
+1.6525
+],
+"tgt": [
+7700,
+18,
+26
+],
+"lens": 20
+},
+"A": {
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_himmel"
+]
+},
+{
+"id": "s016",
+"set": "li_total",
+"cam": {
+"loc": [
+6967.9075,
+-46.0625,
+19.08
+],
+"tgt": [
+7000,
+14,
+1.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk",
+"fab_explo"
+]
+},
+{
+"id": "s017",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s018",
+"set": "li_werk",
+"cam": {
+"loc": [
+6996.7725,
+-4.6575,
+1.8925
+],
+"tgt": [
+6995,
+2,
+1.1
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk"
+]
+},
+{
+"id": "s019",
+"set": "li_werk",
+"cam": {
+"loc": [
+6996.7725,
+-4.6575,
+1.8925
+],
+"tgt": [
+6995,
+2,
+1.1
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk"
+]
+},
+{
+"id": "s020",
+"set": "li_total",
+"cam": {
+"loc": [
+6968.0175,
+-45.915,
+19.09
+],
+"tgt": [
+7000,
+14,
+1.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk",
+"fab_explo"
+]
+},
+{
+"id": "s023",
+"set": "li_tisch",
+"cam": {
+"loc": [
+6993.15,
+0.5,
+1.5
+],
+"tgt": [
+6994.1,
+2.2,
+0.88
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk"
+]
+},
+{
+"id": "s024",
+"set": "li_kartons",
+"cam": {
+"loc": [
+7000.5575,
+-7.5825,
+2.0475
+],
+"tgt": [
+7004,
+-2.5,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_kartons"
+]
+},
+{
+"id": "s027",
+"set": "wb_nah",
+"cam": {
+"loc": [
+7100.35,
+-1.0,
+1.25
+],
+"tgt": [
+7100,
+0,
+0.92
+],
+"lens": 36
+},
+"A": {
+"cut": 0
+},
+"B": {
+"cut": 1
+},
+"anchors": [
+"fb_innen"
+]
+},
+{
+"id": "s030",
+"set": "li_tisch",
+"cam": {
+"loc": [
+6993.15,
+0.5,
+1.5
+],
+"tgt": [
+6994.1,
+2.2,
+0.88
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk"
+]
+},
+{
+"id": "s032",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s033",
+"set": "li_total",
+"cam": {
+"loc": [
+6968.0475,
+-46.0525,
+18.9575
+],
+"tgt": [
+7000,
+14,
+1.5
+],
+"lens": 30
+},
+"A": {
+"explo": 0
+},
+"B": {
+"explo": 1,
+"fab_licht": 0.3
+},
+"anchors": [
+"fab_werk",
+"fab_explo"
+]
+},
+{
+"id": "s034",
+"set": "li_explo",
+"cam": {
+"loc": [
+7004.085,
+-34.035,
+8.9725
+],
+"tgt": [
+7005,
+20,
+9
+],
+"lens": 26
+},
+"A": {
+"explo": 1,
+"fab_licht": 0.3
+},
+"B": null,
+"anchors": [
+"fab_explo"
+]
+},
+{
+"id": "s036",
+"set": "li_werk",
+"cam": {
+"loc": [
+6996.7525000000005,
+-4.6425,
+2.005
+],
+"tgt": [
+6995,
+2,
+1.1
+],
+"lens": 30
+},
+"A": {
+"fab_licht": 0.5
+},
+"B": null,
+"anchors": [
+"fab_werk"
+]
+},
+{
+"id": "s037",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s040",
+"set": "li_kartons",
+"cam": {
+"loc": [
+7000.4275,
+-7.4975,
+1.8825
+],
+"tgt": [
+7004,
+-2.5,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_kartons"
+]
+},
+{
+"id": "s041",
+"set": "wb_label",
+"cam": {
+"loc": [
+7100.12,
+-1.45,
+1.05
+],
+"tgt": [
+7100,
+0,
+0.93
+],
+"lens": 40
+},
+"A": {},
+"B": null,
+"anchors": [
+"fb_label"
+]
+},
+{
+"id": "s042",
+"set": "karte_nl",
+"cam": {
+"loc": [
+-2.832,
+191.174,
+16.216
+],
+"tgt": [
+-2.5,
+202,
+0
+],
+"lens": 34
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s043",
+"set": "hf_total",
+"cam": {
+"loc": [
+7125.035,
+-75.115,
+34.0
+],
+"tgt": [
+7200,
+2,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_schiff",
+"hf_gefahr"
+]
+},
+{
+"id": "s044",
+"set": "hf_total",
+"cam": {
+"loc": [
+7125.035,
+-75.115,
+34.0
+],
+"tgt": [
+7200,
+2,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_schiff",
+"hf_gefahr"
+]
+},
+{
+"id": "s045",
+"set": "hf_container",
+"cam": {
+"loc": [
+7220.5,
+0.8,
+2.3
+],
+"tgt": [
+7224.5,
+8.0,
+1.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_label",
+"hf_gefahr"
+]
+},
+{
+"id": "s046",
+"set": "hf_container",
+"cam": {
+"loc": [
+7220.5,
+0.8,
+2.3
+],
+"tgt": [
+7224.5,
+8.0,
+1.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_label",
+"hf_gefahr"
+]
+},
+{
+"id": "s047",
+"set": "hf_container",
+"cam": {
+"loc": [
+7220.5,
+0.8,
+2.3
+],
+"tgt": [
+7224.5,
+8.0,
+1.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_label",
+"hf_gefahr"
+]
+},
+{
+"id": "s049",
+"set": "see_total",
+"cam": {
+"loc": [
+7205.105,
+-69.8925,
+21.9675
+],
+"tgt": [
+7300,
+0,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"see_schiff"
+]
+},
+{
+"id": "s051",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s052",
+"set": "see_nah",
+"cam": {
+"loc": [
+7230.0125,
+-23.9775,
+5.055
+],
+"tgt": [
+7275,
+0,
+8
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"see_schiff"
+]
+},
+{
+"id": "s054",
+"set": "karte_de",
+"cam": {
+"loc": [
+-1.156,
+189.006,
+14.09
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s055",
+"set": "hf_kran",
+"cam": {
+"loc": [
+7165.9475,
+-46.105,
+7.015
+],
+"tgt": [
+7186,
+-4,
+20
+],
+"lens": 24
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_schiff"
+]
+},
+{
+"id": "s056",
+"set": "hf_kran",
+"cam": {
+"loc": [
+7165.9475,
+-46.105,
+7.015
+],
+"tgt": [
+7186,
+-4,
+20
+],
+"lens": 24
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_schiff"
+]
+},
+{
+"id": "s057",
+"set": "karte_nl",
+"cam": {
+"loc": [
+-2.784,
+191.18,
+15.802
+],
+"tgt": [
+-2.5,
+202,
+0
+],
+"lens": 34
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s058",
+"set": "en_total",
+"cam": {
+"loc": [
+7330.0975,
+-95.065,
+55.0175
+],
+"tgt": [
+7400,
+0,
+0
+],
+"lens": 30
+},
+"A": {
+"day": 0.7,
+"enschede": 0
+},
+"B": null,
+"anchors": [
+"en_lager",
+"en_viertel"
+]
+},
+{
+"id": "s059",
+"set": "en_lager",
+"cam": {
+"loc": [
+7373.9225,
+-38.045,
+11.88
+],
+"tgt": [
+7397,
+0,
+3
+],
+"lens": 30
+},
+"A": {
+"day": 0.7,
+"enschede": 0
+},
+"B": {
+"day": 0.7,
+"enschede": 1
+},
+"anchors": [
+"en_lager",
+"fw_blau"
+]
+},
+{
+"id": "s061",
+"set": "en_fw",
+"cam": {
+"loc": [
+7377.9325,
+-26.1225,
+4.1825
+],
+"tgt": [
+7396,
+-8,
+2.5
+],
+"lens": 28
+},
+"A": {
+"day": 0.7,
+"enschede": 1
+},
+"B": {
+"day": 0.7,
+"enschede": 2
+},
+"anchors": [
+"fw_blau",
+"en_lager"
+]
+},
+{
+"id": "s062",
+"set": "en_total",
+"cam": {
+"loc": [
+7330.005,
+-94.915,
+54.98
+],
+"tgt": [
+7400,
+0,
+0
+],
+"lens": 30
+},
+"A": {
+"day": 0.7,
+"enschede": 1
+},
+"B": {
+"day": 0.7,
+"enschede": 2
+},
+"anchors": [
+"en_lager",
+"en_viertel"
+]
+},
+{
+"id": "s064",
+"set": "en_fw",
+"cam": {
+"loc": [
+7378.1225,
+-26.095,
+4.075
+],
+"tgt": [
+7396,
+-8,
+2.5
+],
+"lens": 28
+},
+"A": {
+"day": 0.7,
+"enschede": 2
+},
+"B": null,
+"anchors": [
+"fw_blau",
+"en_lager"
+]
+},
+{
+"id": "s065",
+"set": "en_lager",
+"cam": {
+"loc": [
+7373.92,
+-37.9975,
+12.0375
+],
+"tgt": [
+7397,
+0,
+3
+],
+"lens": 30
+},
+"A": {
+"day": 0.7,
+"enschede": 2
+},
+"B": null,
+"anchors": [
+"en_lager",
+"fw_blau"
+]
+},
+{
+"id": "s067",
+"set": "li_kartons",
+"cam": {
+"loc": [
+7000.5425,
+-7.585,
+1.985
+],
+"tgt": [
+7004,
+-2.5,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_kartons"
+]
+},
+{
+"id": "s068",
+"set": "wb_label",
+"cam": {
+"loc": [
+7100.12,
+-1.45,
+1.05
+],
+"tgt": [
+7100,
+0,
+0.93
+],
+"lens": 40
+},
+"A": {},
+"B": null,
+"anchors": [
+"fb_label"
+]
+},
+{
+"id": "s069",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s070",
+"set": "karte_nl",
+"cam": {
+"loc": [
+-2.928,
+190.91,
+16.012
+],
+"tgt": [
+-2.5,
+202,
+0
+],
+"lens": 34
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s071",
+"set": "doc_total",
+"cam": {
+"loc": [
+7901.4,
+-1.6,
+1.55
+],
+"tgt": [
+7900,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s072",
+"set": "doc_total",
+"cam": {
+"loc": [
+7901.4,
+-1.6,
+1.55
+],
+"tgt": [
+7900,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s073",
+"set": "wb_total",
+"cam": {
+"loc": [
+7100.92,
+-1.6524999999999999,
+1.3499999999999999
+],
+"tgt": [
+7100,
+0,
+0.92
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"fb_batt",
+"fb_label"
+]
+},
+{
+"id": "s074",
+"set": "wb_label",
+"cam": {
+"loc": [
+7100.12,
+-1.45,
+1.05
+],
+"tgt": [
+7100,
+0,
+0.93
+],
+"lens": 40
+},
+"A": {},
+"B": null,
+"anchors": [
+"fb_label"
+]
+},
+{
+"id": "s076",
+"set": "wb_label",
+"cam": {
+"loc": [
+7100.12,
+-1.45,
+1.05
+],
+"tgt": [
+7100,
+0,
+0.93
+],
+"lens": 40
+},
+"A": {},
+"B": null,
+"anchors": [
+"fb_label"
+]
+},
+{
+"id": "s078",
+"set": "la_total",
+"cam": {
+"loc": [
+7512.105,
+-11.4075,
+4.5425
+],
+"tgt": [
+7496,
+0,
+4
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"la_regal",
+"la_schild"
+]
+},
+{
+"id": "s079",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s080",
+"set": "sm_total",
+"cam": {
+"loc": [
+7599.9925,
+-7.415,
+2.25
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s081",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s082",
+"set": "sm_total",
+"cam": {
+"loc": [
+7600.0175,
+-7.4925,
+2.2449999999999997
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"kunden": 0
+},
+"B": {
+"kunden": 1
+},
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s083",
+"set": "sm_schild",
+"cam": {
+"loc": [
+7599.8,
+-3.2,
+2.2
+],
+"tgt": [
+7600,
+2.6,
+2.6
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_schild"
+]
+},
+{
+"id": "s084",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s085",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s089",
+"set": "karte_de",
+"cam": {
+"loc": [
+-0.778,
+188.994,
+14.204
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s094",
+"set": "karte_de",
+"cam": {
+"loc": [
+-0.778,
+189.144,
+13.988
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s095",
+"set": "sm_total",
+"cam": {
+"loc": [
+7600.1075,
+-7.4875,
+2.26
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s096",
+"set": "sm_nah",
+"cam": {
+"loc": [
+7601.46,
+-2.4525,
+1.475
+],
+"tgt": [
+7600,
+1.4,
+0.9
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_regal"
+]
+},
+{
+"id": "s098",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s101",
+"set": "sm_total",
+"cam": {
+"loc": [
+7600.025,
+-7.555,
+2.4124999999999996
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 1,
+"kunden": 0
+},
+"B": {
+"regal": 0,
+"kunden": 0
+},
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s102",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s103",
+"set": "sm_schild",
+"cam": {
+"loc": [
+7599.8,
+-3.2,
+2.2
+],
+"tgt": [
+7600,
+2.6,
+2.6
+],
+"lens": 36
+},
+"A": {
+"regal": 0,
+"kunden": 0
+},
+"B": null,
+"anchors": [
+"fs_schild"
+]
+},
+{
+"id": "s105",
+"set": "kl_total",
+"cam": {
+"loc": [
+7806.955,
+-19.0125,
+4.1125
+],
+"tgt": [
+7800,
+3,
+3
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"kl_blau",
+"kl_tor"
+]
+},
+{
+"id": "s106",
+"set": "la_total",
+"cam": {
+"loc": [
+7511.9575,
+-11.5275,
+4.4575
+],
+"tgt": [
+7496,
+0,
+4
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"la_regal",
+"la_schild"
+]
+},
+{
+"id": "s107",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s108",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s109",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s112",
+"set": "karte_de",
+"cam": {
+"loc": [
+-0.904,
+189.024,
+13.94
+],
+"tgt": [
+-1,
+201,
+0
+],
+"lens": 36
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s114",
+"set": "kl_total",
+"cam": {
+"loc": [
+7807.01,
+-18.9,
+4.2275
+],
+"tgt": [
+7800,
+3,
+3
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"kl_blau",
+"kl_tor"
+]
+},
+{
+"id": "s115",
+"set": "kl_total",
+"cam": {
+"loc": [
+7807.01,
+-18.9,
+4.2275
+],
+"tgt": [
+7800,
+3,
+3
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"kl_blau",
+"kl_tor"
+]
+},
+{
+"id": "s116",
+"set": "kl_total",
+"cam": {
+"loc": [
+7807.01,
+-18.9,
+4.2275
+],
+"tgt": [
+7800,
+3,
+3
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"kl_blau",
+"kl_tor"
+]
+},
+{
+"id": "s118",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.246,
+-30.036,
+15.94
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.45
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s119",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s120",
+"set": "st_total",
+"cam": {
+"loc": [
+7677.92,
+-2.535,
+1.7650000000000001
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1
+},
+"B": null,
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s121",
+"set": "rathaus_uhr",
+"cam": {
+"loc": [
+0.6,
+4.0,
+1.4
+],
+"tgt": [
+0,
+7.5,
+2.0
+],
+"lens": 50
+},
+"A": {},
+"B": null,
+"anchors": [
+"uhr"
+]
+},
+{
+"id": "s122",
+"set": "st_total",
+"cam": {
+"loc": [
+7677.8975,
+-2.63,
+1.8675000000000002
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1
+},
+"B": null,
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s123",
+"set": "st_batt",
+"cam": {
+"loc": [
+7699.0,
+-5.7,
+0.75
+],
+"tgt": [
+7701.0,
+-4.0,
+0.35
+],
+"lens": 32
+},
+"A": {
+"zuend": 0
+},
+"B": null,
+"anchors": [
+"st_batt"
+]
+},
+{
+"id": "s125",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s126",
+"set": "st_total",
+"cam": {
+"loc": [
+7678.0075,
+-2.5300000000000002,
+1.795
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1,
+"boom": 0
+},
+"B": {
+"boom": 1
+},
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s127",
+"set": "st_himmel",
+"cam": {
+"loc": [
+7697.9125,
+-1.5,
+1.56
+],
+"tgt": [
+7700,
+18,
+26
+],
+"lens": 20
+},
+"A": {
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_himmel"
+]
+},
+{
+"id": "s129",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s130",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s135",
+"set": "st_himmel",
+"cam": {
+"loc": [
+7697.9425,
+-1.465,
+1.5775000000000001
+],
+"tgt": [
+7700,
+18,
+26
+],
+"lens": 20
+},
+"A": {
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_himmel"
+]
+},
+{
+"id": "s136",
+"set": "kl_total",
+"cam": {
+"loc": [
+7806.9975,
+-18.9,
+4.26
+],
+"tgt": [
+7800,
+3,
+3
+],
+"lens": 28
+},
+"A": {},
+"B": null,
+"anchors": [
+"kl_blau",
+"kl_tor"
+]
+},
+{
+"id": "s139",
+"set": "st_total",
+"cam": {
+"loc": [
+7677.925,
+-2.505,
+1.7025000000000001
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1,
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s140",
+"set": "st_total",
+"cam": {
+"loc": [
+7677.925,
+-2.505,
+1.7025000000000001
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1,
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s146",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s147",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s148",
+"set": "doc_total",
+"cam": {
+"loc": [
+7901.4,
+-1.6,
+1.55
+],
+"tgt": [
+7900,
+0.15,
+0.8
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s149",
+"set": "st_morgen",
+"cam": {
+"loc": [
+7679.9425,
+-2.245,
+2.4825
+],
+"tgt": [
+7702,
+0,
+0.3
+],
+"lens": 26
+},
+"A": {
+"morgen": 1,
+"day": 0.35
+},
+"B": null,
+"anchors": [
+"st_muell",
+"st_kehr"
+]
+},
+{
+"id": "s152",
+"set": "st_morgen",
+"cam": {
+"loc": [
+7679.94,
+-2.2125000000000004,
+2.405
+],
+"tgt": [
+7702,
+0,
+0.3
+],
+"lens": 26
+},
+"A": {
+"morgen": 1,
+"day": 0.35
+},
+"B": null,
+"anchors": [
+"st_muell",
+"st_kehr"
+]
+},
+{
+"id": "s153",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.282,
+-30.15,
+16.27
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s154",
+"set": "leitstand",
+"cam": {
+"loc": [
+1200,
+-2.8,
+1.75
+],
+"tgt": [
+1200,
+2.5,
+1.6
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"screen_l",
+"screen_c",
+"screen_r"
+]
+},
+{
+"id": "s155",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s157",
+"set": "li_total",
+"cam": {
+"loc": [
+6967.8775,
+-46.0625,
+18.94
+],
+"tgt": [
+7000,
+14,
+1.5
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk",
+"fab_explo"
+]
+},
+{
+"id": "s158",
+"set": "li_werk",
+"cam": {
+"loc": [
+6996.685,
+-4.585,
+1.9775
+],
+"tgt": [
+6995,
+2,
+1.1
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"fab_werk"
+]
+},
+{
+"id": "s159",
+"set": "la_total",
+"cam": {
+"loc": [
+7512.0125,
+-11.4,
+4.435
+],
+"tgt": [
+7496,
+0,
+4
+],
+"lens": 26
+},
+"A": {},
+"B": null,
+"anchors": [
+"la_regal",
+"la_schild"
+]
+},
+{
+"id": "s160",
+"set": "sm_total",
+"cam": {
+"loc": [
+7600.0075,
+-7.555,
+2.2874999999999996
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 1
+},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s161",
+"set": "sm_total",
+"cam": {
+"loc": [
+7600.0075,
+-7.555,
+2.2874999999999996
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 0.9,
+"kunden": 0
+},
+"B": {
+"regal": 0.05,
+"kunden": 0
+},
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s162",
+"set": "sm_nah",
+"cam": {
+"loc": [
+7601.412499999999,
+-2.425,
+1.54
+],
+"tgt": [
+7600,
+1.4,
+0.9
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"fs_regal"
+]
+},
+{
+"id": "s163",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.276,
+-30.186,
+16.006
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s165",
+"set": "sm_schild",
+"cam": {
+"loc": [
+7599.8,
+-3.2,
+2.2
+],
+"tgt": [
+7600,
+2.6,
+2.6
+],
+"lens": 36
+},
+"A": {
+"regal": 0,
+"kunden": 0
+},
+"B": null,
+"anchors": [
+"fs_schild"
+]
+},
+{
+"id": "s166",
+"set": "sm_schild",
+"cam": {
+"loc": [
+7599.8,
+-3.2,
+2.2
+],
+"tgt": [
+7600,
+2.6,
+2.6
+],
+"lens": 36
+},
+"A": {
+"regal": 0,
+"kunden": 0
+},
+"B": null,
+"anchors": [
+"fs_schild"
+]
+},
+{
+"id": "s167",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s168",
+"set": "st_himmel",
+"cam": {
+"loc": [
+7698.06,
+-1.5825,
+1.6325
+],
+"tgt": [
+7700,
+18,
+26
+],
+"lens": 20
+},
+"A": {
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_himmel"
+]
+},
+{
+"id": "s170",
+"set": "karte_eu",
+"cam": {
+"loc": [
+6.216,
+165.802,
+39.706
+],
+"tgt": [
+6,
+198,
+0
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s173",
+"set": "karte_nl",
+"cam": {
+"loc": [
+-2.778,
+190.766,
+16.186
+],
+"tgt": [
+-2.5,
+202,
+0
+],
+"lens": 34
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s174",
+"set": "karte_ch",
+"cam": {
+"loc": [
+-2.06,
+183.09,
+15.874
+],
+"tgt": [
+-2.5,
+195,
+0
+],
+"lens": 34
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s178",
+"set": "st_total",
+"cam": {
+"loc": [
+7678.11,
+-2.5075000000000003,
+1.86
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1,
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s179",
+"set": "doc_nah",
+"cam": {
+"loc": [
+7900,
+-0.42,
+1.32
+],
+"tgt": [
+7900,
+0.05,
+0.77
+],
+"lens": 38
+},
+"A": {},
+"B": null,
+"anchors": [
+"fw_doc"
+]
+},
+{
+"id": "s180",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.0,
+-30.06,
+15.79
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s181",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.0,
+-30.06,
+15.79
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s182",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s183",
+"set": "bahnhof_tafel",
+"cam": {
+"loc": [
+-7.4,
+4.4,
+1.25
+],
+"tgt": [
+-8,
+7.1,
+1.25
+],
+"lens": 42
+},
+"A": {},
+"B": null,
+"anchors": [
+"tafel"
+]
+},
+{
+"id": "s184",
+"set": "sm_total",
+"cam": {
+"loc": [
+7599.95,
+-7.45,
+2.2775
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 1
+},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s186",
+"set": "hf_total",
+"cam": {
+"loc": [
+7125.1225,
+-74.8925,
+33.92
+],
+"tgt": [
+7200,
+2,
+4
+],
+"lens": 30
+},
+"A": {},
+"B": null,
+"anchors": [
+"hf_schiff",
+"hf_gefahr"
+]
+},
+{
+"id": "s189",
+"set": "karte_eu",
+"cam": {
+"loc": [
+6.264,
+166.144,
+39.724
+],
+"tgt": [
+6,
+198,
+0
+],
+"lens": 32
+},
+"A": {},
+"B": null,
+"anchors": [
+"pin_enschede",
+"pin_bremerhaven",
+"pin_hamburg",
+"pin_eitorf",
+"pin_berlin",
+"pin_freiberg",
+"pin_bern",
+"pin_amsterdam"
+]
+},
+{
+"id": "s190",
+"set": "sm_total",
+"cam": {
+"loc": [
+7599.9775,
+-7.605,
+2.2075
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 0,
+"kunden": 0
+},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s191",
+"set": "sm_total",
+"cam": {
+"loc": [
+7599.9775,
+-7.605,
+2.2075
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 0,
+"kunden": 0
+},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s192",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-4.18,
+-30.03,
+15.94
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s196",
+"set": "haus_nacht",
+"cam": {
+"loc": [
+-13.341999999999999,
+-11.02,
+1.366
+],
+"tgt": [
+-12.0,
+-8.6,
+0.8
+],
+"lens": 40
+},
+"A": {
+"mine": 1,
+"lights": 0.6
+},
+"B": null,
+"anchors": [
+"haus"
+]
+},
+{
+"id": "s197",
+"set": "haus_nacht",
+"cam": {
+"loc": [
+-13.341999999999999,
+-11.02,
+1.366
+],
+"tgt": [
+-12.0,
+-8.6,
+0.8
+],
+"lens": 40
+},
+"A": {
+"mine": 1,
+"lights": 0.6
+},
+"B": null,
+"anchors": [
+"haus"
+]
+},
+{
+"id": "s198",
+"set": "stadt_total",
+"cam": {
+"loc": [
+-3.856,
+-29.862,
+15.76
+],
+"tgt": [
+0,
+-1,
+0
+],
+"lens": 40
+},
+"A": {
+"lights": 0.8
+},
+"B": null,
+"anchors": [
+"uhr",
+"tafel",
+"markt",
+"haus"
+]
+},
+{
+"id": "s199",
+"set": "st_total",
+"cam": {
+"loc": [
+7677.915,
+-2.5525,
+1.8725
+],
+"tgt": [
+7710,
+4,
+9
+],
+"lens": 22
+},
+"A": {
+"zuend": 1,
+"boom": 1
+},
+"B": null,
+"anchors": [
+"st_batt",
+"st_himmel"
+]
+},
+{
+"id": "s200",
+"set": "sm_total",
+"cam": {
+"loc": [
+7600.035,
+-7.4125,
+2.2649999999999997
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 0,
+"kunden": 0
+},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+},
+{
+"id": "s201",
+"set": "sm_total",
+"cam": {
+"loc": [
+7600.035,
+-7.4125,
+2.2649999999999997
+],
+"tgt": [
+7600,
+1.5,
+1.0
+],
+"lens": 28
+},
+"A": {
+"regal": 0,
+"kunden": 0
+},
+"B": null,
+"anchors": [
+"fs_regal",
+"fs_schild",
+"fs_kunden"
+]
+}
+]

@@ -1,0 +1,5688 @@
+[
+{
+"id": "s000",
+"tilt": false,
+"dur": 4.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Silvesterfeuerwerk · nur 3 Tage im Verkauf",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Regale leeren sich",
+"i": 0,
+"keys": [
+0
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s001",
+"tilt": false,
+"dur": 3.28,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fs_schild",
+"img": "/home/claude/unterbau-work/scr/schild_fw.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 1,
+"keys": [
+1
+],
+"set": "sm_schild",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s002",
+"video": "/home/claude/unterbau-work/motion/4159c2987d73.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.04,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 2,
+"keys": [
+2
+],
+"set": "mo:4159c2987d73.mp4"
+},
+{
+"id": "s003",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Wer verdient daran wirklich?",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 3,
+"keys": [
+3
+],
+"set": "sm_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s004",
+"video": "/home/claude/unterbau-work/motion/9e6d59b95cf1.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Warenstrom-Karte (`motion` map)",
+"i": 4,
+"keys": [
+4
+],
+"set": "mo:9e6d59b95cf1.mp4"
+},
+{
+"id": "s005",
+"tilt": false,
+"dur": 3.178,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Liuyang, China · 4. Mai 2026",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 5,
+"keys": [
+5
+],
+"set": "li_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s006",
+"tilt": false,
+"dur": 2.08,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.15,
+0.55
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 6,
+"keys": [
+6
+],
+"set": "li_explo",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5098039215686274
+]
+},
+{
+"id": "s007",
+"tilt": false,
+"dur": 2.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "37 Tote",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 7,
+"keys": [
+7
+],
+"set": "li_explo",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5098039215686274,
+1.0
+]
+},
+{
+"id": "s008",
+"video": "/home/claude/unterbau-work/motion/d756b7e63b87.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.22,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 8,
+"keys": [
+8
+],
+"set": "mo:d756b7e63b87.mp4"
+},
+{
+"id": "s009",
+"tilt": false,
+"dur": 2.8,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Branche: Es kommt nur später",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Warenstrom",
+"i": 9,
+"keys": [
+9
+],
+"set": "hf_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s010",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "1 · Woher deine Batterie kommt",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 10,
+"keys": [
+10
+],
+"set": "wb_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s011",
+"tilt": false,
+"dur": 1.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "2 · Wer an ihr verdient",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 11,
+"keys": [
+11
+],
+"set": "sm_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s012",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "3 · Wer die Rechnung bezahlt",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 12,
+"keys": [
+12
+],
+"set": "st_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s013",
+"video": "/home/claude/unterbau-work/vid/px691.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.96,
+"fx": [
+{
+"type": "label",
+"text": "Szenen mit unserer Batterie: nachgestellt",
+"t0": 0.05,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 13,
+"keys": [
+13
+],
+"set": "cl:px691.mp4"
+},
+{
+"id": "s014",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_quellen.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 14,
+"keys": [
+14
+],
+"set": "doc_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s015",
+"tilt": false,
+"dur": 4.6,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "WER AN DEINEM SILVESTER-FEUERWERK",
+"title": "WIRKLICH VERDIENT",
+"sub": "Unterbau · Verstehen, wie die Welt funktioniert"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"T"
+],
+"set": "st_himmel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s016",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 1",
+"title": "Die Stadt des Feuerwerks"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K1"
+],
+"set": "li_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s017",
+"tilt": false,
+"dur": 3.6,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"LIUYANG",
+"APRIL 2026"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 15,
+"keys": [
+15
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s018",
+"tilt": false,
+"dur": 2.213,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "100 Schuss in einem Karton",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 16,
+"keys": [
+16
+],
+"set": "li_werk",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s019",
+"tilt": false,
+"dur": 2.213,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 16,
+"keys": [
+16
+],
+"set": "li_werk",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s020",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "> 400 Feuerwerksfabriken",
+"t0": 0.15,
+"anchor": "fab_werk"
+}
+],
+"anim": "Zahl in der Welt",
+"i": 17,
+"keys": [
+17
+],
+"set": "li_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s021",
+"video": "/home/claude/unterbau-work/motion/3b79321dde14.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.941,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 18,
+"keys": [
+18
+],
+"set": "mo:3b79321dde14.mp4"
+},
+{
+"id": "s022",
+"video": "/home/claude/unterbau-work/motion/b6061c5cee71.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.8,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 19,
+"keys": [
+19,
+20
+],
+"set": "mo:b6061c5cee71.mp4"
+},
+{
+"id": "s023",
+"tilt": false,
+"dur": 3.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "gegen böse Geister",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 21,
+"keys": [
+21
+],
+"set": "li_tisch",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s024",
+"tilt": false,
+"dur": 3.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Heute: Tempel für Li Tian in Liuyang",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 22,
+"keys": [
+22
+],
+"set": "li_kartons",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s025",
+"video": "/home/claude/unterbau-work/vid/px365.mp4",
+"ss": 0.5,
+"kind": "clip",
+"dur": 2.2,
+"fx": [
+{
+"type": "label",
+"text": "Antrieb: Schwarzpulver",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 23,
+"keys": [
+23
+],
+"set": "cl:px365.mp4"
+},
+{
+"id": "s026",
+"video": "/home/claude/unterbau-work/motion/b9eeb8f3e477.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 24,
+"keys": [
+24
+],
+"set": "mo:b9eeb8f3e477.mp4"
+},
+{
+"id": "s027",
+"tilt": false,
+"dur": 2.0,
+"move": "push",
+"trans": "wipe_lr",
+"t_trans": [
+0.1,
+0.6
+],
+"fx": [],
+"anim": "Querschnitt",
+"i": 25,
+"keys": [
+25
+],
+"set": "wb_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s028",
+"video": "/home/claude/unterbau-work/vid/px1346.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 3.99,
+"fx": [
+{
+"type": "label",
+"text": "Strontium = rot · Barium = grün · Kupfer = blau",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 26,
+"keys": [
+26
+],
+"set": "cl:px1346.mp4"
+},
+{
+"id": "s029",
+"video": "/home/claude/unterbau-work/motion/614de7f9abd3.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 7.04,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 27,
+"keys": [
+27,
+28
+],
+"set": "mo:614de7f9abd3.mp4"
+},
+{
+"id": "s030",
+"tilt": false,
+"dur": 4.4,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "bis 1998: vor allem Heimarbeit",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 29,
+"keys": [
+29
+],
+"set": "li_tisch",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s031",
+"video": "/home/claude/unterbau-work/motion/d910c0432e62.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.96,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 30,
+"keys": [
+30
+],
+"set": "mo:d910c0432e62.mp4"
+},
+{
+"id": "s032",
+"tilt": false,
+"dur": 2.386,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"4. MAI 2026"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 31,
+"keys": [
+31
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s033",
+"tilt": false,
+"dur": 4.32,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.1,
+0.5
+],
+"fx": [
+{
+"type": "label",
+"text": "37 Tote · Dutzende Verletzte",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 32,
+"keys": [
+32,
+33
+],
+"set": "li_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s034",
+"tilt": false,
+"dur": 2.079,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Firmenleitung festgenommen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 34,
+"keys": [
+34
+],
+"set": "li_explo",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s035",
+"video": "/home/claude/unterbau-work/motion/b88ba4b4040e.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 35,
+"keys": [
+35
+],
+"set": "mo:b88ba4b4040e.mp4"
+},
+{
+"id": "s036",
+"tilt": false,
+"dur": 2.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "strengere Kontrollen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 36,
+"keys": [
+36
+],
+"set": "li_werk",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s037",
+"tilt": false,
+"dur": 2.725,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 0,
+"to": 720,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "Produktion dauert länger (Branche)",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 37,
+"keys": [
+37
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s038",
+"video": "/home/claude/unterbau-work/motion/da0ce6019354.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.36,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 38,
+"keys": [
+38
+],
+"set": "mo:da0ce6019354.mp4"
+},
+{
+"id": "s039",
+"video": "/home/claude/unterbau-work/motion/bb3fa1875d59.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 39,
+"keys": [
+39
+],
+"set": "mo:bb3fa1875d59.mp4"
+},
+{
+"id": "s040",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 40,
+"keys": [
+40
+],
+"set": "li_kartons",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s041",
+"tilt": false,
+"dur": 3.47,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fb_label",
+"img": "/home/claude/unterbau-work/scr/gefahr_14g.png"
+},
+{
+"type": "label",
+"text": "Gefahrgut Klasse 1",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 41,
+"keys": [
+41
+],
+"set": "wb_label",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s042",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ein Unglück in den Niederlanden",
+"t0": 0.15,
+"anchor": "pin_enschede"
+}
+],
+"anim": "Modell-Karte",
+"i": 42,
+"keys": [
+42
+],
+"set": "karte_nl",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s043",
+"tilt": false,
+"dur": 3.99,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 2",
+"title": "Gefährliche Fracht"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K2"
+],
+"set": "hf_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.6323296354992076
+]
+},
+{
+"id": "s044",
+"tilt": false,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Containerhafen in China",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modellbahn-Warenstrom",
+"i": 43,
+"keys": [
+43
+],
+"set": "hf_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.6323296354992076,
+1.0
+]
+},
+{
+"id": "s045",
+"tilt": false,
+"dur": 3.92,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Modellbahn-Warenstrom",
+"i": 44,
+"keys": [
+44
+],
+"set": "hf_container",
+"run_k": 0,
+"run_len": 3,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.4083333333333333
+]
+},
+{
+"id": "s046",
+"tilt": false,
+"dur": 2.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "hf_label",
+"img": "/home/claude/unterbau-work/scr/gefahr_14g.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 45,
+"keys": [
+45
+],
+"set": "hf_container",
+"run_k": 1,
+"run_len": 3,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.4083333333333333,
+0.7041666666666667
+]
+},
+{
+"id": "s047",
+"tilt": false,
+"dur": 2.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "hf_label",
+"img": "/home/claude/unterbau-work/scr/gefahr_14g.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 45,
+"keys": [
+45
+],
+"set": "hf_container",
+"run_k": 2,
+"run_len": 3,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.7041666666666667,
+1.0
+]
+},
+{
+"id": "s048",
+"video": "/home/claude/unterbau-work/motion/429fab515621.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.008,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 46,
+"keys": [
+46
+],
+"set": "mo:429fab515621.mp4"
+},
+{
+"id": "s049",
+"tilt": false,
+"dur": 3.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "≈ 1 Monat auf See, oft länger",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modellbahn-Warenstrom",
+"i": 47,
+"keys": [
+47
+],
+"set": "see_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s050",
+"video": "/home/claude/unterbau-work/vid/px32052.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.4,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 48,
+"keys": [
+48
+],
+"set": "cl:px32052.mp4"
+},
+{
+"id": "s051",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"video": "/home/claude/unterbau-work/vid/px129181.mp4",
+"ss": 4.0
+},
+{
+"type": "label",
+"text": "2016: große Reederei pleite",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Steuerzentrale",
+"i": 49,
+"keys": [
+49
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s052",
+"tilt": false,
+"dur": 3.52,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ware des Marktführers: auf 3 Schiffen fest",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Modellbahn-Warenstrom",
+"i": 50,
+"keys": [
+50
+],
+"set": "see_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s053",
+"video": "/home/claude/unterbau-work/motion/5abadec106e7.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.36,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 51,
+"keys": [
+51
+],
+"set": "mo:5abadec106e7.mp4"
+},
+{
+"id": "s054",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Hamburg: Feuerwerk darf im Hafen nicht einfach abgestellt werden",
+"t0": 0.15,
+"anchor": "pin_hamburg"
+}
+],
+"anim": "Modell-Karte",
+"i": 52,
+"keys": [
+52
+],
+"set": "karte_de",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s055",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Warum so streng?",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Warenstrom",
+"i": 53,
+"keys": [
+53,
+54
+],
+"set": "hf_kran",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.4988662131519275
+]
+},
+{
+"id": "s056",
+"tilt": false,
+"dur": 2.21,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Warenstrom",
+"i": 53,
+"keys": [
+53,
+54
+],
+"set": "hf_kran",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.4988662131519275,
+1.0
+]
+},
+{
+"id": "s057",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Enschede · 13. Mai 2000",
+"t0": 0.15,
+"anchor": "pin_enschede"
+}
+],
+"anim": "Modell-Karte",
+"i": 55,
+"keys": [
+55
+],
+"set": "karte_nl",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s058",
+"tilt": false,
+"dur": 2.95,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Feuerwerkslager mitten im Wohnviertel",
+"t0": 0.15,
+"anchor": "en_lager"
+}
+],
+"anim": "Leben in der Welt",
+"i": 56,
+"keys": [
+56
+],
+"set": "en_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s059",
+"tilt": false,
+"dur": 3.04,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "gegen 14:45 Uhr: erste Knalle",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 57,
+"keys": [
+57
+],
+"set": "en_lager",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s060",
+"video": "/home/claude/unterbau-work/vid/px7012.mp4",
+"ss": 0.5,
+"kind": "clip",
+"dur": 1.6,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 58,
+"keys": [
+58
+],
+"set": "cl:px7012.mp4"
+},
+{
+"id": "s061",
+"tilt": false,
+"dur": 3.36,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.35,
+0.6
+],
+"fx": [
+{
+"type": "blink",
+"anchors": [
+"fw_blau"
+]
+},
+{
+"type": "label",
+"text": "15:34 Uhr",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 59,
+"keys": [
+59
+],
+"set": "en_fw",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s062",
+"tilt": false,
+"dur": 2.95,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.2,
+0.5
+],
+"fx": [
+{
+"type": "label",
+"text": "15:35 Uhr",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 60,
+"keys": [
+60
+],
+"set": "en_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s063",
+"video": "/home/claude/unterbau-work/motion/5888648baaf7.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 61,
+"keys": [
+61
+],
+"set": "mo:5888648baaf7.mp4"
+},
+{
+"id": "s064",
+"tilt": false,
+"dur": 2.0,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "blink",
+"anchors": [
+"fw_blau"
+]
+},
+{
+"type": "label",
+"text": "947 Verletzte",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 62,
+"keys": [
+62
+],
+"set": "en_fw",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s065",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "200 Häuser völlig zerstört",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 63,
+"keys": [
+63
+],
+"set": "en_lager",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+],
+"xfade": true
+},
+{
+"id": "s066",
+"video": "/home/claude/unterbau-work/motion/e995df8e6ff2.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.32,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 64,
+"keys": [
+64,
+65
+],
+"set": "mo:e995df8e6ff2.mp4"
+},
+{
+"id": "s067",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "SE Fireworks: Ware aus China (seit 1985)",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Rückflug zum Anfang",
+"i": 66,
+"keys": [
+66
+],
+"set": "li_kartons",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s068",
+"tilt": false,
+"dur": 3.12,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fb_label",
+"img": "/home/claude/unterbau-work/scr/etikett.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 67,
+"keys": [
+67
+],
+"set": "wb_label",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s069",
+"tilt": false,
+"dur": 3.9,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_kommission.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 68,
+"keys": [
+68
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s070",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "NL: keine Lager mehr in Wohngebieten",
+"t0": 0.15,
+"anchor": "pin_enschede"
+}
+],
+"anim": "Modell-Karte",
+"i": 69,
+"keys": [
+69
+],
+"set": "karte_nl",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s071",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_seveso.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 70,
+"keys": [
+70
+],
+"set": "doc_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.4772234273318872
+]
+},
+{
+"id": "s072",
+"tilt": false,
+"dur": 2.41,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_seveso.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 70,
+"keys": [
+70
+],
+"set": "doc_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.4772234273318872,
+1.0
+]
+},
+{
+"id": "s073",
+"tilt": false,
+"dur": 2.56,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Fun Fact: dreh deine Batterie um",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 71,
+"keys": [
+71
+],
+"set": "wb_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s074",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fb_label",
+"img": "/home/claude/unterbau-work/scr/ce_label.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 72,
+"keys": [
+72
+],
+"set": "wb_label",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s075",
+"video": "/home/claude/unterbau-work/motion/96a73b7ca5bf.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.94,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 73,
+"keys": [
+73
+],
+"set": "mo:96a73b7ca5bf.mp4"
+},
+{
+"id": "s076",
+"tilt": false,
+"dur": 3.28,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fb_label",
+"img": "/home/claude/unterbau-work/scr/ce_label.png"
+},
+{
+"type": "label",
+"text": "andere Nummern = andere EU-Prüfstellen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 74,
+"keys": [
+74
+],
+"set": "wb_label",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s077",
+"video": "/home/claude/unterbau-work/vid/px264433.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.4,
+"fx": [
+{
+"type": "label",
+"text": "Ankunft in Deutschland",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 75,
+"keys": [
+75
+],
+"set": "cl:px264433.mp4"
+},
+{
+"id": "s078",
+"tilt": false,
+"dur": 1.76,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Lagerbestand-Turm",
+"i": 76,
+"keys": [
+76
+],
+"set": "la_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s079",
+"tilt": false,
+"dur": 2.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"29.12.",
+"30.12.",
+"31.12."
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 77,
+"keys": [
+77
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s080",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 3",
+"title": "Drei Tage Geld"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K3"
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s081",
+"tilt": false,
+"dur": 3.12,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 476,
+"to": 480,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "29. Dezember · 8:00 Uhr",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 78,
+"keys": [
+78
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s082",
+"tilt": false,
+"dur": 1.68,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 79,
+"keys": [
+79
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s083",
+"tilt": false,
+"dur": 3.84,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fs_schild",
+"img": "/home/claude/unterbau-work/scr/schild_18.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 80,
+"keys": [
+80
+],
+"set": "sm_schild",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s084",
+"tilt": false,
+"dur": 2.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"TAG 1",
+"TAG 2",
+"TAG 3",
+"SCHLUSS"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 81,
+"keys": [
+81
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s085",
+"tilt": false,
+"dur": 2.309,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_sprengv.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 82,
+"keys": [
+82
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s086",
+"video": "/home/claude/unterbau-work/motion/558acc8b8ce6.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.57,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 83,
+"keys": [
+83
+],
+"set": "mo:558acc8b8ce6.mp4"
+},
+{
+"id": "s087",
+"video": "/home/claude/unterbau-work/vid/px41865.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.2,
+"fx": [
+{
+"type": "label",
+"text": "2019: 122 Mio. €",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 84,
+"keys": [
+84
+],
+"set": "cl:px41865.mp4"
+},
+{
+"id": "s088",
+"video": "/home/claude/unterbau-work/motion/3a4b3d44e50c.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 85,
+"keys": [
+85
+],
+"set": "mo:3a4b3d44e50c.mp4"
+},
+{
+"id": "s089",
+"tilt": false,
+"dur": 4.3,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Weco · Eitorf (NRW)",
+"t0": 0.1,
+"anchor": "pin_eitorf",
+"sub": "Wer bekommt das Geld? Der Größte:"
+}
+],
+"anim": "Modell-Karte",
+"i": 86,
+"keys": [
+86,
+87
+],
+"set": "karte_de",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s090",
+"video": "/home/claude/unterbau-work/motion/a84d4b65e1ae.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 88,
+"keys": [
+88
+],
+"set": "mo:a84d4b65e1ae.mp4"
+},
+{
+"id": "s091",
+"video": "/home/claude/unterbau-work/motion/051503a0d24d.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Warenstrom-Karte (`motion` map)",
+"i": 89,
+"keys": [
+89
+],
+"set": "mo:051503a0d24d.mp4"
+},
+{
+"id": "s092",
+"video": "/home/claude/unterbau-work/motion/f50d77aa38ed.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.299,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 90,
+"keys": [
+90
+],
+"set": "mo:f50d77aa38ed.mp4"
+},
+{
+"id": "s093",
+"video": "/home/claude/unterbau-work/motion/8bc4b4ecd6da.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 91,
+"keys": [
+91,
+92
+],
+"set": "mo:8bc4b4ecd6da.mp4"
+},
+{
+"id": "s094",
+"tilt": false,
+"dur": 4.73,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Comet · Bremerhaven",
+"t0": 0.1,
+"anchor": "pin_bremerhaven",
+"sub": "gehört einem chinesischen Handelskonzern"
+}
+],
+"anim": "Modell-Karte",
+"i": 93,
+"keys": [
+93,
+94
+],
+"set": "karte_de",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s095",
+"tilt": false,
+"dur": 1.82,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 95,
+"keys": [
+95
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s096",
+"tilt": false,
+"dur": 3.28,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Supermarkt-Marge: nicht öffentlich",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 96,
+"keys": [
+96
+],
+"set": "sm_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s097",
+"video": "/home/claude/unterbau-work/motion/34d2dd5b7d1e.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 97,
+"keys": [
+97
+],
+"set": "mo:34d2dd5b7d1e.mp4"
+},
+{
+"id": "s098",
+"tilt": false,
+"dur": 3.13,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_bilanz.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 98,
+"keys": [
+98
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s099",
+"video": "/home/claude/unterbau-work/motion/bfe0d0e7b6a5.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.92,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 99,
+"keys": [
+99
+],
+"set": "mo:bfe0d0e7b6a5.mp4"
+},
+{
+"id": "s100",
+"video": "/home/claude/unterbau-work/motion/43b61694549a.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 6.08,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 100,
+"keys": [
+100,
+101
+],
+"set": "mo:43b61694549a.mp4"
+},
+{
+"id": "s101",
+"tilt": false,
+"dur": 1.76,
+"move": "push",
+"trans": "rows",
+"t_trans": [
+0.1,
+0.9
+],
+"fx": [],
+"anim": "Regale leeren sich",
+"i": 102,
+"keys": [
+102
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s102",
+"tilt": false,
+"dur": 2.88,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"DEZEMBER 2020",
+"CORONA"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 103,
+"keys": [
+103
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s103",
+"tilt": false,
+"dur": 3.82,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fs_schild",
+"img": "/home/claude/unterbau-work/scr/schild_verbot.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 104,
+"keys": [
+104
+],
+"set": "sm_schild",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s104",
+"video": "/home/claude/unterbau-work/motion/4941d2e004d0.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.56,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 105,
+"keys": [
+105
+],
+"set": "mo:4941d2e004d0.mp4"
+},
+{
+"id": "s105",
+"tilt": false,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "blink",
+"anchors": [
+"kl_blau"
+]
+},
+{
+"type": "label",
+"text": "Begründung: Krankenhäuser entlasten",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 106,
+"keys": [
+106
+],
+"set": "kl_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s106",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Ware zurück ins Lager",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lagerbestand-Turm",
+"i": 107,
+"keys": [
+107
+],
+"set": "la_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s107",
+"tilt": false,
+"dur": 2.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"DEZEMBER 2021",
+"WIEDER VERBOT"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 108,
+"keys": [
+108
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s108",
+"tilt": false,
+"dur": 2.91,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_sprengv2021.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 109,
+"keys": [
+109
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.520572450805009
+]
+},
+{
+"id": "s109",
+"tilt": false,
+"dur": 2.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_sprengv2021.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 109,
+"keys": [
+109
+],
+"set": "doc_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.520572450805009,
+1.0
+]
+},
+{
+"id": "s110",
+"video": "/home/claude/unterbau-work/motion/3737074e3a18.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 110,
+"keys": [
+110
+],
+"set": "mo:3737074e3a18.mp4"
+},
+{
+"id": "s111",
+"video": "/home/claude/unterbau-work/motion/cb24620a769e.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 111,
+"keys": [
+111
+],
+"set": "mo:cb24620a769e.mp4"
+},
+{
+"id": "s112",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Freiberg: Werk zu · rund 100 Jobs",
+"t0": 0.15,
+"anchor": "pin_freiberg"
+}
+],
+"anim": "Modell-Karte",
+"i": 112,
+"keys": [
+112
+],
+"set": "karte_de",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s113",
+"video": "/home/claude/unterbau-work/motion/88dbcb9faf5a.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.61,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 113,
+"keys": [
+113
+],
+"set": "mo:88dbcb9faf5a.mp4"
+},
+{
+"id": "s114",
+"tilt": false,
+"dur": 1.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "blink",
+"anchors": [
+"kl_blau"
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 114,
+"keys": [
+114
+],
+"set": "kl_total",
+"run_k": 0,
+"run_len": 3,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.1653543307086614
+]
+},
+{
+"id": "s115",
+"tilt": false,
+"dur": 4.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "blink",
+"anchors": [
+"kl_blau"
+]
+},
+{
+"type": "label",
+"text": "Neujahr 2021: 32 stationäre Fälle (DKG)",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 115,
+"keys": [
+115
+],
+"set": "kl_total",
+"run_k": 1,
+"run_len": 3,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.1653543307086614,
+0.5826771653543307
+]
+},
+{
+"id": "s116",
+"tilt": false,
+"dur": 4.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "blink",
+"anchors": [
+"kl_blau"
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 115,
+"keys": [
+115
+],
+"set": "kl_total",
+"run_k": 2,
+"run_len": 3,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5826771653543307,
+1.0
+]
+},
+{
+"id": "s117",
+"video": "/home/claude/unterbau-work/motion/73ad38e9b256.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.163,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 116,
+"keys": [
+116,
+117
+],
+"set": "mo:73ad38e9b256.mp4"
+},
+{
+"id": "s118",
+"tilt": true,
+"dur": 3.12,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "2021: auch Kontaktbeschränkungen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 118,
+"keys": [
+118
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s119",
+"tilt": false,
+"dur": 3.64,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 1420,
+"to": 1435,
+"t0": 0.05,
+"tl": 0.8
+}
+],
+"anim": "Countdown in der Welt",
+"i": 119,
+"keys": [
+119
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s120",
+"tilt": false,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 4",
+"title": "Die Rechnung nach Mitternacht"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K4"
+],
+"set": "st_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s121",
+"tilt": false,
+"dur": 3.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "clock",
+"anchor": "uhr",
+"from": 1436,
+"to": 1438,
+"t0": 0.05,
+"tl": 0.8
+},
+{
+"type": "label",
+"text": "31. Dezember",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 120,
+"keys": [
+120
+],
+"set": "rathaus_uhr",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s122",
+"tilt": false,
+"dur": 1.36,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 121,
+"keys": [
+121
+],
+"set": "st_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s123",
+"tilt": false,
+"dur": 2.4,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 122,
+"keys": [
+122
+],
+"set": "st_batt",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s124",
+"video": "/home/claude/unterbau-work/vid/px53822.mp4",
+"ss": 0.3,
+"kind": "clip",
+"dur": 1.808,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 123,
+"keys": [
+123
+],
+"set": "cl:px53822.mp4"
+},
+{
+"id": "s125",
+"tilt": false,
+"dur": 1.04,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"23:59",
+"00:00"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 124,
+"keys": [
+124
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s126",
+"tilt": false,
+"dur": 1.76,
+"move": "push",
+"trans": "fade",
+"t_trans": [
+0.05,
+0.35
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 125,
+"keys": [
+125
+],
+"set": "st_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s127",
+"tilt": false,
+"dur": 2.8,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Raketen: bis 100 m hoch",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 126,
+"keys": [
+126
+],
+"set": "st_himmel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s128",
+"video": "/home/claude/unterbau-work/vid/px326677.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 3.12,
+"fx": [
+{
+"type": "label",
+"text": "Silvester 2025/26",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 127,
+"keys": [
+127
+],
+"set": "cl:px326677.mp4"
+},
+{
+"id": "s129",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"video": "/home/claude/unterbau-work/vid/px8872.mp4",
+"ss": 1.0
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"video": "/home/claude/unterbau-work/vid/px7012.mp4",
+"ss": 2.5
+},
+{
+"type": "label",
+"text": "Berlin: 1.830 Einsätze",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Steuerzentrale",
+"i": 128,
+"keys": [
+128
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s130",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_c",
+"video": "/home/claude/unterbau-work/vid/px8872.mp4",
+"ss": 1.0
+},
+{
+"type": "screen",
+"anchor": "screen_l",
+"video": "/home/claude/unterbau-work/vid/px7012.mp4",
+"ss": 2.5
+}
+],
+"anim": "Steuerzentrale",
+"i": 128,
+"keys": [
+128
+],
+"set": "leitstand",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s131",
+"video": "/home/claude/unterbau-work/motion/229b1652c586.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.72,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 129,
+"keys": [
+129
+],
+"set": "mo:229b1652c586.mp4"
+},
+{
+"id": "s132",
+"video": "/home/claude/unterbau-work/motion/e365c697dca9.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.96,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 130,
+"keys": [
+130
+],
+"set": "mo:e365c697dca9.mp4"
+},
+{
+"id": "s133",
+"video": "/home/claude/unterbau-work/vid/px554.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.36,
+"fx": [
+{
+"type": "label",
+"text": "Kategorie 4: Bomben und Raketen für Profis",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 131,
+"keys": [
+131
+],
+"set": "cl:px554.mp4"
+},
+{
+"id": "s134",
+"video": "/home/claude/unterbau-work/vid/px554.mp4",
+"ss": 3.36,
+"kind": "clip",
+"dur": 2.36,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 131,
+"keys": [
+131
+],
+"set": "cl:px554.mp4"
+},
+{
+"id": "s135",
+"tilt": false,
+"dur": 3.006,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Zünden nur mit Erlaubnis",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 132,
+"keys": [
+132
+],
+"set": "st_himmel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s136",
+"tilt": false,
+"dur": 1.92,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "blink",
+"anchors": [
+"kl_blau"
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 133,
+"keys": [
+133
+],
+"set": "kl_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s137",
+"video": "/home/claude/unterbau-work/motion/dee291243c5d.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.2,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 134,
+"keys": [
+134
+],
+"set": "mo:dee291243c5d.mp4"
+},
+{
+"id": "s138",
+"video": "/home/claude/unterbau-work/motion/fc202cc03ba7.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.674,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 135,
+"keys": [
+135
+],
+"set": "mo:fc202cc03ba7.mp4"
+},
+{
+"id": "s139",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Zuschauer · Passanten · unklar",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 136,
+"keys": [
+136
+],
+"set": "st_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s140",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Menschen reagieren",
+"i": 136,
+"keys": [
+136
+],
+"set": "st_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s141",
+"video": "/home/claude/unterbau-work/motion/3072c43557af.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Anzeigetafel dreht sich (`motion` flip)",
+"i": 137,
+"keys": [
+137
+],
+"set": "mo:3072c43557af.mp4"
+},
+{
+"id": "s142",
+"video": "/home/claude/unterbau-work/vid/px6587.mp4",
+"ss": 9.0,
+"kind": "clip",
+"dur": 1.58,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 138,
+"keys": [
+138
+],
+"set": "cl:px6587.mp4"
+},
+{
+"id": "s143",
+"video": "/home/claude/unterbau-work/motion/d1b670cc8cb1.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.65,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 139,
+"keys": [
+139
+],
+"set": "mo:d1b670cc8cb1.mp4"
+},
+{
+"id": "s144",
+"video": "/home/claude/unterbau-work/motion/6694754d396d.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.46,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 140,
+"keys": [
+140
+],
+"set": "mo:6694754d396d.mp4"
+},
+{
+"id": "s145",
+"video": "/home/claude/unterbau-work/motion/2286a052c072.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Häuserzeilen-Balken (`motion` bars)",
+"i": 141,
+"keys": [
+141
+],
+"set": "mo:2286a052c072.mp4"
+},
+{
+"id": "s146",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_uba.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 142,
+"keys": [
+142,
+143
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.42884990253411304
+]
+},
+{
+"id": "s147",
+"tilt": false,
+"dur": 2.93,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_uba.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 142,
+"keys": [
+142,
+143
+],
+"set": "doc_nah",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.42884990253411304,
+1.0
+]
+},
+{
+"id": "s148",
+"tilt": false,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_uba.png"
+},
+{
+"type": "label",
+"text": "UBA: Methode valide",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 144,
+"keys": [
+144
+],
+"set": "doc_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s149",
+"tilt": false,
+"dur": 2.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Tag-Nacht-Zeitraffer",
+"i": 145,
+"keys": [
+145
+],
+"set": "st_morgen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s150",
+"video": "/home/claude/unterbau-work/vid/px31509.mp4",
+"ss": 1.0,
+"kind": "clip",
+"dur": 2.57,
+"fx": [
+{
+"type": "label",
+"text": "Berlin: 500 Leute ab 3 Uhr",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 146,
+"keys": [
+146
+],
+"set": "cl:px31509.mp4"
+},
+{
+"id": "s151",
+"video": "/home/claude/unterbau-work/motion/d23ef7c6e0b3.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 147,
+"keys": [
+147
+],
+"set": "mo:d23ef7c6e0b3.mp4"
+},
+{
+"id": "s152",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "auch unser Karton",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Rückflug zum Anfang",
+"i": 148,
+"keys": [
+148
+],
+"set": "st_morgen",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s153",
+"tilt": true,
+"dur": 4.5,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "card",
+"top": "KAPITEL 5",
+"title": "Wer verdient?"
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": -1,
+"keys": [
+"K5"
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s154",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "screen_l",
+"img": "/home/claude/unterbau-work/scr/scr_fabrik.png"
+},
+{
+"type": "screen",
+"anchor": "screen_c",
+"img": "/home/claude/unterbau-work/scr/scr_import.png"
+},
+{
+"type": "screen",
+"anchor": "screen_r",
+"img": "/home/claude/unterbau-work/scr/scr_kasse.png"
+}
+],
+"anim": "Steuerzentrale",
+"i": 149,
+"keys": [
+149
+],
+"set": "leitstand",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s155",
+"tilt": false,
+"dur": 3.44,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_aufteilung.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 150,
+"keys": [
+150
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s156",
+"video": "/home/claude/unterbau-work/motion/a10218c066b8.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 151,
+"keys": [
+151
+],
+"set": "mo:a10218c066b8.mp4"
+},
+{
+"id": "s157",
+"tilt": false,
+"dur": 3.158,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Liuyang: > 50 Mrd. Yuan Produktionswert",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Rückflug zum Anfang",
+"i": 152,
+"keys": [
+152
+],
+"set": "li_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s158",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Das Risiko: die Arbeiter",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 153,
+"keys": [
+153
+],
+"set": "li_werk",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s159",
+"tilt": false,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Importeure wie Weco",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lagerbestand-Turm",
+"i": 154,
+"keys": [
+154
+],
+"set": "la_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s160",
+"tilt": false,
+"dur": 3.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "2023/24: jeder 8. Euro Gewinn",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Regale leeren sich",
+"i": 155,
+"keys": [
+155
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5194805194805195
+]
+},
+{
+"id": "s161",
+"tilt": false,
+"dur": 2.96,
+"move": "push",
+"trans": "rows",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Corona-Jahre: Umsatz unter 20 Mio. €",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Regale leeren sich",
+"i": 156,
+"keys": [
+156
+],
+"set": "sm_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5194805194805195,
+1.0
+]
+},
+{
+"id": "s162",
+"tilt": false,
+"dur": 3.14,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Supermarkt-Marge: nicht öffentlich",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 157,
+"keys": [
+157
+],
+"set": "sm_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s163",
+"tilt": true,
+"dur": 2.48,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "fester Anteil: der Staat",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 158,
+"keys": [
+158
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s164",
+"video": "/home/claude/unterbau-work/motion/e0c3e6c199ee.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.72,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 159,
+"keys": [
+159
+],
+"set": "mo:e0c3e6c199ee.mp4"
+},
+{
+"id": "s165",
+"tilt": false,
+"dur": 3.54,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fs_schild",
+"img": "/home/claude/unterbau-work/scr/schild_verbot.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 160,
+"keys": [
+160,
+161
+],
+"set": "sm_schild",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s166",
+"tilt": false,
+"dur": 3.54,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fs_schild",
+"img": "/home/claude/unterbau-work/scr/schild_verbot.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 160,
+"keys": [
+160,
+161
+],
+"set": "sm_schild",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s167",
+"tilt": false,
+"dur": 2.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"3 TAGE",
+"GELD"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 162,
+"keys": [
+162
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s168",
+"tilt": false,
+"dur": 2.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "1 Nacht: die Rechnung",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Zahl in der Welt",
+"i": 163,
+"keys": [
+163
+],
+"set": "st_himmel",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s169",
+"video": "/home/claude/unterbau-work/motion/7e758459066a.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.95,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 164,
+"keys": [
+164,
+165
+],
+"set": "mo:7e758459066a.mp4"
+},
+{
+"id": "s170",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Rund um Deutschland ändert sich etwas",
+"t0": 0.15,
+"anchor": "pin_berlin"
+}
+],
+"anim": "Modell-Karte",
+"i": 166,
+"keys": [
+166
+],
+"set": "karte_eu",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s171",
+"video": "/home/claude/unterbau-work/motion/28d6788b2b0d.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Warenstrom-Karte (`motion` map)",
+"i": 167,
+"keys": [
+167
+],
+"set": "mo:28d6788b2b0d.mp4"
+},
+{
+"id": "s172",
+"video": "/home/claude/unterbau-work/motion/3f0f6a37f0f6.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.3,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 168,
+"keys": [
+168
+],
+"set": "mo:3f0f6a37f0f6.mp4"
+},
+{
+"id": "s173",
+"tilt": false,
+"dur": 5.69,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "NL, letztes Silvester: 129 Mio. € Umsatz",
+"t0": 0.15,
+"anchor": "pin_amsterdam"
+}
+],
+"anim": "Modell-Karte",
+"i": 169,
+"keys": [
+169
+],
+"set": "karte_nl",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s174",
+"tilt": false,
+"dur": 5.699,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Schweiz · 29.11.2026: 59,8 % für Verbot lauten Feuerwerks",
+"t0": 0.15,
+"anchor": "pin_bern"
+}
+],
+"anim": "Modell-Karte",
+"i": 170,
+"keys": [
+170,
+171
+],
+"set": "karte_ch",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s175",
+"video": "/home/claude/unterbau-work/motion/0ca177851ba3.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.52,
+"fx": [],
+"anim": "Fallblatt-Zahl (`motion` counter)",
+"i": 172,
+"keys": [
+172
+],
+"set": "mo:0ca177851ba3.mp4"
+},
+{
+"id": "s176",
+"video": "/home/claude/unterbau-work/motion/577df942ed03.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.24,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 173,
+"keys": [
+173
+],
+"set": "mo:577df942ed03.mp4"
+},
+{
+"id": "s177",
+"video": "/home/claude/unterbau-work/motion/73d6e4247f58.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 5.04,
+"fx": [],
+"anim": "Lichter-aus-Raster (`motion` grid)",
+"i": 174,
+"keys": [
+174
+],
+"set": "mo:73d6e4247f58.mp4"
+},
+{
+"id": "s178",
+"tilt": false,
+"dur": 2.181,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Beides kann gleichzeitig stimmen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Menschen reagieren",
+"i": 175,
+"keys": [
+175
+],
+"set": "st_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s179",
+"tilt": false,
+"dur": 4.16,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "screen",
+"anchor": "fw_doc",
+"img": "/home/claude/unterbau-work/scr/doc_imk.png"
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 176,
+"keys": [
+176
+],
+"set": "doc_nah",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s180",
+"tilt": true,
+"dur": 2.83,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Union: kein neues Bundesrecht",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 177,
+"keys": [
+177
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s181",
+"tilt": true,
+"dur": 2.83,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Leben in der Welt",
+"i": 177,
+"keys": [
+177
+],
+"set": "stadt_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s182",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"8. MÄRZ",
+"1. MAI",
+"3. OKTOBER"
+]
+},
+{
+"type": "label",
+"text": "bvpk fordert zusätzliche Feuerwerkstage",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 178,
+"keys": [
+178
+],
+"set": "bahnhof_tafel",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s183",
+"tilt": false,
+"dur": 2.24,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "tafel",
+"anchor": "tafel",
+"texts": [
+"8. MÄRZ",
+"1. MAI",
+"3. OKTOBER"
+]
+}
+],
+"anim": "Countdown in der Welt",
+"i": 178,
+"keys": [
+178
+],
+"set": "bahnhof_tafel",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s184",
+"tilt": false,
+"dur": 2.53,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Silvester 2026/27: Bundesrecht unverändert",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Regale leeren sich",
+"i": 179,
+"keys": [
+179
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s185",
+"video": "/home/claude/unterbau-work/motion/3b7f36fd73ae.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 180,
+"keys": [
+180,
+181
+],
+"set": "mo:3b7f36fd73ae.mp4"
+},
+{
+"id": "s186",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "1 · Alles bleibt",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Warenstrom",
+"i": 182,
+"keys": [
+182
+],
+"set": "hf_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s187",
+"video": "/home/claude/unterbau-work/vid/px129181.mp4",
+"ss": 12.0,
+"kind": "clip",
+"dur": 2.63,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 183,
+"keys": [
+183
+],
+"set": "cl:px129181.mp4"
+},
+{
+"id": "s188",
+"video": "/home/claude/unterbau-work/vid/px7122.mp4",
+"ss": 2.0,
+"kind": "clip",
+"dur": 2.08,
+"fx": [
+{
+"type": "label",
+"text": "… und die Rechnung auch",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 184,
+"keys": [
+184
+],
+"set": "cl:px7122.mp4"
+},
+{
+"id": "s189",
+"tilt": false,
+"dur": 4.15,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "2 · Verbot wie in den Niederlanden",
+"t0": 0.15,
+"anchor": "pin_amsterdam"
+}
+],
+"anim": "Modell-Karte",
+"i": 185,
+"keys": [
+185
+],
+"set": "karte_eu",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s190",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Händler: Hauptgeschäft weg · Entschädigung?",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Lichter gehen aus",
+"i": 186,
+"keys": [
+186,
+187
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s191",
+"tilt": false,
+"dur": 2.2,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Lichter gehen aus",
+"i": 186,
+"keys": [
+186,
+187
+],
+"set": "sm_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+},
+{
+"id": "s192",
+"tilt": true,
+"dur": 2.32,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "3 · Ein Mittelweg",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Leben in der Welt",
+"i": 188,
+"keys": [
+188
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s193",
+"video": "/home/claude/unterbau-work/vid/px134017.mp4",
+"ss": 3.0,
+"kind": "clip",
+"dur": 2.64,
+"fx": [
+{
+"type": "label",
+"text": "Verbotszonen · öffentliche Feuerwerke · Drohnenshows",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Bildschirm in der Welt",
+"i": 189,
+"keys": [
+189
+],
+"set": "cl:px134017.mp4"
+},
+{
+"id": "s194",
+"video": "/home/claude/unterbau-work/vid/px134017.mp4",
+"ss": 5.64,
+"kind": "clip",
+"dur": 2.64,
+"fx": [],
+"anim": "Bildschirm in der Welt",
+"i": 189,
+"keys": [
+189
+],
+"set": "cl:px134017.mp4"
+},
+{
+"id": "s195",
+"video": "/home/claude/unterbau-work/motion/f7cb717fc3ca.mp4",
+"ss": 0.0,
+"kind": "mo",
+"dur": 4.15,
+"fx": [],
+"anim": "Ablauf-Kette 2D (`motion` flow)",
+"i": 190,
+"keys": [
+190
+],
+"set": "mo:f7cb717fc3ca.mp4"
+},
+{
+"id": "s196",
+"tilt": false,
+"dur": 3.23,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Verbieten oder Tradition? Schreib's in die Kommentare",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Dein Haus",
+"i": 191,
+"keys": [
+191,
+192,
+193
+],
+"set": "haus_nacht",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.48717948717948717
+]
+},
+{
+"id": "s197",
+"tilt": false,
+"dur": 3.4,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Dein Haus",
+"i": 191,
+"keys": [
+191,
+192,
+193
+],
+"set": "haus_nacht",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.48717948717948717,
+1.0
+]
+},
+{
+"id": "s198",
+"tilt": true,
+"dur": 3.68,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "Unterbau abonnieren",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Tilt-Shift-Flug",
+"i": 194,
+"keys": [
+194
+],
+"set": "stadt_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s199",
+"tilt": false,
+"dur": 4.08,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [
+{
+"type": "label",
+"text": "in gut zwei Wochen",
+"t0": 0.12,
+"pos": [
+800,
+90
+]
+}
+],
+"anim": "Rückflug zum Anfang",
+"i": 195,
+"keys": [
+195
+],
+"set": "st_total",
+"run_k": 0,
+"run_len": 1,
+"run_move": "push",
+"run_dir": 1,
+"run_u": [
+0.0,
+1.0
+]
+},
+{
+"id": "s200",
+"tilt": false,
+"dur": 3.602,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 196,
+"keys": [
+196,
+197
+],
+"set": "sm_total",
+"run_k": 0,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.0,
+0.5
+]
+},
+{
+"id": "s201",
+"tilt": false,
+"dur": 3.602,
+"move": "push",
+"trans": "diff",
+"t_trans": [
+0.2,
+0.8
+],
+"fx": [],
+"anim": "Rückflug zum Anfang",
+"i": 196,
+"keys": [
+196,
+197
+],
+"set": "sm_total",
+"run_k": 1,
+"run_len": 2,
+"run_move": "push",
+"run_dir": -1,
+"run_u": [
+0.5,
+1.0
+]
+}
+]

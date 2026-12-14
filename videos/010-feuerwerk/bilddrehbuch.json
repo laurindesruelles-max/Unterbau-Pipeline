@@ -1,0 +1,2661 @@
+[
+ {
+  "satz": "Dieses Regal voller Silvester-Raketen ist in drei Tagen leer.",
+  "sek": 4.08,
+  "zeigt": "Modell-Supermarkt: Aktionsfläche voller bunter Feuerwerks-Batterien, Kunden davor (Hook-Bild, Thumbnail-Motiv)",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 0,
+  "t0": 0.0
+ },
+ {
+  "satz": "Länger dürfen Raketen und Batterien nicht verkauft werden.",
+  "sek": 3.28,
+  "zeigt": "Schild über dem Regal: Verkauf nur 29.–31. Dezember, ab 18",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit",
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 1,
+  "t0": 4.08
+ },
+ {
+  "satz": "Letztes Silvester brachte das der Branche 192 Millionen Euro.",
+  "sek": 5.04,
+  "zeigt": "Fallblatt-Zahl: 192 Millionen Euro Umsatz letztes Silvester",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 2,
+  "t0": 7.36
+ },
+ {
+  "satz": "Aber wer verdient daran wirklich?",
+  "sek": 2.24,
+  "zeigt": "Nah an den bunten Kartons im Regal: wer verdient daran?",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:haupt",
+  "i": 3,
+  "t0": 12.4
+ },
+ {
+  "satz": "98 Prozent der Einfuhren kommen aus China.",
+  "sek": 4.15,
+  "zeigt": "Warenstrom-Karte: 98 Prozent der Feuerwerk-Einfuhren kommen aus China",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 4,
+  "t0": 14.64
+ },
+ {
+  "satz": "Vierter Mai, Liuyang, Chinas Feuerwerksstadt.",
+  "sek": 3.18,
+  "zeigt": "Abends in Liuyang: Hang mit vielen kleinen Feuerwerks-Werkstätten hinter Erdwällen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 5,
+  "t0": 18.79
+ },
+ {
+  "satz": "Eine Fabrik fliegt in die Luft.",
+  "sek": 2.08,
+  "zeigt": "Eine Werkstatt hinten fliegt in die Luft: Feuerschein, Rauchsäule steigt auf",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 6,
+  "t0": 21.97
+ },
+ {
+  "satz": "37 Menschen sterben.",
+  "sek": 2.0,
+  "zeigt": "Rauchsäule über dem Werk, Glut am Boden",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 7,
+  "t0": 24.05
+ },
+ {
+  "satz": "Bis September kommt nicht einmal halb so viel Feuerwerk an wie im Vorjahr.",
+  "sek": 4.22,
+  "zeigt": "Häuserzeilen-Balken: 42.400 Tonnen 2025 gegen 18.400 Tonnen 2026",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 8,
+  "t0": 26.05
+ },
+ {
+  "satz": "Die Branche sagt: Es kommt nur später.",
+  "sek": 2.8,
+  "zeigt": "Containerhafen bei Nacht: das Schiff liegt noch am Kai",
+  "animation": "Warenstrom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:knapp",
+  "i": 9,
+  "t0": 30.27
+ },
+ {
+  "satz": "Am Ende weißt du, woher deine Batterie kommt.",
+  "sek": 2.96,
+  "zeigt": "Unsere Batterie auf der Werkbank, rote Hülle, hundert Rohre",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 10,
+  "t0": 33.07
+ },
+ {
+  "satz": "Wer an ihr verdient.",
+  "sek": 1.44,
+  "zeigt": "Die Kartons im Supermarktregal, Preis unbekannt",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 11,
+  "t0": 36.03
+ },
+ {
+  "satz": "Und wer die Rechnung nach Mitternacht bezahlt.",
+  "sek": 2.56,
+  "zeigt": "Deine Straße zu Silvester: Raketen über den Dächern",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:rechnung",
+  "i": 12,
+  "t0": 37.47
+ },
+ {
+  "satz": "Die Szenen mit unserer Batterie sind nachgestellt.",
+  "sek": 2.96,
+  "zeigt": "Echter Clip: goldene Feuerwerks-Kugel am Nachthimmel",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 13,
+  "t0": 40.03
+ },
+ {
+  "satz": "Jede Zahl hat eine Quelle.",
+  "sek": 2.2,
+  "zeigt": "Schreibtisch mit Lampe, darauf die Quellenliste zum Video",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 14,
+  "t0": 42.99
+ },
+ {
+  "satz": "Titelkarte",
+  "sek": 4.6,
+  "zeigt": "Titelkarte vor dem Feuerwerk über den Dächern deiner Straße",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 45.19
+ },
+ {
+  "satz": "Kapitel 1",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 1 über dem Fabrikhang von Liuyang",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 49.79
+ },
+ {
+  "satz": "Zurück nach Liuyang, ein paar Wochen vor der Explosion.",
+  "sek": 3.6,
+  "zeigt": "Anzeigetafel klappt um: LIUYANG · APRIL – vor der Explosion",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit",
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 15,
+  "t0": 54.29
+ },
+ {
+  "satz": "Hier entsteht unsere Batterie: hundert Schuss in einem Karton.",
+  "sek": 2.21,
+  "zeigt": "Offene Werkstatt: Arbeiter an Tischen mit roten Papphülsen – hier entsteht unsere Batterie",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 16,
+  "t0": 57.89
+ },
+ {
+  "satz": "(Fortsetzung) Hier entsteht unsere Batterie: hundert S",
+  "sek": 2.21,
+  "zeigt": "Offene Werkstatt: Arbeiter an Tischen mit roten Papphülsen – hier entsteht unsere Batterie",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 16,
+  "t0": 60.1
+ },
+ {
+  "satz": "Liuyang hat mehr als 400 Feuerwerksfabriken.",
+  "sek": 3.36,
+  "zeigt": "Totale über die Reihen der Werkstätten am Hang",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 17,
+  "t0": 62.31
+ },
+ {
+  "satz": "Fast sieben von zehn Feuerwerks-Exporten Chinas kommen aus dieser einen Stadt.",
+  "sek": 4.94,
+  "zeigt": "Lichter-Raster: 7 von 10 Kartons markiert – fast 70 Prozent der Exporte aus Liuyang",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 18,
+  "t0": 65.67
+ },
+ {
+  "satz": "Und die Stadt hat eine Legende. Ein Mönch namens Li Tian soll Bambus mit Schwarzpulver gefüllt haben.",
+  "sek": 6.8,
+  "zeigt": "Tafel dreht sich: Legende vom Mönch Li Tian, Bambus mit Schwarzpulver",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:legende",
+  "i": 19,
+  "t0": 70.62
+ },
+ {
+  "satz": "Vor über 1000 Jahren, um böse Geister zu vertreiben.",
+  "sek": 3.52,
+  "zeigt": "Nah am Tisch: Hände, rote Papphülsen statt Bambus",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 21,
+  "t0": 77.42
+ },
+ {
+  "satz": "Heute ist ihm der wichtigste Tempel der Stadt geweiht.",
+  "sek": 3.24,
+  "zeigt": "Kartonstapel vor einer Werkstatt, in der Ferne die Berge",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:legende",
+  "i": 22,
+  "t0": 80.94
+ },
+ {
+  "satz": "Und Schwarzpulver treibt bis heute deine Rakete an.",
+  "sek": 2.2,
+  "zeigt": "Echter Clip: goldene Rakete zieht einen Funkenschweif in den Himmel",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 23,
+  "t0": 84.17
+ },
+ {
+  "satz": "Holzkohle, Schwefel, Salpeter.",
+  "sek": 4.15,
+  "zeigt": "Ablauf-Kette: Holzkohle, Schwefel, Salpeter werden zum Treibsatz",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 24,
+  "t0": 86.38
+ },
+ {
+  "satz": "Die Farben kommen von Metallen.",
+  "sek": 2.0,
+  "zeigt": "Querschnitt: die Batterie reißt auf, innen Schwarzpulver und leuchtende Farbsterne",
+  "animation": "Querschnitt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 25,
+  "t0": 90.53
+ },
+ {
+  "satz": "Strontium leuchtet rot, Barium grün, Kupfer blau.",
+  "sek": 3.99,
+  "zeigt": "Echter Clip: Feuerwerk in Weiß, Gold und Grün am Himmel",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 26,
+  "t0": 92.53
+ },
+ {
+  "satz": "Blau ist am schwierigsten. Klassisches Blau braucht große Hitze und Perchlorate, die der Schilddrüse schaden können.",
+  "sek": 7.04,
+  "zeigt": "Tafel dreht sich: Blau braucht Hitze und Perchlorate, die der Schilddrüse schaden können",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 27,
+  "t0": 96.52
+ },
+ {
+  "satz": "Bis 1998 ist Feuerwerk hier vor allem Heimarbeit.",
+  "sek": 4.4,
+  "zeigt": "Arbeiter am Tisch mit Hülsen – lange Handarbeit",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 29,
+  "t0": 103.56
+ },
+ {
+  "satz": "Heute wirbt die Stadt mit Maschinen und über 66000 Warn-Kameras.",
+  "sek": 4.96,
+  "zeigt": "Fallblatt-Zahl: über 66.000 Warn-Kameras",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 30,
+  "t0": 107.96
+ },
+ {
+  "satz": "Und trotzdem: vierter Mai.",
+  "sek": 2.39,
+  "zeigt": "Anzeigetafel klappt um: 4. MAI 2026",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 31,
+  "t0": 112.92
+ },
+ {
+  "satz": "Die Explosion tötet 37 Menschen. Dutzende werden verletzt.",
+  "sek": 4.32,
+  "zeigt": "Totale: über dem Werk steigt die Rauchsäule auf",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 32,
+  "t0": 115.3
+ },
+ {
+  "satz": "Die Firmenleitung wird festgenommen.",
+  "sek": 2.08,
+  "zeigt": "Trümmer und Glut, die Rauchsäule über dem Hang",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 34,
+  "t0": 119.62
+ },
+ {
+  "satz": "Alle Feuerwerksfabriken der Provinz müssen für Prüfungen stoppen.",
+  "sek": 4.15,
+  "zeigt": "Lichter-aus-Raster: alle Fabrik-Symbole werden dunkel – Stopp für Prüfungen",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 35,
+  "t0": 121.7
+ },
+ {
+  "satz": "Danach werden die Kontrollen strenger.",
+  "sek": 2.16,
+  "zeigt": "Die Werkstatt, gedämpftes Licht – die Kontrollen werden strenger",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 36,
+  "t0": 125.85
+ },
+ {
+  "satz": "Laut Branche dauert die Produktion deshalb länger.",
+  "sek": 2.73,
+  "zeigt": "Die Uhr am Rathaus läuft im Zeitraffer – die Produktion dauert länger",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 37,
+  "t0": 128.01
+ },
+ {
+  "satz": "Dazu kommen Pausen wegen Trockenheit und womöglich zu wenige Container für Gefahrgut.",
+  "sek": 5.36,
+  "zeigt": "Ablauf-Kette: Stopp, Kontrollen, Trockenheit, knappe Container (Angaben der Branche)",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 38,
+  "t0": 130.74
+ },
+ {
+  "satz": "Und im Rekordjahr davor kam vieles besonders früh.",
+  "sek": 4.15,
+  "zeigt": "Häuserzeilen-Balken: 2024, Rekordjahr 2025, 2026 im Vergleich",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 39,
+  "t0": 136.1
+ },
+ {
+  "satz": "Unsere Batterie ist trotzdem fertig.",
+  "sek": 2.2,
+  "zeigt": "Fertige Kartons stapeln sich vor der Werkstatt",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 40,
+  "t0": 140.25
+ },
+ {
+  "satz": "Doch ab jetzt gilt sie offiziell als explosiver Stoff.",
+  "sek": 3.47,
+  "zeigt": "Auf der Batterie klebt jetzt eine orange Gefahrgut-Raute 1.4G",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 41,
+  "t0": 142.45
+ },
+ {
+  "satz": "Warum das zählt, zeigt ein Unglück in den Niederlanden.",
+  "sek": 4.15,
+  "zeigt": "Modell-Karte: die Niederlande leuchten auf",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:enschede",
+  "i": 42,
+  "t0": 145.92
+ },
+ {
+  "satz": "Kapitel 2",
+  "sek": 3.99,
+  "zeigt": "Kapitelkarte 2 über dem Containerhafen",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 150.07
+ },
+ {
+  "satz": "Ein Hafen an der chinesischen Küste.",
+  "sek": 2.32,
+  "zeigt": "Containerhafen an der chinesischen Küste bei Nacht, Kräne über dem Schiff",
+  "animation": "Modellbahn-Warenstrom",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 43,
+  "t0": 154.06
+ },
+ {
+  "satz": "Unsere Batterie liegt im Karton, der Karton im Seecontainer.",
+  "sek": 3.92,
+  "zeigt": "Ein einzelner Container am Kai – darin unsere Kartons",
+  "animation": "Modellbahn-Warenstrom",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 44,
+  "t0": 156.38
+ },
+ {
+  "satz": "Außen klebt ein oranges Schild: Gefahrgut Klasse eins, explosive Stoffe.",
+  "sek": 2.84,
+  "zeigt": "An der Containerwand: oranges Schild Klasse 1, explosive Stoffe",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 45,
+  "t0": 160.3
+ },
+ {
+  "satz": "(Fortsetzung) Außen klebt ein oranges Schild: Gefahrgu",
+  "sek": 2.84,
+  "zeigt": "An der Containerwand: oranges Schild Klasse 1, explosive Stoffe",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 45,
+  "t0": 163.14
+ },
+ {
+  "satz": "Ein einziger Händler in Bremerhaven bekam für ein Silvester 500 Container.",
+  "sek": 5.01,
+  "zeigt": "Fallblatt-Zahl: 500 Container für einen Händler",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 46,
+  "t0": 165.98
+ },
+ {
+  "satz": "Die Fahrt übers Meer dauert rund einen Monat, oft länger.",
+  "sek": 3.68,
+  "zeigt": "Containerschiff allein auf dem nächtlichen Meer",
+  "animation": "Modellbahn-Warenstrom",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 47,
+  "t0": 170.98
+ },
+ {
+  "satz": "Und jede Fahrt ist ein Risiko.",
+  "sek": 2.4,
+  "zeigt": "Echter Clip: Containerschiff von oben, Bugwelle im offenen Meer",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:risiko",
+  "i": 48,
+  "t0": 174.66
+ },
+ {
+  "satz": "2016 geht eine große Reederei pleite.",
+  "sek": 3.36,
+  "zeigt": "Leitstand: auf dem Bildschirm ein Frachter im Abendlicht – 2016 geht eine Reederei pleite",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 49,
+  "t0": 177.06
+ },
+ {
+  "satz": "Ware des deutschen Marktführers steckt auf drei Schiffen fest.",
+  "sek": 3.52,
+  "zeigt": "Das Schiff mit den Containern liegt fest, kein Hafen in Sicht",
+  "animation": "Modellbahn-Warenstrom",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:risiko",
+  "i": 50,
+  "t0": 180.42
+ },
+ {
+  "satz": "Manche Konkurrenten bekommen laut Weco bis zu ein Fünftel ihrer Ware nicht.",
+  "sek": 4.36,
+  "zeigt": "Lichter-Raster: einer von fünf Kartons bleibt dunkel – bis zu 20 Prozent fehlen",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 51,
+  "t0": 183.94
+ },
+ {
+  "satz": "In Hamburg darf Feuerwerk im Hafen nicht einfach zwischengelagert werden.",
+  "sek": 4.15,
+  "zeigt": "Modell-Karte: Hamburg leuchtet auf",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 52,
+  "t0": 188.3
+ },
+ {
+  "satz": "Warum so streng? Weil große Mengen auf einmal explodieren können.",
+  "sek": 2.2,
+  "zeigt": "Die Containerbrücken über dem Schiff – warum so streng?",
+  "animation": "Warenstrom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:streng",
+  "i": 53,
+  "t0": 192.45
+ },
+ {
+  "satz": "(Fortsetzung) Warum so streng? Weil große Mengen auf e",
+  "sek": 2.21,
+  "zeigt": "Die Containerbrücken über dem Schiff – warum so streng?",
+  "animation": "Warenstrom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 53,
+  "t0": 194.65
+ },
+ {
+  "satz": "Enschede, Niederlande, 13. Mai 2000.",
+  "sek": 4.15,
+  "zeigt": "Modell-Karte: Enschede an der deutschen Grenze, Mai 2000",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 55,
+  "t0": 196.86
+ },
+ {
+  "satz": "Mitten in einem Wohnviertel steht ein Lager für Feuerwerk.",
+  "sek": 2.95,
+  "zeigt": "Nachmittag in Enschede: Reihenhäuser, mittendrin das Lager mit Bunkern und Containern",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:enschede",
+  "i": 56,
+  "t0": 201.01
+ },
+ {
+  "satz": "Um Viertel vor drei knallt es dort zum ersten Mal.",
+  "sek": 3.04,
+  "zeigt": "Am Lager steigt erster Rauch auf, Feuerschein an einem Container",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "zeit",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 57,
+  "t0": 203.96
+ },
+ {
+  "satz": "Die Feuerwehr rückt an.",
+  "sek": 1.6,
+  "zeigt": "Echter Clip: Blaulicht eines Löschfahrzeugs in der Dunkelheit",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 58,
+  "t0": 207.0
+ },
+ {
+  "satz": "Um 15:34 Uhr explodiert ein Container.",
+  "sek": 3.36,
+  "zeigt": "Feuerwehr vor dem Lager, dann explodiert ein Container",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "zeit",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 59,
+  "t0": 208.6
+ },
+ {
+  "satz": "Eine Minute später fliegt das ganze Lager in die Luft.",
+  "sek": 2.95,
+  "zeigt": "Von oben: das ganze Lager fliegt in die Luft, Rauchpilz über dem Viertel",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "zeit",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 60,
+  "t0": 211.96
+ },
+ {
+  "satz": "23 Menschen sterben, darunter vier Feuerwehrleute.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: 23 Tote, darunter 4 Feuerwehrleute",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 61,
+  "t0": 214.91
+ },
+ {
+  "satz": "Fast 1000 werden verletzt.",
+  "sek": 2.0,
+  "zeigt": "Ruinen und Rauch, die Feuerwehr im Blaulicht",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 62,
+  "t0": 219.06
+ },
+ {
+  "satz": "200 Häuser sind völlig zerstört.",
+  "sek": 2.64,
+  "zeigt": "Wo das Viertel stand: nur noch Trümmer",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 63,
+  "t0": 221.06
+ },
+ {
+  "satz": "Auf dem Gelände lagen rund 177 Tonnen Feuerwerk. Fast 20 Tonnen mehr als erlaubt.",
+  "sek": 6.32,
+  "zeigt": "Häuserzeilen-Balken: erlaubt 158,5 Tonnen, gelagert 177 Tonnen",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 64,
+  "t0": 223.7
+ },
+ {
+  "satz": "Die Firma ließ seit Jahren in China produzieren.",
+  "sek": 2.96,
+  "zeigt": "Kartonstapel in der Fabrik in China",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 66,
+  "t0": 230.02
+ },
+ {
+  "satz": "Und vieles war gefährlicher, als die Etiketten sagten.",
+  "sek": 3.12,
+  "zeigt": "Das Etikett auf dem Karton: harmloser als der Inhalt",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 67,
+  "t0": 232.98
+ },
+ {
+  "satz": "Eine Untersuchungskommission gab der Firma und den Behörden die Schuld.",
+  "sek": 3.9,
+  "zeigt": "Dokument: Untersuchungskommission – Firma und Behörden verantwortlich",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 68,
+  "t0": 236.1
+ },
+ {
+  "satz": "Seitdem verbieten die Niederlande Feuerwerkslager in Wohngebieten.",
+  "sek": 4.15,
+  "zeigt": "Modell-Karte Niederlande: keine Feuerwerkslager mehr in Wohngebieten",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 69,
+  "t0": 240.0
+ },
+ {
+  "satz": "Die EU verschärft ihre Regeln für Störfälle und nennt Enschede ausdrücklich.",
+  "sek": 2.2,
+  "zeigt": "Dokument: EU-Richtlinie 2003 nennt Enschede ausdrücklich",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:streng",
+  "i": 70,
+  "t0": 244.15
+ },
+ {
+  "satz": "(Fortsetzung) Die EU verschärft ihre Regeln für Störfä",
+  "sek": 2.41,
+  "zeigt": "Dokument: EU-Richtlinie 2003 nennt Enschede ausdrücklich",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 70,
+  "t0": 246.35
+ },
+ {
+  "satz": "Übrigens: Dreh deine Batterie mal um.",
+  "sek": 2.56,
+  "zeigt": "Unsere Batterie auf der Werkbank – Fun Fact",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:nummer",
+  "i": 71,
+  "t0": 248.76
+ },
+ {
+  "satz": "Dort steht ein C-E-Zeichen mit einer Nummer.",
+  "sek": 2.64,
+  "zeigt": "Seitenetikett: CE-Zeichen mit einer vierstelligen Nummer",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 72,
+  "t0": 251.32
+ },
+ {
+  "satz": "Null fünf acht neun heißt: Geprüft hat die Bundesanstalt für Materialforschung.",
+  "sek": 4.94,
+  "zeigt": "Tafel dreht sich: CE 0589 steht für die Bundesanstalt für Materialforschung",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:nummer",
+  "i": 73,
+  "t0": 253.96
+ },
+ {
+  "satz": "Andere Nummern stehen für andere Prüfstellen in der EU.",
+  "sek": 3.28,
+  "zeigt": "Das Etikett mit CE-Zeichen und Prüfnummer, nah",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 74,
+  "t0": 258.9
+ },
+ {
+  "satz": "Unsere Batterie hat Deutschland erreicht.",
+  "sek": 2.4,
+  "zeigt": "Echter Clip: Containerterminal von oben, Brücken über den Stapeln",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:knapp",
+  "i": 75,
+  "t0": 262.18
+ },
+ {
+  "satz": "Jetzt wartet sie im Lager.",
+  "sek": 1.76,
+  "zeigt": "Lager in Deutschland: Hochregale voller Kartons",
+  "animation": "Lagerbestand-Turm",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 76,
+  "t0": 264.58
+ },
+ {
+  "satz": "Auf genau drei Tage im Jahr.",
+  "sek": 2.44,
+  "zeigt": "Anzeigetafel klappt: 29.12. – 30.12. – 31.12.",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:dreitage",
+  "i": 77,
+  "t0": 266.34
+ },
+ {
+  "satz": "Kapitel 3",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 3 im Supermarkt",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 268.78
+ },
+ {
+  "satz": "Neunundzwanzigster Dezember, 8 Uhr morgens.",
+  "sek": 3.12,
+  "zeigt": "Die Rathausuhr springt auf 8 Uhr – 29. Dezember",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:dreitage",
+  "i": 78,
+  "t0": 273.28
+ },
+ {
+  "satz": "Ein Supermarkt öffnet.",
+  "sek": 1.68,
+  "zeigt": "Der Supermarkt öffnet, Kunden strömen zur Feuerwerks-Palette",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 79,
+  "t0": 276.4
+ },
+ {
+  "satz": "Ab heute dürfen Raketen und Batterien an Erwachsene verkauft werden.",
+  "sek": 3.84,
+  "zeigt": "Schild: Verkauf an Erwachsene ab 18, nur drei Tage",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 80,
+  "t0": 278.08
+ },
+ {
+  "satz": "Drei Tage lang, dann ist Schluss.",
+  "sek": 2.16,
+  "zeigt": "Anzeigetafel zählt: TAG 1 – TAG 2 – TAG 3 – SCHLUSS",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 81,
+  "t0": 281.92
+ },
+ {
+  "satz": "So steht es in der Sprengstoffverordnung.",
+  "sek": 2.31,
+  "zeigt": "Dokument: Paragraf 22 der Sprengstoffverordnung",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 82,
+  "t0": 284.08
+ },
+ {
+  "satz": "Der Herstellerverband meldet für letztes Silvester 192 Millionen Euro Umsatz.",
+  "sek": 5.57,
+  "zeigt": "Häuserzeilen-Balken: 122 Millionen 2019, 192 Millionen letztes Silvester",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 83,
+  "t0": 286.39
+ },
+ {
+  "satz": "Vor Corona waren es 122 Millionen.",
+  "sek": 2.2,
+  "zeigt": "Echter Clip: rote, weiße und blaue Feuerwerkskugeln am Nachthimmel",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 84,
+  "t0": 291.96
+ },
+ {
+  "satz": "Mehr als die Hälfte des Umsatzes machen Batterien wie unsere.",
+  "sek": 4.15,
+  "zeigt": "Lichter-Raster: mehr als die Hälfte – Batterien",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 85,
+  "t0": 294.16
+ },
+ {
+  "satz": "Wer bekommt das Geld? Der Größte ist Weco aus Eitorf in Nordrhein-Westfalen.",
+  "sek": 4.3,
+  "zeigt": "Modell-Karte: Eitorf in Nordrhein-Westfalen leuchtet auf – wer bekommt das Geld?",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:geld",
+  "i": 86,
+  "t0": 298.31
+ },
+ {
+  "satz": "Nach eigenen Angaben hat Weco fast zwei Drittel des Marktes.",
+  "sek": 4.15,
+  "zeigt": "Lichter-Raster: zwei von drei Raketen – fast zwei Drittel des Marktes",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 88,
+  "t0": 302.61
+ },
+ {
+  "satz": "Rund 85 Prozent seiner Ware kommen aus China.",
+  "sek": 4.15,
+  "zeigt": "Warenstrom-Karte: rund 85 Prozent der Weco-Ware aus China",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 89,
+  "t0": 306.76
+ },
+ {
+  "satz": "Im Geschäftsjahr bis April 2024 setzte Weco rund 136 Millionen Euro um.",
+  "sek": 6.3,
+  "zeigt": "Fallblatt-Zahl: 136 Millionen Euro Umsatz",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:geld",
+  "i": 90,
+  "t0": 310.91
+ },
+ {
+  "satz": "17 Millionen blieben als Gewinn. Jeder achte Euro.",
+  "sek": 4.15,
+  "zeigt": "Lichter-Raster: einer von acht Euro – 17 Millionen Gewinn",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 91,
+  "t0": 317.21
+ },
+ {
+  "satz": "Der Händler aus Bremerhaven heißt Comet. Er gehört einem chinesischen Handelskonzern.",
+  "sek": 4.73,
+  "zeigt": "Modell-Karte: Bremerhaven an der Nordsee leuchtet auf",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 93,
+  "t0": 321.36
+ },
+ {
+  "satz": "Dann kommen die Supermärkte.",
+  "sek": 1.82,
+  "zeigt": "Der Supermarkt mit der Feuerwerks-Palette",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 95,
+  "t0": 326.09
+ },
+ {
+  "satz": "Wie viel sie an einer Batterie verdienen, ist nicht öffentlich.",
+  "sek": 3.28,
+  "zeigt": "Kartons im Regal – die Marge bleibt verborgen",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:marge",
+  "i": 96,
+  "t0": 327.91
+ },
+ {
+  "satz": "Und in jedem Kassenpreis stecken 19 Prozent Mehrwertsteuer.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: 19 Prozent Mehrwertsteuer",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 97,
+  "t0": 331.19
+ },
+ {
+  "satz": "Doch jeder achte Euro Gewinn ist für Weco keine Regel.",
+  "sek": 3.13,
+  "zeigt": "Dokument: Auswertung des Weco-Jahresabschlusses",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 98,
+  "t0": 335.34
+ },
+ {
+  "satz": "Vor Corona blieben laut Jahresabschluss keine 3 Cent Betriebsgewinn pro Euro.",
+  "sek": 4.92,
+  "zeigt": "Fallblatt-Zahl: 2,6 Cent Betriebsgewinn pro Euro",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 99,
+  "t0": 338.47
+ },
+ {
+  "satz": "Denn das ganze Jahr hängt an diesen drei Tagen. Bei Weco sind es 95 Prozent des Umsatzes.",
+  "sek": 6.08,
+  "zeigt": "Lichter-Raster: 19 von 20 Raketen markiert – 95 Prozent an Silvester",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 100,
+  "t0": 343.39
+ },
+ {
+  "satz": "Und dann fallen sie aus.",
+  "sek": 1.76,
+  "zeigt": "Das Regal leert sich, die Palette steht leer",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:ausfall",
+  "i": 102,
+  "t0": 349.47
+ },
+ {
+  "satz": "Dezember 2020, Corona.",
+  "sek": 2.88,
+  "zeigt": "Anzeigetafel klappt: DEZEMBER 2020 · CORONA",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 103,
+  "t0": 351.23
+ },
+ {
+  "satz": "Eine Woche vor dem Verkaufsstart tritt ein Verkaufsverbot in Kraft.",
+  "sek": 3.82,
+  "zeigt": "Schild am leeren Regal: Kein Verkauf von Silvesterfeuerwerk",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 104,
+  "t0": 354.11
+ },
+ {
+  "satz": "Die Branche zieht vor Gericht und scheitert am achtundzwanzigsten Dezember.",
+  "sek": 4.56,
+  "zeigt": "Tafel dreht sich: Eilanträge am 28.12.2020 abgelehnt",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 105,
+  "t0": 357.93
+ },
+ {
+  "satz": "Die Richter wollen die Krankenhäuser entlasten.",
+  "sek": 2.48,
+  "zeigt": "Notaufnahme mit Rettungswagen und Blaulicht",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 106,
+  "t0": 362.49
+ },
+ {
+  "satz": "Die gesamte Ware geht zurück in die Lager.",
+  "sek": 2.64,
+  "zeigt": "Das Lager füllt sich wieder mit den Kartons",
+  "animation": "Lagerbestand-Turm",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:ausfall",
+  "i": 107,
+  "t0": 364.97
+ },
+ {
+  "satz": "Ein Jahr später gilt das Verbot noch einmal.",
+  "sek": 2.64,
+  "zeigt": "Anzeigetafel klappt: DEZEMBER 2021 · WIEDER VERBOT",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 108,
+  "t0": 367.61
+ },
+ {
+  "satz": "Bis heute steht in der Verordnung ein seltsamer Satz: im Jahr 2021 nicht.",
+  "sek": 2.91,
+  "zeigt": "Dokument: Paragraf 22, markiert der Satz 'im Jahr 2021 nicht'",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit",
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 109,
+  "t0": 370.25
+ },
+ {
+  "satz": "(Fortsetzung) Bis heute steht in der Verordnung ein se",
+  "sek": 2.68,
+  "zeigt": "Dokument: Paragraf 22, markiert der Satz 'im Jahr 2021 nicht'",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit",
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 109,
+  "t0": 373.16
+ },
+ {
+  "satz": "Weco setzt in diesen Jahren jeweils weniger als 20 Millionen Euro um.",
+  "sek": 4.3,
+  "zeigt": "Häuserzeilen-Balken: 158 Millionen 2022/23 gegen unter 20 Millionen in den Corona-Jahren",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 110,
+  "t0": 375.84
+ },
+ {
+  "satz": "In einem Jahr stehen 25 Millionen Verlust in den Büchern.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: minus 25 Millionen Euro Verlust",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 111,
+  "t0": 380.14
+ },
+ {
+  "satz": "Das Werk in Freiberg in Sachsen mit rund hundert Jobs schließt.",
+  "sek": 4.15,
+  "zeigt": "Modell-Karte: Freiberg in Sachsen – das Werk schließt",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 112,
+  "t0": 384.29
+ },
+ {
+  "satz": "Der Staat zahlt der Branche für 2020 rund siebenund20 Millionen Euro Hilfen.",
+  "sek": 5.61,
+  "zeigt": "Fallblatt-Zahl: rund 27 Millionen Euro Hilfen",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 113,
+  "t0": 388.44
+ },
+ {
+  "satz": "Und in den Krankenhäusern?",
+  "sek": 1.68,
+  "zeigt": "Die Notaufnahme in der Neujahrsnacht",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:klinik",
+  "i": 114,
+  "t0": 394.05
+ },
+ {
+  "satz": "Laut Krankenhausgesellschaft kommen am Neujahrstag 2021 zweiunddreißig Menschen wegen Feuerwerk stationär in eine Klinik.",
+  "sek": 4.24,
+  "zeigt": "Die Notaufnahme, Rettungswagen vor dem Tor",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 115,
+  "t0": 395.73
+ },
+ {
+  "satz": "(Fortsetzung) Laut Krankenhausgesellschaft kommen am N",
+  "sek": 4.24,
+  "zeigt": "Die Notaufnahme, Rettungswagen vor dem Tor",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "zeit",
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 115,
+  "t0": 399.97
+ },
+ {
+  "satz": "Am Neujahrstag 2025 sind es hundert. Gut dreimal so viele.",
+  "sek": 5.16,
+  "zeigt": "Häuserzeilen-Balken: 32 Fälle 2021, 100 Fälle 2025 – gut dreimal so viele",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:klinik",
+  "i": 116,
+  "t0": 404.21
+ },
+ {
+  "satz": "Damals galten allerdings auch Kontaktbeschränkungen.",
+  "sek": 3.12,
+  "zeigt": "Die Modellstadt mit wenigen Lichtern – Kontaktbeschränkungen",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 118,
+  "t0": 409.37
+ },
+ {
+  "satz": "Doch die eigentliche Rechnung kommt erst nach Mitternacht.",
+  "sek": 3.64,
+  "zeigt": "Die Rathausuhr rückt auf kurz vor Mitternacht",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:mitternacht",
+  "i": 119,
+  "t0": 412.49
+ },
+ {
+  "satz": "Kapitel 4",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 4 in deiner Straße",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 416.13
+ },
+ {
+  "satz": "Einunddreißigster Dezember, kurz vor Mitternacht.",
+  "sek": 3.2,
+  "zeigt": "Rathausuhr: 23:58 am 31. Dezember",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 120,
+  "t0": 420.63
+ },
+ {
+  "satz": "Deine Straße.",
+  "sek": 1.36,
+  "zeigt": "Deine Straße bei Nacht, Leute auf dem Bürgersteig",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 121,
+  "t0": 423.83
+ },
+ {
+  "satz": "Unsere Batterie steht auf dem Bürgersteig.",
+  "sek": 2.4,
+  "zeigt": "Unsere Batterie steht auf dem Bürgersteig",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 122,
+  "t0": 425.19
+ },
+ {
+  "satz": "Die Zündschnur brennt.",
+  "sek": 1.81,
+  "zeigt": "Echter Clip: eine Hand zündet die Zündschnur, Funken sprühen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 123,
+  "t0": 427.59
+ },
+ {
+  "satz": "0 Uhr.",
+  "sek": 1.04,
+  "zeigt": "Anzeigetafel klappt auf 00:00",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 124,
+  "t0": 429.4
+ },
+ {
+  "satz": "Hundert Schuss in den Himmel.",
+  "sek": 1.76,
+  "zeigt": "Hundert Schuss: Raketen steigen, der Himmel explodiert in Farben",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 125,
+  "t0": 430.44
+ },
+ {
+  "satz": "Raketen steigen bis zu 100 Meter hoch.",
+  "sek": 2.8,
+  "zeigt": "Blick nach oben: Bursts in Rot, Grün, Gold über den Dächern",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 126,
+  "t0": 432.2
+ },
+ {
+  "satz": "Was danach kommt, wissen wir vom letzten Silvester.",
+  "sek": 3.12,
+  "zeigt": "Echter Clip: Stadt von oben in der Silvesternacht, Feuerwerk überall",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 127,
+  "t0": 435.0
+ },
+ {
+  "satz": "Allein die Berliner Feuerwehr rückte damals über achtzehnhundertmal aus.",
+  "sek": 2.24,
+  "zeigt": "Leitstand der Feuerwehr: auf den Bildschirmen Blaulicht und Löschfahrzeuge",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 128,
+  "t0": 438.12
+ },
+ {
+  "satz": "(Fortsetzung) Allein die Berliner Feuerwehr rückte dam",
+  "sek": 2.24,
+  "zeigt": "Leitstand der Feuerwehr: auf den Bildschirmen Blaulicht und Löschfahrzeuge",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 128,
+  "t0": 440.36
+ },
+ {
+  "satz": "Fast drei Einsätze pro Minute, zwischen 19 Uhr abends und 6 Uhr morgens.",
+  "sek": 4.72,
+  "zeigt": "Fallblatt-Zahl: 1.830 Einsätze, fast drei pro Minute",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 129,
+  "t0": 442.6
+ },
+ {
+  "satz": "Die Polizei zog dort über zweihunderttausend Stück Pyrotechnik aus dem Verkehr.",
+  "sek": 4.96,
+  "zeigt": "Lichter-Raster: die Hälfte markiert – über 220.000 Stück, rund die Hälfte Kategorie 4",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 130,
+  "t0": 447.32
+ },
+ {
+  "satz": "Rund die Hälfte davon Kategorie vier: Bomben und Raketen für Profis.",
+  "sek": 2.36,
+  "zeigt": "Echter Clip: große rote Feuerwerkskugeln explodieren über Bäumen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 131,
+  "t0": 452.28
+ },
+ {
+  "satz": "(Fortsetzung) Rund die Hälfte davon Kategorie vier: Bo",
+  "sek": 2.36,
+  "zeigt": "Echter Clip: große rote Feuerwerkskugeln explodieren über Bäumen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 131,
+  "t0": 454.64
+ },
+ {
+  "satz": "Zünden dürfen die nur Fachleute mit Erlaubnis.",
+  "sek": 3.01,
+  "zeigt": "Große Bursts über den Dächern",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 132,
+  "t0": 457.0
+ },
+ {
+  "satz": "Dann die Augenkliniken.",
+  "sek": 1.92,
+  "zeigt": "Rettungswagen vor der Klinik, Blaulicht",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 133,
+  "t0": 460.01
+ },
+ {
+  "satz": "In einer Umfrage zählten sie siebenhundertfünfundsiebzig Augenverletzungen durch Feuerwerk.",
+  "sek": 5.2,
+  "zeigt": "Fallblatt-Zahl klappt auf 775 Augenverletzungen in einer Nacht",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 134,
+  "t0": 461.93
+ },
+ {
+  "satz": "Über zehn Jahre gilt: Mehr als die Hälfte hatte nicht selbst gezündet.",
+  "sek": 4.67,
+  "zeigt": "Lichter-Raster: mehr als die Hälfte der Figuren markiert – nicht selbst gezündet",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "teaser:wer",
+  "i": 135,
+  "t0": 467.13
+ },
+ {
+  "satz": "Sie waren Zuschauer, Passanten, oder es blieb unklar, wie es passierte.",
+  "sek": 2.2,
+  "zeigt": "Zuschauer auf dem Bürgersteig, über ihnen das Feuerwerk",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 136,
+  "t0": 471.8
+ },
+ {
+  "satz": "(Fortsetzung) Sie waren Zuschauer, Passanten, oder es ",
+  "sek": 2.2,
+  "zeigt": "Zuschauer auf dem Bürgersteig, über ihnen das Feuerwerk",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 136,
+  "t0": 474.0
+ },
+ {
+  "satz": "Rund vier von zehn waren Kinder und Jugendliche.",
+  "sek": 4.15,
+  "zeigt": "Tafel dreht sich: rund 4 von 10 Verletzten minderjährig",
+  "animation": "Anzeigetafel dreht sich (`motion` flip)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 137,
+  "t0": 476.2
+ },
+ {
+  "satz": "Dazu kommt die Luft.",
+  "sek": 1.58,
+  "zeigt": "Echter Clip: Feuerstrahl, Staub und Rauch wirbeln durch die Luft",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 138,
+  "t0": 480.35
+ },
+ {
+  "satz": "Das Umweltbundesamt rechnet mit rund 2000 Tonnen Feinstaub im Jahr durch Feuerwerk.",
+  "sek": 4.65,
+  "zeigt": "Fallblatt-Zahl: 2.050 Tonnen Feinstaub pro Jahr",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 139,
+  "t0": 481.93
+ },
+ {
+  "satz": "Knapp 1 Prozent des gesamten Feinstaubs, das meiste in einer Nacht.",
+  "sek": 4.46,
+  "zeigt": "Lichter-Raster: knapp ein Prozent – das meiste in einer Nacht",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 140,
+  "t0": 486.58
+ },
+ {
+  "satz": "Früher nannte das Amt mehr als das Doppelte.",
+  "sek": 4.15,
+  "zeigt": "Häuserzeilen-Balken: 4.500 Tonnen früher, 2.050 Tonnen heute",
+  "animation": "Häuserzeilen-Balken (`motion` bars)",
+  "inhalt": [
+   "zahl",
+   "vergleich"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 141,
+  "t0": 491.04
+ },
+ {
+  "satz": "Die neue Zahl stützt sich auf Messungen eines unabhängigen Instituts. Beauftragt hatte sie der Branchenverband.",
+  "sek": 2.2,
+  "zeigt": "Dokument: neue Messungen, beauftragt vom Branchenverband",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 142,
+  "t0": 495.19
+ },
+ {
+  "satz": "(Fortsetzung) Die neue Zahl stützt sich auf Messungen ",
+  "sek": 2.93,
+  "zeigt": "Dokument: neue Messungen, beauftragt vom Branchenverband",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 142,
+  "t0": 497.39
+ },
+ {
+  "satz": "Das Amt hält die Methode für korrekt.",
+  "sek": 2.48,
+  "zeigt": "Der Schreibtisch mit dem Dokument des Umweltbundesamts",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 144,
+  "t0": 500.32
+ },
+ {
+  "satz": "Am Morgen kommt die Stadtreinigung.",
+  "sek": 2.16,
+  "zeigt": "Neujahrsmorgen: Müll auf der Straße, die orange Kehrmaschine kommt",
+  "animation": "Tag-Nacht-Zeitraffer",
+  "inhalt": [
+   "zeit",
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 145,
+  "t0": 502.8
+ },
+ {
+  "satz": "In Berlin rückten ab 3 Uhr fünfhundert Leute aus.",
+  "sek": 2.57,
+  "zeigt": "Echter Clip: Kehrmaschine mit oranger Bürste reinigt die Straße",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 146,
+  "t0": 504.96
+ },
+ {
+  "satz": "Sie sammelten über fünfhundert Kubikmeter Silvestermüll ein.",
+  "sek": 4.15,
+  "zeigt": "Fallblatt-Zahl: 513 Kubikmeter Silvestermüll",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 147,
+  "t0": 507.53
+ },
+ {
+  "satz": "Auch leere Kartons wie unseren.",
+  "sek": 2.2,
+  "zeigt": "Zwischen dem Müll: ein leerer roter Karton wie unserer",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 148,
+  "t0": 511.68
+ },
+ {
+  "satz": "Kapitel 5",
+  "sek": 4.5,
+  "zeigt": "Kapitelkarte 5 über der Modellstadt",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": -1,
+  "t0": 513.88
+ },
+ {
+  "satz": "Also: Wer verdient an deinem Feuerwerk?",
+  "sek": 2.96,
+  "zeigt": "Leitstand: drei Bildschirme – Fabrik, Importeur, Kasse",
+  "animation": "Steuerzentrale",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 149,
+  "t0": 518.38
+ },
+ {
+  "satz": "Eine genaue Aufteilung des Preises veröffentlicht niemand.",
+  "sek": 3.44,
+  "zeigt": "Dokument: Preisaufteilung einer Batterie – Felder leer, nicht veröffentlicht",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 150,
+  "t0": 521.34
+ },
+ {
+  "satz": "Aber die Reise unserer Batterie zeigt das Muster.",
+  "sek": 4.15,
+  "zeigt": "Ablauf-Kette: Liuyang, Container, Lager, Supermarkt, deine Straße",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "",
+  "i": 151,
+  "t0": 524.78
+ },
+ {
+  "satz": "Am Anfang eine Stadt in China, die mit Feuerwerk Milliarden umsetzt.",
+  "sek": 3.16,
+  "zeigt": "Der Hang mit den Werkstätten von Liuyang",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 152,
+  "t0": 528.93
+ },
+ {
+  "satz": "Das Risiko in der Fabrik tragen ihre Arbeiter.",
+  "sek": 2.96,
+  "zeigt": "Die Arbeiter in der offenen Werkstatt",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 153,
+  "t0": 532.09
+ },
+ {
+  "satz": "Dann die Importeure wie Weco.",
+  "sek": 2.48,
+  "zeigt": "Das Lager eines Importeurs in Deutschland",
+  "animation": "Lagerbestand-Turm",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 154,
+  "t0": 535.05
+ },
+ {
+  "satz": "Zuletzt blieb jeder achte Euro als Gewinn.",
+  "sek": 3.2,
+  "zeigt": "Volle Palette im Supermarkt – ein gutes Jahr",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 155,
+  "t0": 537.53
+ },
+ {
+  "satz": "In schlechten bricht fast der ganze Umsatz weg.",
+  "sek": 2.96,
+  "zeigt": "Die Palette leert sich – schlechte Jahre",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 156,
+  "t0": 540.73
+ },
+ {
+  "satz": "Was die Supermärkte verdienen, bleibt ihr Geheimnis.",
+  "sek": 3.14,
+  "zeigt": "Die Kartons im Regal – was der Händler verdient, bleibt geheim",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:marge",
+  "i": 157,
+  "t0": 543.69
+ },
+ {
+  "satz": "Einen festen Anteil hat nur der Staat.",
+  "sek": 2.48,
+  "zeigt": "Die Modellstadt bei Nacht, Rathaus in der Mitte",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 158,
+  "t0": 546.83
+ },
+ {
+  "satz": "Von jedem Euro an der Kasse gehen rund 16 Cent als Mehrwertsteuer an ihn.",
+  "sek": 4.72,
+  "zeigt": "Lichter-Raster: 8 von 50 Münzen markiert – rund 16 Cent je Euro",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 159,
+  "t0": 549.31
+ },
+ {
+  "satz": "Doch auch das ist nicht sicher. Zu Silvester 2020 nahm er daran kaum etwas ein und zahlte der Branche Hilfen.",
+  "sek": 3.54,
+  "zeigt": "Schild am leeren Regal: 2020 kein Verkauf – kaum Steuer, dafür Hilfen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 160,
+  "t0": 554.03
+ },
+ {
+  "satz": "(Fortsetzung) Doch auch das ist nicht sicher. Zu Silve",
+  "sek": 3.54,
+  "zeigt": "Schild am leeren Regal: 2020 kein Verkauf – kaum Steuer, dafür Hilfen",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 160,
+  "t0": 557.57
+ },
+ {
+  "satz": "Das Geld fließt an drei Tagen.",
+  "sek": 2.16,
+  "zeigt": "Anzeigetafel: 3 TAGE GELD",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 162,
+  "t0": 561.11
+ },
+ {
+  "satz": "Die Rechnung kommt in einer Nacht.",
+  "sek": 2.08,
+  "zeigt": "Der Himmel über deiner Straße voller Bursts – die Rechnung in einer Nacht",
+  "animation": "Zahl in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "frage:zukunft",
+  "i": 163,
+  "t0": 563.27
+ },
+ {
+  "satz": "Sie landet bei Kliniken, Feuerwehr und Stadtreinigung. Und oft bei Menschen, die selbst gar nicht gezündet haben.",
+  "sek": 5.95,
+  "zeigt": "Ablauf-Kette: Kliniken, Feuerwehr, Stadtreinigung, Unbeteiligte",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:haupt",
+  "i": 164,
+  "t0": 565.35
+ },
+ {
+  "satz": "Und rund um Deutschland ändert sich etwas.",
+  "sek": 4.15,
+  "zeigt": "Modell-Karte Europa: rund um Deutschland gehen Lichter an",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 166,
+  "t0": 571.3
+ },
+ {
+  "satz": "Die Niederlande verbieten privates Feuerwerk ab diesem Jahreswechsel.",
+  "sek": 4.15,
+  "zeigt": "Warenstrom-Karte Europa: die Niederlande färben sich – Verbot ab 2026/27",
+  "animation": "Warenstrom-Karte (`motion` map)",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 167,
+  "t0": 575.45
+ },
+ {
+  "satz": "Für Händler und Importeure legen sie bis zu 100 Millionen Euro Entschädigung zurück.",
+  "sek": 4.3,
+  "zeigt": "Fallblatt-Zahl: bis zu 100 Millionen Euro Entschädigung",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 168,
+  "t0": 579.6
+ },
+ {
+  "satz": "Zum Vergleich: Letztes Silvester setzte die Branche dort 129 Millionen um.",
+  "sek": 5.69,
+  "zeigt": "Modell-Karte Niederlande: letztes Silvester 129 Millionen Umsatz",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 169,
+  "t0": 583.9
+ },
+ {
+  "satz": "Die Schweiz stimmte Ende November gegen lautes Feuerwerk von Privatleuten. Und Deutschland?",
+  "sek": 5.7,
+  "zeigt": "Modell-Karte: die Schweiz leuchtet auf – Abstimmung 29.11.2026",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort",
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 170,
+  "t0": 589.59
+ },
+ {
+  "satz": "Über 3 Millionen haben eine Petition der Berliner Polizeigewerkschaft für ein Verbot unterschrieben.",
+  "sek": 5.52,
+  "zeigt": "Fallblatt-Zahl: rund 3,4 Millionen Unterschriften",
+  "animation": "Fallblatt-Zahl (`motion` counter)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 172,
+  "t0": 595.29
+ },
+ {
+  "satz": "In einer Umfrage in ihrem Auftrag sind 69 Prozent dafür.",
+  "sek": 4.24,
+  "zeigt": "Lichter-Raster: 69 Prozent für ein Verbot (Umfrage im Auftrag der GdP)",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 173,
+  "t0": 600.81
+ },
+ {
+  "satz": "In einer Umfrage der Branche nennen 84 Prozent Feuerwerk eine Tradition.",
+  "sek": 5.04,
+  "zeigt": "Lichter-Raster: 84 Prozent nennen Feuerwerk Tradition (Umfrage der Branche)",
+  "animation": "Lichter-aus-Raster (`motion` grid)",
+  "inhalt": [
+   "zahl"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 174,
+  "t0": 605.05
+ },
+ {
+  "satz": "Beides kann gleichzeitig stimmen.",
+  "sek": 2.18,
+  "zeigt": "Deine Straße mit Feuerwerk und Zuschauern – beides kann stimmen",
+  "animation": "Menschen reagieren",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 175,
+  "t0": 610.09
+ },
+ {
+  "satz": "Die Innenminister fanden Anfang Dezember keine Mehrheit für eine Änderung.",
+  "sek": 4.16,
+  "zeigt": "Dokument: Innenministerkonferenz Dezember 2026 – keine Mehrheit",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 176,
+  "t0": 612.27
+ },
+ {
+  "satz": "Die Union sagt: Probleme einzelner Großstädte rechtfertigen kein neues Bundesrecht.",
+  "sek": 2.83,
+  "zeigt": "Die Modellstadt: einzelne Großstädte gegen ein Bundesgesetz",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 177,
+  "t0": 616.43
+ },
+ {
+  "satz": "(Fortsetzung) Die Union sagt: Probleme einzelner Großs",
+  "sek": 2.83,
+  "zeigt": "Die Modellstadt: einzelne Großstädte gegen ein Bundesgesetz",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 177,
+  "t0": 619.26
+ },
+ {
+  "satz": "Ein anderer Branchenverband fordert umgekehrt zusätzliche Feuerwerkstage.",
+  "sek": 2.24,
+  "zeigt": "Anzeigetafel klappt: 8. MÄRZ – 1. MAI – 3. OKTOBER",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 178,
+  "t0": 622.09
+ },
+ {
+  "satz": "(Fortsetzung) Ein anderer Branchenverband fordert umge",
+  "sek": 2.24,
+  "zeigt": "Anzeigetafel klappt: 8. MÄRZ – 1. MAI – 3. OKTOBER",
+  "animation": "Countdown in der Welt",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 178,
+  "t0": 624.33
+ },
+ {
+  "satz": "Für dieses Silvester ändert sich in Deutschland nichts.",
+  "sek": 2.53,
+  "zeigt": "Das volle Regal im Supermarkt – für dieses Silvester ändert sich nichts",
+  "animation": "Regale leeren sich",
+  "inhalt": [
+   "zeit"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "antwort:zukunft",
+  "i": 179,
+  "t0": 626.57
+ },
+ {
+  "satz": "Wie geht es weiter? Drei Szenarien.",
+  "sek": 4.15,
+  "zeigt": "Karten-Stapel: drei Szenarien für Deutschland",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "frage:szenario",
+  "i": 180,
+  "t0": 629.1
+ },
+ {
+  "satz": "Erstens: Alles bleibt, wie es ist.",
+  "sek": 2.2,
+  "zeigt": "Der Containerhafen in China – Szenario 1",
+  "animation": "Warenstrom",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 182,
+  "t0": 633.25
+ },
+ {
+  "satz": "Dann kommen die Container weiter aus Liuyang.",
+  "sek": 2.63,
+  "zeigt": "Echter Clip: Containerschiff im Abendlicht auf dem Meer",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 183,
+  "t0": 635.45
+ },
+ {
+  "satz": "Und die Rechnung nach Mitternacht auch.",
+  "sek": 2.08,
+  "zeigt": "Echter Clip: Raketen steigen über Häusern einer Stadt auf",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 184,
+  "t0": 638.08
+ },
+ {
+  "satz": "Zweitens: Deutschland macht es wie die Niederlande.",
+  "sek": 4.15,
+  "zeigt": "Modell-Karte Europa: Deutschland wie die Niederlande – Szenario 2",
+  "animation": "Modell-Karte",
+  "inhalt": [
+   "ort"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 185,
+  "t0": 640.16
+ },
+ {
+  "satz": "Dann verlieren Händler wie Weco ihr Hauptgeschäft. Und auch hier ginge es um Entschädigung.",
+  "sek": 2.2,
+  "zeigt": "Die leere Palette im Supermarkt – Hauptgeschäft weg",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 186,
+  "t0": 644.31
+ },
+ {
+  "satz": "(Fortsetzung) Dann verlieren Händler wie Weco ihr Haup",
+  "sek": 2.2,
+  "zeigt": "Die leere Palette im Supermarkt – Hauptgeschäft weg",
+  "animation": "Lichter gehen aus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 186,
+  "t0": 646.51
+ },
+ {
+  "satz": "Drittens: ein Mittelweg.",
+  "sek": 2.32,
+  "zeigt": "Die Modellstadt bei Nacht – Szenario 3",
+  "animation": "Leben in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 188,
+  "t0": 648.71
+ },
+ {
+  "satz": "Mehr Verbotszonen in den Städten, dafür öffentliche Feuerwerke oder Drohnenshows.",
+  "sek": 2.64,
+  "zeigt": "Echter Clip: öffentliches Feuerwerk über dem Wasser",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 189,
+  "t0": 651.03
+ },
+ {
+  "satz": "(Fortsetzung) Mehr Verbotszonen in den Städten, dafür ",
+  "sek": 2.64,
+  "zeigt": "Echter Clip: öffentliches Feuerwerk über dem Wasser",
+  "animation": "Bildschirm in der Welt",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 189,
+  "t0": 653.67
+ },
+ {
+  "satz": "Dann wandert ein Teil des Geldes vom Supermarkt zu den Veranstaltern.",
+  "sek": 4.15,
+  "zeigt": "Ablauf-Kette: das Geld wandert vom Supermarkt zu den Veranstaltern",
+  "animation": "Ablauf-Kette 2D (`motion` flow)",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "schema",
+  "neugier": "antwort:szenario",
+  "i": 190,
+  "t0": 656.31
+ },
+ {
+  "satz": "Und du? Sollte privates Feuerwerk verboten werden, oder gehört es zu Silvester dazu? Schreib es in die Kommentare.",
+  "sek": 3.23,
+  "zeigt": "Dein Haus mit Licht im Fenster – was meinst du?",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 191,
+  "t0": 660.46
+ },
+ {
+  "satz": "(Fortsetzung) Und du? Sollte privates Feuerwerk verbot",
+  "sek": 3.4,
+  "zeigt": "Dein Haus mit Licht im Fenster – was meinst du?",
+  "animation": "Dein Haus",
+  "inhalt": [
+   "erklaerung"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 191,
+  "t0": 663.69
+ },
+ {
+  "satz": "Und wenn du mehr Systeme verstehen willst, abonniere Unterbau.",
+  "sek": 3.68,
+  "zeigt": "Die Modellstadt bei Nacht – abonniere Unterbau",
+  "animation": "Tilt-Shift-Flug",
+  "inhalt": [
+   "gefuehl"
+  ],
+  "genauigkeit": "stimmung",
+  "neugier": "",
+  "i": 194,
+  "t0": 667.09
+ },
+ {
+  "satz": "Wenn du in gut zwei Wochen zündest, weißt du, woher deine Batterie kommt.",
+  "sek": 4.08,
+  "zeigt": "Deine Straße um Mitternacht, Raketen steigen",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 195,
+  "t0": 670.77
+ },
+ {
+  "satz": "Und am Neujahrsmorgen ist dieses Regal leer. Das war Unterbau.",
+  "sek": 3.6,
+  "zeigt": "Neujahrsmorgen: dasselbe Regal wie am Anfang – leer",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 196,
+  "t0": 674.85
+ },
+ {
+  "satz": "(Fortsetzung) Und am Neujahrsmorgen ist dieses Regal l",
+  "sek": 3.6,
+  "zeigt": "Neujahrsmorgen: dasselbe Regal wie am Anfang – leer",
+  "animation": "Rückflug zum Anfang",
+  "inhalt": [
+   "geschehen"
+  ],
+  "genauigkeit": "exakt",
+  "neugier": "",
+  "i": 196,
+  "t0": 678.45
+ }
+]

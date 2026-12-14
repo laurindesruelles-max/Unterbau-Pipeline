@@ -1,0 +1,209 @@
+   0.1s  Einblendung: Silvesterfeuerwerk · nur 3 Tage im Verkauf
+   4.1s  Bildschirm/Dokument: schild_fw.png (Inhalt siehe screens_010.py)
+   7.4s  Grafik counter: {"label": "LETZTES SILVESTER (2025/26)", "value": 192, "suffix": " Mio. €", "caption": "Umsatz laut Herstellerverband VPI", "items": "rocket"}
+  12.5s  Einblendung: Wer verdient daran wirklich?
+  14.6s  Grafik map: {"label": "FEUERWERK-EINFUHREN 2025", "view": "world", "highlight": ["156"], "pins": [{"lonlat": [113.64, 28.16], "label": "China"}, {"lonlat": [9.0, 51.0], "label": "Deutschland"}], "counter": {"value": 98, "suffix": " %", "label": "aus China (nach Gewicht, Destatis)"}}
+  18.9s  Einblendung: Liuyang, China · 4. Mai 2026
+  24.2s  Einblendung: 37 Tote
+  26.0s  Grafik bars: {"label": "FEUERWERK-EINFUHR JANUAR–SEPTEMBER", "unit": " t", "bars": [["2025", 42400, false], ["2026", 18400, true]]}
+  30.4s  Einblendung: Branche: Es kommt nur später
+  33.2s  Einblendung: 1 · Woher deine Batterie kommt
+  36.1s  Einblendung: 2 · Wer an ihr verdient
+  37.6s  Einblendung: 3 · Wer die Rechnung bezahlt
+  40.0s  Echter Clip: px691.mp4
+  40.1s  Einblendung: Szenen mit unserer Batterie: nachgestellt
+  43.0s  Bildschirm/Dokument: doc_quellen.png (Inhalt siehe screens_010.py)
+  45.2s  card: {"top": "WER AN DEINEM SILVESTER-FEUERWERK", "title": "WIRKLICH VERDIENT", "sub": "Unterbau · Verstehen, wie die Welt funktioniert"}
+  49.8s  card: {"top": "KAPITEL 1", "title": "Die Stadt des Feuerwerks"}
+  54.3s  Tafel: LIUYANG | APRIL 2026
+  58.0s  Einblendung: 100 Schuss in einem Karton
+  62.5s  Einblendung: > 400 Feuerwerksfabriken
+  65.7s  Grafik grid: {"label": "CHINAS FEUERWERKS-EXPORTE", "n": 10, "icon": "box", "value": 70, "prefix": "fast ", "suffix": " %", "caption": "kommen aus Liuyang (Provinzregierung Hunan)", "count": 7}
+  70.6s  Grafik flip: {"front": {"icon": "burst", "title": "Die Legende"}, "back": {"title": "Li Tian füllt Bambus mit Schwarzpulver", "sub": "Mönch der Tang-Zeit · vor über 1000 Jahren · Legende"}, "at": 1.9}
+  77.5s  Einblendung: gegen böse Geister
+  81.1s  Einblendung: Heute: Tempel für Li Tian in Liuyang
+  84.2s  Echter Clip: px365.mp4
+  84.3s  Einblendung: Antrieb: Schwarzpulver
+  86.4s  Grafik flow: {"label": "SCHWARZPULVER", "nodes": [{"icon": "gear", "label": "Holzkohle"}, {"icon": "gear", "label": "Schwefel"}, {"icon": "gear", "label": "Salpeter"}, {"icon": "rocket", "label": "Treibsatz"}], "packet": "doc"}
+  92.5s  Echter Clip: px1346.mp4
+  92.6s  Einblendung: Strontium = rot · Barium = grün · Kupfer = blau
+  96.5s  Grafik flip: {"front": {"icon": "burst", "title": "Warum ist Blau so selten?"}, "back": {"title": "Klassisches Blau: große Hitze + Perchlorate", "sub": "Perchlorate können der Schilddrüse schaden (LMU München)"}, "at": 1.7}
+ 103.7s  Einblendung: bis 1998: vor allem Heimarbeit
+ 108.0s  Grafik counter: {"label": "LIUYANG HEUTE", "value": 66000, "prefix": "> ", "caption": "Kameras im Warnsystem (China Daily)", "items": "eye"}
+ 112.9s  Tafel: 4. MAI 2026
+ 115.4s  Einblendung: 37 Tote · Dutzende Verletzte
+ 119.7s  Einblendung: Firmenleitung festgenommen
+ 121.7s  Grafik grid: {"label": "PROVINZ HUNAN", "n": 40, "icon": "factory", "value": 100, "suffix": " %", "caption": "aller Feuerwerksfabriken: Stopp für Prüfungen", "count": 40}
+ 126.0s  Einblendung: strengere Kontrollen
+ 128.1s  clock: {"from": 0, "to": 720, "tl": 0.8}
+ 128.1s  Einblendung: Produktion dauert länger (Branche)
+ 130.7s  Grafik flow: {"label": "WARUM ES SPÄTER KOMMEN SOLL (BRANCHE)", "nodes": [{"icon": "eye", "label": "strengere Sicherheitsregeln"}, {"icon": "clock", "label": "Pausen wegen Trockenheit"}, {"icon": "ship", "label": "womöglich knappe Container"}], "packet": "box"}
+ 136.1s  Grafik bars: {"label": "FEUERWERK-EINFUHR JANUAR–SEPTEMBER", "unit": " t", "bars": [["2024 (≈, berechnet)", 26000, false], ["2025", 42400, true], ["2026", 18400, false]]}
+ 142.4s  Bildschirm/Dokument: gefahr_14g.png (Inhalt siehe screens_010.py)
+ 142.6s  Einblendung: Gefahrgut Klasse 1
+ 146.1s  Einblendung: Ein Unglück in den Niederlanden
+ 150.1s  card: {"top": "KAPITEL 2", "title": "Gefährliche Fracht"}
+ 154.2s  Einblendung: Containerhafen in China
+ 160.3s  Bildschirm/Dokument: gefahr_14g.png (Inhalt siehe screens_010.py)
+ 163.1s  Bildschirm/Dokument: gefahr_14g.png (Inhalt siehe screens_010.py)
+ 166.0s  Grafik counter: {"label": "EIN HÄNDLER IN BREMERHAVEN", "value": 500, "suffix": " Container", "caption": "für ein Silvester (2023)", "items": "box"}
+ 171.1s  Einblendung: ≈ 1 Monat auf See, oft länger
+ 174.7s  Echter Clip: px32052.mp4
+ 177.1s  Bildschirm/Dokument:  (Inhalt siehe screens_010.py)
+ 177.2s  Einblendung: 2016: große Reederei pleite
+ 180.5s  Einblendung: Ware des Marktführers: auf 3 Schiffen fest
+ 183.9s  Grafik grid: {"label": "MANCHE KONKURRENTEN (2016)", "n": 5, "icon": "box", "value": 20, "prefix": "bis ", "suffix": " %", "caption": "der Ware kam nicht an (laut Weco)", "count": 1}
+ 188.5s  Einblendung: Hamburg: Feuerwerk darf im Hafen nicht einfach abgestellt werden
+ 192.6s  Einblendung: Warum so streng?
+ 197.0s  Einblendung: Enschede · 13. Mai 2000
+ 201.2s  Einblendung: Feuerwerkslager mitten im Wohnviertel
+ 204.1s  Einblendung: gegen 14:45 Uhr: erste Knalle
+ 207.0s  Echter Clip: px7012.mp4
+ 208.6s  blink: {"anchors": ["fw_blau"]}
+ 208.7s  Einblendung: 15:34 Uhr
+ 212.1s  Einblendung: 15:35 Uhr
+ 214.9s  Grafik counter: {"label": "ENSCHEDE · 13. MAI 2000", "value": 23, "suffix": " Tote", "caption": "darunter 4 Feuerwehrleute", "items": "person"}
+ 219.1s  blink: {"anchors": ["fw_blau"]}
+ 219.2s  Einblendung: 947 Verletzte
+ 221.2s  Einblendung: 200 Häuser völlig zerstört
+ 223.7s  Grafik bars: {"label": "FEUERWERK AUF DEM GELÄNDE", "unit": " t", "bars": [["erlaubt", 158.5, false], ["gelagert", 177, true]]}
+ 230.1s  Einblendung: SE Fireworks: Ware aus China (seit 1985)
+ 233.0s  Bildschirm/Dokument: etikett.png (Inhalt siehe screens_010.py)
+ 236.1s  Bildschirm/Dokument: doc_kommission.png (Inhalt siehe screens_010.py)
+ 240.2s  Einblendung: NL: keine Lager mehr in Wohngebieten
+ 244.2s  Bildschirm/Dokument: doc_seveso.png (Inhalt siehe screens_010.py)
+ 246.4s  Bildschirm/Dokument: doc_seveso.png (Inhalt siehe screens_010.py)
+ 248.9s  Einblendung: Fun Fact: dreh deine Batterie um
+ 251.3s  Bildschirm/Dokument: ce_label.png (Inhalt siehe screens_010.py)
+ 254.0s  Grafik flip: {"front": {"icon": "doc", "title": "CE 0589"}, "back": {"title": "0589 = BAM", "sub": "Bundesanstalt für Materialforschung und -prüfung · andere Nummern = andere EU-Prüfstellen"}, "at": 1.6}
+ 258.9s  Bildschirm/Dokument: ce_label.png (Inhalt siehe screens_010.py)
+ 259.0s  Einblendung: andere Nummern = andere EU-Prüfstellen
+ 262.2s  Echter Clip: px264433.mp4
+ 262.3s  Einblendung: Ankunft in Deutschland
+ 266.3s  Tafel: 29.12. | 30.12. | 31.12.
+ 268.8s  card: {"top": "KAPITEL 3", "title": "Drei Tage Geld"}
+ 273.3s  clock: {"from": 476, "to": 480, "tl": 0.8}
+ 273.4s  Einblendung: 29. Dezember · 8:00 Uhr
+ 278.1s  Bildschirm/Dokument: schild_18.png (Inhalt siehe screens_010.py)
+ 281.9s  Tafel: TAG 1 | TAG 2 | TAG 3 | SCHLUSS
+ 284.1s  Bildschirm/Dokument: doc_sprengv.png (Inhalt siehe screens_010.py)
+ 286.4s  Grafik bars: {"label": "SILVESTER-UMSATZ IN MIO. € (VPI)", "unit": " Mio.", "bars": [["2019", 122, false], ["2025/26", 192, true]]}
+ 292.0s  Echter Clip: px41865.mp4
+ 292.1s  Einblendung: 2019: 122 Mio. €
+ 294.2s  Grafik grid: {"label": "UMSATZ NACH ART (VPI)", "n": 10, "icon": "box", "value": 50, "prefix": "> ", "suffix": " %", "caption": "Batterien und Verbundfeuerwerk", "count": 5}
+ 298.4s  Einblendung: Weco · Eitorf (NRW)
+ 302.6s  Grafik grid: {"label": "WECO · MARKTANTEIL", "n": 3, "icon": "rocket", "value": 65, "prefix": "> ", "suffix": " %", "caption": "nach eigenen Angaben", "count": 2}
+ 306.8s  Grafik map: {"label": "WECO-WARE", "view": "world", "highlight": ["156"], "pins": [{"lonlat": [113.64, 28.16], "label": "China"}, {"lonlat": [7.45, 50.77], "label": "Eitorf"}], "counter": {"value": 85, "prefix": "rund ", "suffix": " %", "label": "aus China"}}
+ 310.9s  Grafik counter: {"label": "WECO · GESCHÄFTSJAHR BIS APRIL 2024", "value": 136, "suffix": " Mio. €", "caption": "Umsatz", "items": "money"}
+ 317.2s  Grafik grid: {"label": "WECO · GEWINN 2023/24", "n": 8, "icon": "money", "value": 17, "suffix": " Mio. €", "caption": "jeder 8. Euro des Umsatzes", "count": 1}
+ 321.5s  Einblendung: Comet · Bremerhaven
+ 328.0s  Einblendung: Supermarkt-Marge: nicht öffentlich
+ 331.2s  Grafik counter: {"label": "IN JEDEM KASSENPREIS", "value": 19, "suffix": " %", "caption": "Mehrwertsteuer (§ 12 UStG)", "items": "money"}
+ 335.3s  Bildschirm/Dokument: doc_bilanz.png (Inhalt siehe screens_010.py)
+ 338.5s  Grafik counter: {"label": "WECO 2018/19 · PRO EURO UMSATZ", "value": 2.6, "dec": 1, "suffix": " Cent", "caption": "Betriebsgewinn (Jahresabschluss, Auswertung DHBW)", "items": "money"}
+ 343.4s  Grafik grid: {"label": "WECO-UMSATZ", "n": 20, "icon": "rocket", "value": 95, "suffix": " %", "caption": "hängt an Silvester", "count": 19}
+ 351.2s  Tafel: DEZEMBER 2020 | CORONA
+ 354.1s  Bildschirm/Dokument: schild_verbot.png (Inhalt siehe screens_010.py)
+ 357.9s  Grafik flip: {"front": {"icon": "gavel", "title": "Eilanträge der Branche"}, "back": {"title": "abgelehnt · 28.12.2020", "sub": "Oberverwaltungsgericht Berlin-Brandenburg"}, "at": 1.8}
+ 362.5s  blink: {"anchors": ["kl_blau"]}
+ 362.6s  Einblendung: Begründung: Krankenhäuser entlasten
+ 365.1s  Einblendung: Ware zurück ins Lager
+ 367.6s  Tafel: DEZEMBER 2021 | WIEDER VERBOT
+ 370.3s  Bildschirm/Dokument: doc_sprengv2021.png (Inhalt siehe screens_010.py)
+ 373.2s  Bildschirm/Dokument: doc_sprengv2021.png (Inhalt siehe screens_010.py)
+ 375.8s  Grafik bars: {"label": "WECO-UMSATZ IN MIO. €", "unit": " Mio.", "bars": [["2022/23 (nach Corona)", 158, false], ["Corona-Jahre (je < 20)", 19, true]]}
+ 380.1s  Grafik counter: {"label": "WECO · GJ 2020/21", "value": 25, "prefix": "− ", "suffix": " Mio. €", "caption": "Verlust (Konzernabschluss)", "items": "money"}
+ 384.4s  Einblendung: Freiberg: Werk zu · rund 100 Jobs
+ 388.4s  Grafik counter: {"label": "STAATLICHE HILFEN 2020", "value": 27, "prefix": "≈ ", "suffix": " Mio. €", "caption": "für die Feuerwerksbranche", "items": "money"}
+ 394.1s  blink: {"anchors": ["kl_blau"]}
+ 395.7s  blink: {"anchors": ["kl_blau"]}
+ 395.9s  Einblendung: Neujahr 2021: 32 stationäre Fälle (DKG)
+ 400.0s  blink: {"anchors": ["kl_blau"]}
+ 404.2s  Grafik bars: {"label": "FEUERWERK · STATIONÄR AM NEUJAHRSTAG", "unit": "", "bars": [["2021", 32, false], ["2025", 100, true]]}
+ 409.5s  Einblendung: 2021: auch Kontaktbeschränkungen
+ 412.5s  clock: {"from": 1420, "to": 1435, "tl": 0.8}
+ 416.1s  card: {"top": "KAPITEL 4", "title": "Die Rechnung nach Mitternacht"}
+ 420.7s  clock: {"from": 1436, "to": 1438, "tl": 0.8}
+ 420.8s  Einblendung: 31. Dezember
+ 427.6s  Echter Clip: px53822.mp4
+ 429.4s  Tafel: 23:59 | 00:00
+ 432.3s  Einblendung: Raketen: bis 100 m hoch
+ 435.0s  Echter Clip: px326677.mp4
+ 435.1s  Einblendung: Silvester 2025/26
+ 438.1s  Bildschirm/Dokument:  (Inhalt siehe screens_010.py)
+ 438.1s  Bildschirm/Dokument:  (Inhalt siehe screens_010.py)
+ 438.2s  Einblendung: Berlin: 1.830 Einsätze
+ 440.4s  Bildschirm/Dokument:  (Inhalt siehe screens_010.py)
+ 440.4s  Bildschirm/Dokument:  (Inhalt siehe screens_010.py)
+ 442.6s  Grafik counter: {"label": "FEUERWEHR BERLIN · SILVESTER 2025/26", "value": 1830, "caption": "Einsätze von 19 bis 6 Uhr · fast 3 pro Minute", "items": "clock"}
+ 447.3s  Grafik grid: {"label": "BERLIN · AUS DEM VERKEHR GEZOGEN", "n": 20, "icon": "burst", "value": 220000, "prefix": "> ", "caption": "Stück Pyrotechnik · davon > 109.000 Kategorie 4", "count": 10}
+ 452.3s  Echter Clip: px554.mp4
+ 452.4s  Einblendung: Kategorie 4: Bomben und Raketen für Profis
+ 454.6s  Echter Clip: px554.mp4
+ 457.1s  Einblendung: Zünden nur mit Erlaubnis
+ 460.0s  blink: {"anchors": ["kl_blau"]}
+ 461.9s  Grafik counter: {"label": "AUGENVERLETZUNGEN 2025/26", "value": 775, "caption": "Umfrage unter Augenkliniken (DOG)", "items": "eye"}
+ 467.1s  Grafik grid: {"label": "AUGENVERLETZTE 2016–2025", "n": 10, "icon": "person", "value": 50, "prefix": "> ", "suffix": " %", "caption": "Zuschauer, Passanten oder unklar (DOG)", "count": 5}
+ 471.9s  Einblendung: Zuschauer · Passanten · unklar
+ 476.2s  Grafik flip: {"front": {"icon": "person", "title": "Wie alt?"}, "back": {"title": "rund 4 von 10 minderjährig", "sub": "Augenverletzte 2016–2025 (DOG)"}, "at": 1.4}
+ 480.4s  Echter Clip: px6587.mp4
+ 481.9s  Grafik counter: {"label": "FEINSTAUB DURCH FEUERWERK", "value": 2050, "suffix": " t", "caption": "PM10 pro Jahr (Umweltbundesamt)", "items": "lungs"}
+ 486.6s  Grafik grid: {"label": "ANTEIL AM FEINSTAUB (PM10)", "n": 100, "icon": "house", "value": 1, "prefix": "knapp ", "suffix": " %", "caption": "das meiste in der Silvesternacht (UBA)", "count": 1}
+ 491.0s  Grafik bars: {"label": "UBA-SCHÄTZUNG FEINSTAUB", "unit": " t", "bars": [["bis 2020", 4500, false], ["seit 2020", 2050, true]]}
+ 495.2s  Bildschirm/Dokument: doc_uba.png (Inhalt siehe screens_010.py)
+ 497.4s  Bildschirm/Dokument: doc_uba.png (Inhalt siehe screens_010.py)
+ 500.3s  Bildschirm/Dokument: doc_uba.png (Inhalt siehe screens_010.py)
+ 500.4s  Einblendung: UBA: Methode valide
+ 505.0s  Echter Clip: px31509.mp4
+ 505.1s  Einblendung: Berlin: 500 Leute ab 3 Uhr
+ 507.5s  Grafik counter: {"label": "SILVESTERMÜLL BERLIN 2025/26", "value": 513, "suffix": " m³", "caption": "vorläufige Zahl", "items": "box"}
+ 511.8s  Einblendung: auch unser Karton
+ 513.9s  card: {"top": "KAPITEL 5", "title": "Wer verdient?"}
+ 518.4s  Bildschirm/Dokument: scr_fabrik.png (Inhalt siehe screens_010.py)
+ 518.4s  Bildschirm/Dokument: scr_import.png (Inhalt siehe screens_010.py)
+ 518.4s  Bildschirm/Dokument: scr_kasse.png (Inhalt siehe screens_010.py)
+ 521.3s  Bildschirm/Dokument: doc_aufteilung.png (Inhalt siehe screens_010.py)
+ 524.8s  Grafik flow: {"label": "DIE REISE UNSERER BATTERIE", "nodes": [{"icon": "factory", "label": "Liuyang"}, {"icon": "ship", "label": "Container"}, {"icon": "box", "label": "Lager"}, {"icon": "store", "label": "Supermarkt"}, {"icon": "burst", "label": "deine Straße"}], "packet": "box"}
+ 529.1s  Einblendung: Liuyang: > 50 Mrd. Yuan Produktionswert
+ 532.2s  Einblendung: Das Risiko: die Arbeiter
+ 535.2s  Einblendung: Importeure wie Weco
+ 537.6s  Einblendung: 2023/24: jeder 8. Euro Gewinn
+ 540.9s  Einblendung: Corona-Jahre: Umsatz unter 20 Mio. €
+ 543.8s  Einblendung: Supermarkt-Marge: nicht öffentlich
+ 547.0s  Einblendung: fester Anteil: der Staat
+ 549.3s  Grafik grid: {"label": "VON JEDEM EURO AN DER KASSE", "n": 50, "icon": "money", "value": 16, "prefix": "rund ", "suffix": " Cent", "caption": "Mehrwertsteuer (19 % im Bruttopreis)", "count": 8}
+ 554.0s  Bildschirm/Dokument: schild_verbot.png (Inhalt siehe screens_010.py)
+ 557.6s  Bildschirm/Dokument: schild_verbot.png (Inhalt siehe screens_010.py)
+ 561.1s  Tafel: 3 TAGE | GELD
+ 563.4s  Einblendung: 1 Nacht: die Rechnung
+ 565.4s  Grafik flow: {"label": "WO DIE RECHNUNG LANDET", "nodes": [{"icon": "hospital", "label": "Kliniken"}, {"icon": "car", "label": "Feuerwehr"}, {"icon": "truck", "label": "Stadtreinigung"}, {"icon": "person", "label": "Unbeteiligte"}], "packet": "money"}
+ 571.5s  Einblendung: Rund um Deutschland ändert sich etwas
+ 575.5s  Grafik map: {"label": "PRIVATES FEUERWERK VERBOTEN", "view": "europe", "highlight": ["528"], "pins": [{"lonlat": [5.3, 52.2], "label": "Niederlande · ab 2026/27"}]}
+ 579.6s  Grafik counter: {"label": "NIEDERLANDE · ENTSCHÄDIGUNG", "value": 100, "prefix": "bis ", "suffix": " Mio. €", "caption": "für Händler und Importeure", "items": "money"}
+ 584.0s  Einblendung: NL, letztes Silvester: 129 Mio. € Umsatz
+ 589.7s  Einblendung: Schweiz · 29.11.2026: 59,8 % für Verbot lauten Feuerwerks
+ 595.3s  Grafik counter: {"label": "PETITION DER GDP BERLIN", "value": 3.4, "dec": 1, "suffix": " Mio.", "caption": "Unterschriften für ein Böllerverbot", "items": "doc"}
+ 600.8s  Grafik grid: {"label": "UMFRAGE IM AUFTRAG DER GDP", "n": 10, "icon": "person", "value": 69, "suffix": " %", "caption": "für ein bundesweites Verbot privater Böller", "count": 7}
+ 605.0s  Grafik grid: {"label": "UMFRAGE IM AUFTRAG DER BRANCHE", "n": 10, "icon": "rocket", "value": 84, "suffix": " %", "caption": "nennen Feuerwerk eine Tradition", "count": 8}
+ 610.2s  Einblendung: Beides kann gleichzeitig stimmen
+ 612.3s  Bildschirm/Dokument: doc_imk.png (Inhalt siehe screens_010.py)
+ 616.5s  Einblendung: Union: kein neues Bundesrecht
+ 622.1s  Tafel: 8. MÄRZ | 1. MAI | 3. OKTOBER
+ 622.2s  Einblendung: bvpk fordert zusätzliche Feuerwerkstage
+ 624.3s  Tafel: 8. MÄRZ | 1. MAI | 3. OKTOBER
+ 626.7s  Einblendung: Silvester 2026/27: Bundesrecht unverändert
+ 629.1s  Grafik stack: {"label": "DREI SZENARIEN", "cards": [["1", "alles bleibt"], ["2", "Verbot wie in NL"], ["3", "ein Mittelweg"]], "symbol": "3", "question": "Was kommt?"}
+ 633.4s  Einblendung: 1 · Alles bleibt
+ 635.5s  Echter Clip: px129181.mp4
+ 638.1s  Echter Clip: px7122.mp4
+ 638.2s  Einblendung: … und die Rechnung auch
+ 640.3s  Einblendung: 2 · Verbot wie in den Niederlanden
+ 644.4s  Einblendung: Händler: Hauptgeschäft weg · Entschädigung?
+ 648.8s  Einblendung: 3 · Ein Mittelweg
+ 651.0s  Echter Clip: px134017.mp4
+ 651.2s  Einblendung: Verbotszonen · öffentliche Feuerwerke · Drohnenshows
+ 653.7s  Echter Clip: px134017.mp4
+ 656.3s  Grafik flow: {"label": "WOHIN DAS GELD WANDERN KÖNNTE", "nodes": [{"icon": "store", "label": "Supermarkt"}, {"icon": "person", "label": "Veranstalter"}], "packet": "money"}
+ 660.6s  Einblendung: Verbieten oder Tradition? Schreib's in die Kommentare
+ 667.2s  Einblendung: Unterbau abonnieren
+ 670.9s  Einblendung: in gut zwei Wochen

@@ -68,5 +68,10 @@ export const ICONS: Record<string, (st: any, c: string) => React.ReactNode> = {
   clock: (st) => <><circle cx={50} cy={50} r={38} {...st} /><path d="M50 26 V50 L66 60" {...st} /></>,
   car: (st) => <><path d="M10 64 V50 L24 32 H70 L86 50 H92 V64 Z" {...st} /><circle cx={28} cy={66} r={9} {...st} /><circle cx={74} cy={66} r={9} {...st} /></>,
   knife: (st) => <path d="M14 86 L58 42 M58 42 L86 14 C90 30 78 48 64 48 Z M14 86 L24 76" {...st} />,
+  rocket: (st) => <path d="M50 6 C62 18 64 40 60 58 H40 C36 40 38 18 50 6 Z M40 58 L30 72 H40 M60 58 L70 72 H60 M50 58 V94" {...st} />,
+  burst: (st) => <><circle cx={50} cy={50} r={6} {...st} />{[0,45,90,135,180,225,270,315].map((a) => <path key={a} d={`M${50+16*Math.cos(a*Math.PI/180)} ${50+16*Math.sin(a*Math.PI/180)} L${50+40*Math.cos(a*Math.PI/180)} ${50+40*Math.sin(a*Math.PI/180)}`} {...st} />)}</>,
+  box: (st) => <path d="M12 32 L50 14 L88 32 V72 L50 90 L12 72 Z M12 32 L50 50 L88 32 M50 50 V90" {...st} />,
+  hospital: (st) => <><rect x={14} y={20} width={72} height={70} rx={4} {...st} /><path d="M50 36 V70 M33 53 H67" {...st} /></>,
+  lungs: (st) => <path d="M44 14 V44 C44 54 38 60 30 66 C18 74 12 66 14 52 C16 36 26 24 40 34 M56 14 V44 C56 54 62 60 70 66 C82 74 88 66 86 52 C84 36 74 24 60 34" {...st} />,
   badge: (st) => <><path d="M50 8 L84 20 V48 C84 70 66 84 50 92 C34 84 16 70 16 48 V20 Z" {...st} /><path d="M38 50 L48 60 L66 38" {...st} /></>,
 };
